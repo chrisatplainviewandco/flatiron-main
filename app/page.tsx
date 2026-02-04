@@ -1,6 +1,7 @@
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import BigTextSection from "./components/BigTextSection";
+import StatsSection from "./components/StatsSection";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Nav />
       <Hero />
       <BigTextSection />
+      <StatsSection />
     </>
   );
 }
