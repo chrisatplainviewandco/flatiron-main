@@ -1,0 +1,60 @@
+"use client";
+
+export default function Hero() {
+  return (
+    <section className="relative h-screen w-full overflow-hidden">
+      {/* Video Background */}
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute top-0 left-0 w-full h-full object-cover"
+      >
+        <source src="/Flatiron_1.mp4" type="video/mp4" />
+      </video>
+
+      {/* Fallback Image (hidden, only shows if video fails) */}
+      <img
+        src="/Flatiron_1.mp4"
+        alt="Flatiron background"
+        className="absolute top-0 left-0 w-full h-full object-cover hidden"
+      />
+
+      {/* Dark Overlay */}
+      <div className="absolute top-0 left-0 w-full h-full bg-black/40" />
+
+      {/* Content */}
+      <div className="relative z-10 h-full flex flex-col justify-center px-20 py-24">
+        <div className="max-w-4xl">
+          <h1 className="text-[72px] font-medium text-white leading-[1] tracking-[-0.02em] mb-6">
+            Move Fast.
+            <br />
+            Build Faster.
+          </h1>
+          <p className="text-xl text-white max-w-3xl mb-8 leading-[1.5] tracking-[-0.02em]">
+            We are real estate at speed: the fastest private lender in luxury
+            home building in the world; built for the builders, developers, and
+            investors who push the market forward.
+          </p>
+
+          {/* CTA Buttons */}
+          <div className="flex items-center gap-4">
+            <a
+              href="#get-quote"
+              className="px-6 py-3 bg-white text-black text-sm font-medium rounded-full hover:bg-gray-100 transition-colors"
+            >
+              GET A QUOTE
+            </a>
+            <a
+              href="#login-ironlinc"
+              className="px-6 py-3 border-2 border-white text-white text-sm font-medium rounded-full hover:bg-white hover:text-black transition-colors"
+            >
+              LOGIN TO IRONLINC
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
