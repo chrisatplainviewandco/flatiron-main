@@ -1,6 +1,6 @@
 "use client";
 
-import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
+import { useVideoAutoplay } from "../hooks/useVideoAutoplay";
 
 export default function Hero() {
   const videoRef = useVideoAutoplay();
@@ -24,12 +24,12 @@ export default function Hero() {
         className="absolute top-0 left-0 w-full h-full object-cover hidden"
       />
 
-      {/* Dark Overlay */}
-      <div className="absolute top-0 left-0 w-full h-full bg-black/40" />
+      {/* Gradient Overlay */}
+      <div className="absolute top-0 left-0 w-full h-full bg-linear-to-r from-black/40 via-black/10 to-transparent" />
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center px-20 py-24">
-        <div className="max-w-360 mx-auto w-full">
+      <div className="relative z-10 h-full flex flex-col justify-center py-24">
+        <div className="max-w-360 mx-auto px-20 w-full">
           <div className="max-w-4xl">
             <h1 className="text-[72px] font-medium text-white leading-none tracking-[-0.02em] mb-6">
               Move Fast.
