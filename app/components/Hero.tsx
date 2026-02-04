@@ -26,32 +26,34 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center px-20 py-24">
-        <div className="max-w-4xl">
-          <h1 className="text-[72px] font-medium text-white leading-[1] tracking-[-0.02em] mb-6">
-            Move Fast.
-            <br />
-            Build Faster.
-          </h1>
-          <p className="text-xl text-white max-w-3xl mb-8 leading-[1.5] tracking-[-0.02em]">
-            We are real estate at speed: the fastest private lender in luxury
-            home building in the world; built for the builders, developers, and
-            investors who push the market forward.
-          </p>
+        <div className="max-w-360 mx-auto w-full">
+          <div className="max-w-4xl">
+            <h1 className="text-[72px] font-medium text-white leading-none tracking-[-0.02em] mb-6">
+              Move Fast.
+              <br />
+              Build Faster.
+            </h1>
+            <p className="text-xl text-white max-w-3xl mb-8 leading-normal tracking-[-0.02em]">
+              We are real estate at speed: the fastest private lender in luxury
+              home building in the world; built for the builders, developers,
+              and investors who push the market forward.
+            </p>
 
-          {/* CTA Buttons */}
-          <div className="flex items-center gap-4">
-            <a
-              href="#get-quote"
-              className="px-6 py-3 bg-white text-black text-sm font-medium rounded-full hover:bg-gray-100 transition-colors"
-            >
-              GET A QUOTE
-            </a>
-            <a
-              href="#login-ironlinc"
-              className="px-6 py-3 border-2 border-white/90 text-white text-sm font-semibold rounded-full backdrop-blur-sm bg-white/10 hover:bg-white/20 hover:text-white transition-colors tracking-wider"
-            >
-              LOGIN TO IRONLINC
-            </a>
+            {/* CTA Buttons */}
+            <div className="flex items-center gap-4">
+              <a
+                href="#get-quote"
+                className="px-6 py-3 bg-white text-black text-sm font-medium rounded-full hover:bg-gray-100 transition-colors"
+              >
+                GET A QUOTE
+              </a>
+              <a
+                href="#login-ironlinc"
+                className="px-6 py-3 border-2 border-white/90 text-white text-sm font-semibold rounded-full backdrop-blur-sm bg-white/10 hover:bg-white/20 hover:text-white transition-colors tracking-wider"
+              >
+                LOGIN TO IRONLINC
+              </a>
+            </div>
           </div>
         </div>
       </div>
