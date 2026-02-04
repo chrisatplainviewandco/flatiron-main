@@ -4,21 +4,18 @@ import BigTextSection from "./components/BigTextSection";
 import StatsSection from "./components/StatsSection";
 import LoanProductsSection from "./components/LoanProductsSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
+import GradientSection from "./components/GradientSection";
 
 export default function Home() {
   return (
     <>
       <Nav />
       <Hero />
-      <div
-        style={{
-          background: "linear-gradient(180deg, #FFFFFF 0%, #F6F6F6 100%)",
-        }}
-      >
+      <GradientSection>
         <BigTextSection />
         <StatsSection />
         <LoanProductsSection />
-      </div>
+      </GradientSection>
       <WhoWeWorkWithSection />
     </>
   );
