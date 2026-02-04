@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import BigTextSection from "./components/BigTextSection";
 import StatsSection from "./components/StatsSection";
 import LoanProductsSection from "./components/LoanProductsSection";
+import BrandStorySection from "./components/BrandStorySection";
 import HowItWorksSection from "./components/HowItWorksSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
@@ -21,6 +22,7 @@ export default function Home() {
         <WhoWeWorkWithSection />
         <HowItWorksSection />
       </GradientSection>
+      <BrandStorySection />
     </>
   );
 }

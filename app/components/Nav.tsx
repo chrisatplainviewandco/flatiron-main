@@ -64,19 +64,19 @@ export default function Nav() {
           <div className="flex items-center gap-4">
             <a
               href="#login"
-              className="px-6 py-3 bg-[#0050E6] text-white text-sm font-medium rounded-full hover:bg-[#0040B8] transition-colors"
+              className="px-8 py-4 bg-[#0050E6] text-white text-base font-bold rounded-full hover:bg-[#0040B8] transition-colors tracking-wide"
             >
               LOGIN
             </a>
             <a
               href="#get-rate"
               className={`
-              px-6 py-3 border-2 text-sm font-semibold rounded-full
-              backdrop-blur-sm transition-all duration-300 tracking-wider
+              px-8 py-4 border-2 text-base font-bold rounded-full
+              backdrop-blur-3xl transition-all duration-300 tracking-wide
               ${
                 isScrolled
-                  ? "border-black/20 text-black bg-black/5 hover:bg-black/10"
-                  : "border-white/90 text-white bg-white/10 hover:bg-white/20"
+                  ? "border-black/30 text-black bg-white/30 hover:bg-white/50"
+                  : "border-white/40 text-white bg-white/10 hover:bg-white/20"
               }
             `}
             >
