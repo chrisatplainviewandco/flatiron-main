@@ -4,9 +4,18 @@ import { useState, useEffect } from "react";
 import Logo from "./Logo";
 import { ChevronDown } from "lucide-react";
 
+/**
+ * Fixed navigation bar with scroll-aware styling
+ * - Initially transparent (shows over hero video background)
+ * - Becomes opaque white when scrolled past 50px
+ * - Logo color and text color adapt based on scroll state
+ * - Includes: Logo, Menu Items, Login + Get Rate CTAs
+ */
 export default function Nav() {
+  // Track scroll position to toggle nav styling
   const [isScrolled, setIsScrolled] = useState(false);
 
+  // Detect when user scrolls past 50px and update nav appearance
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -16,6 +25,7 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Primary menu navigation items with dropdowns
   const menuItems = [
     "Loan Programs",
     "For Partners",
@@ -39,10 +49,10 @@ export default function Nav() {
     >
       <div className="max-w-360 mx-auto px-20">
         <div className="flex items-center justify-between">
-          {/* Logo */}
+          {/* Logo: Changes from white to black based on scroll state */}
           <Logo variant={isScrolled ? "black" : "white"} />
 
-          {/* Menu Items */}
+          {/* Navigation Menu: Links with dropdown indicators */}
           <div className="flex items-center gap-8">
             {menuItems.map((item) => (
               <a
@@ -60,14 +70,16 @@ export default function Nav() {
             ))}
           </div>
 
-          {/* CTA Buttons */}
+          {/* Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
           <div className="flex items-center gap-4">
+            {/* Primary CTA: Login button (solid blue) */}
             <a
               href="#login"
               className="px-6 py-2.5 bg-[#0050E6] text-white text-sm font-bold rounded-full hover:bg-[#0040B8] transition-colors tracking-wide"
             >
               LOGIN
             </a>
+            {/* Secondary CTA: Get Rate (frosted glass effect, adapts to scroll state) */}
             <a
               href="#get-rate"
               className={`
