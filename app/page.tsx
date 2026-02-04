@@ -9,6 +9,7 @@ import PropertyListingsSection from "./components/PropertyListingsSection";
 import HowItWorksSection from "./components/HowItWorksSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
+import TestimonialsSection from "./components/TestimonialsSection";
 
 export default function Home() {
   return (
@@ -25,12 +26,18 @@ export default function Home() {
         <WhoWeWorkWithSection />
         <HowItWorksSection />
       </GradientSection>
+
       <GradientSection>
         <BrandStorySection />
       </GradientSection>
+
       <GradientSection>
         <GeographicCoverageSection />
         <PropertyListingsSection />
+      </GradientSection>
+
+      <GradientSection>
+        <TestimonialsSection />
       </GradientSection>
     </>
   );
