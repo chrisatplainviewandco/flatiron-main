@@ -2,7 +2,7 @@ import AccentPill from "./AccentPill";
 
 export default function GeographicCoverageSection() {
   return (
-    <section className="w-full py-20 px-20 bg-white">
+    <section className="w-full py-20 px-20">
       <div className="max-w-[1440px] mx-auto">
         {/* Section Header - 2 Column */}
         <div className="mb-16">
@@ -15,11 +15,9 @@ export default function GeographicCoverageSection() {
                 OUR REACH
               </p>
               <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
-                Nationwide{" "}
-                <span className="text-[#0066FF]">reach.</span>
+                Nationwide <span className="text-[#0066FF]">reach.</span>
                 <br />
-                Local{" "}
-                <span className="text-[#0066FF]">expertise.</span>
+                Local <span className="text-[#0066FF]">expertise.</span>
               </h2>
             </div>
             <p className="text-base text-[#707070] leading-relaxed pt-14">

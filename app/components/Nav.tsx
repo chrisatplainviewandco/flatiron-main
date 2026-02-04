@@ -31,7 +31,7 @@ export default function Nav() {
         fixed top-0 left-0 right-0 z-50 px-20 transition-all duration-300
         ${
           isScrolled
-            ? "bg-white/95 backdrop-blur-xl shadow-md border-b border-gray-200 py-3"
+            ? "bg-white/90 backdrop-blur-xl shadow-md border-b border-gray-200 py-3"
             : "bg-transparent py-4"
         }
       `}

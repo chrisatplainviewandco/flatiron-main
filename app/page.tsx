@@ -20,13 +20,18 @@ export default function Home() {
         <StatsSection />
         <LoanProductsSection />
       </GradientSection>
+
       <GradientSection>
         <WhoWeWorkWithSection />
         <HowItWorksSection />
       </GradientSection>
-      <BrandStorySection />
-      <GeographicCoverageSection />
-      <PropertyListingsSection />
+      <GradientSection>
+        <BrandStorySection />
+      </GradientSection>
+      <GradientSection>
+        <GeographicCoverageSection />
+        <PropertyListingsSection />
+      </GradientSection>
     </>
   );
 }

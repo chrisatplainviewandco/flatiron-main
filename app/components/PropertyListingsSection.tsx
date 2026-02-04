@@ -61,30 +61,30 @@ const properties: Property[] = [
 
 function PropertyCard({ property }: { property: Property }) {
   return (
-    <div className="shrink-0 w-92.5border overflow-hidden">
+    <div className="shrink-0 w-92.5 overflow-hidden">
       {/* Image with Tags */}
-      <div className="relative h-52.5">
+      <div className="relative h-52.5 rounded-lg overflow-hidden">
         <Image
           src={property.image}
           alt={property.location}
           fill
-          className="object-cover border-8 overflow-hidden"
+          className="object-cover"
         />
-        {/* Tags */}
-        <div className="absolute bottom-3 left-3 flex gap-2">
-          {property.tags.map((tag, i) => (
+      </div>
+
+      {/* Content */}
+      <div className="mt-8">
+        {/* Tags Pills*/}
+        <div className="flex gap-2 mb-3">
+          {property.tags.map((tag) => (
             <span
-              key={i}
-              className="px-3 py-1.5 bg-[#1a1a1a]/90 text-white text-[10px] font-semibold uppercase rounded"
+              key={tag}
+              className="px-3 py-1 text-[11px] font-medium uppercase text-black border border-black rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
-      </div>
-
-      {/* Content */}
-      <div className="p-6">
         <p className="text-xs font-semibold uppercase text-[#707070] tracking-wide mb-2">
           {property.location}
         </p>
@@ -96,7 +96,7 @@ function PropertyCard({ property }: { property: Property }) {
         <p className="text-sm text-[#707070] mb-4">{property.details}</p>
         <a
           href="#"
-          className="inline-flex items-center justify-center gap-1 w-[129px] h-6 text-base font-semibold text-[#0066FF] rounded-full"
+          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-[#0066FF] rounded-full"
         >
           VIEW DETAILS
           <ChevronRight className="w-4 h-4" />
@@ -120,7 +120,7 @@ export default function PropertyListingsSection() {
   };
 
   return (
-    <section className="w-full py-20 bg-[#F5F5F5]">
+    <section className="w-full py-20">
       {/* Header - contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
         <div className="mb-6">
