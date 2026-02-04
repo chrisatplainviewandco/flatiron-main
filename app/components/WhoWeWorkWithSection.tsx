@@ -63,7 +63,7 @@ function ClientCard({ client }: { client: ClientType }) {
 
 export default function WhoWeWorkWithSection() {
   return (
-    <section className="w-full bg-white py-20 px-20">
+    <section className="w-full py-20 px-20">
       <div className="max-w-[1440px] mx-auto">
         <div className="mb-16">
           <div className="mb-6">
