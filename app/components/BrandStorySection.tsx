@@ -1,4 +1,7 @@
+"use client";
+
 import AccentPill from "./AccentPill";
+import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
 
 interface ValueProp {
   title: string;
@@ -25,6 +28,8 @@ const valueProps: ValueProp[] = [
 ];
 
 function ValuePropCard({ prop }: { prop: ValueProp }) {
+  const videoRef = useVideoAutoplay();
+
   return (
     <div>
       <h3 className="text-2xl font-semibold text-black mb-2">
@@ -35,8 +40,8 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
       </p>
       <div className="relative w-full aspect-[4/3] overflow-hidden rounded-xl">
         <video
+          ref={videoRef}
           src={prop.video}
-          autoPlay
           loop
           muted
           playsInline

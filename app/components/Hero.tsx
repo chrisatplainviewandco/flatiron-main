@@ -1,11 +1,14 @@
 "use client";
 
+import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
+
 export default function Hero() {
+  const videoRef = useVideoAutoplay();
   return (
     <section className="relative h-screen w-full overflow-hidden">
       {/* Video Background */}
       <video
-        autoPlay
+        ref={videoRef}
         loop
         muted
         playsInline
