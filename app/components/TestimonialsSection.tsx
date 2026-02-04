@@ -122,7 +122,7 @@ const row2Testimonials: Testimonial[] = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="bg-white py-24">
+    <section className=" py-24">
       {/* Section Header - Contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
         <div className="mb-4">
