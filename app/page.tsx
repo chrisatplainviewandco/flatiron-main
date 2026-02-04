@@ -11,6 +11,7 @@ import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
 import TestimonialsSection from "./components/TestimonialsSection";
 import CEOQuoteSection from "./components/CEOQuoteSection";
+import WhyFlatironSection from "./components/WhyFlatironSection";
 
 export default function Home() {
   return (
@@ -40,10 +41,10 @@ export default function Home() {
       <GradientSection>
         <TestimonialsSection />
       </GradientSection>
-      
-      <GradientSection>
-        <CEOQuoteSection />
-      </GradientSection>
+
+      <CEOQuoteSection />
+
+      <WhyFlatironSection />
     </>
   );
 }

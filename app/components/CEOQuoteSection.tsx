@@ -4,8 +4,8 @@ import AccentPill from "./AccentPill";
 
 export default function CEOQuoteSection() {
   return (
-    <section className="w-full py-20 px-20">
-      <div className="max-w-[1440px] mx-auto">
+    <section className="bg-[#fbfbfc] w-full py-20 px-20">
+      <div className="max-w-360 mx-auto">
         <div className="grid grid-cols-2 gap-16 items-center">
           {/* Left - CEO Photo */}
           <div>
