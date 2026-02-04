@@ -63,10 +63,10 @@ function ClientCard({ client }: { client: ClientType }) {
 
 export default function WhoWeWorkWithSection() {
   return (
-    <section className="w-full py-20 px-20">
-      <div className="max-w-[1440px] mx-auto">
+    <section className="w-full py-20">
+      <div className="max-w-360 mx-auto px-20">
         <div className="mb-16">
-          <div className="mb-6">
+          <div className="mb-10">
             <AccentPill />
           </div>
           <div className="grid grid-cols-2 gap-12 items-start">

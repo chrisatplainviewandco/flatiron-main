@@ -123,7 +123,7 @@ export default function PropertyListingsSection() {
     <section className="w-full py-20">
       {/* Header - contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
-        <div className="mb-6">
+        <div className="mb-10">
           <AccentPill />
         </div>
         <div className="flex items-start justify-between">

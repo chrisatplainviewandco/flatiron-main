@@ -28,7 +28,7 @@ export default function Nav() {
   return (
     <nav
       className={`
-        fixed top-0 left-0 right-0 z-50 px-20 transition-all duration-300
+        fixed top-0 left-0 right-0 z-50 transition-all duration-300
         ${
           isScrolled
             ? "bg-white/90 backdrop-blur-xl shadow-md border-b border-gray-200 py-3"
@@ -37,7 +37,7 @@ export default function Nav() {
       `}
       style={{ willChange: "background-color, backdrop-filter, box-shadow" }}
     >
-      <div className="max-w-360 mx-auto">
+      <div className="max-w-360 mx-auto px-20">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Logo variant={isScrolled ? "black" : "white"} />

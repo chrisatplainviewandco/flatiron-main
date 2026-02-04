@@ -7,8 +7,8 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="w-full py-16 px-20">
-      <div className="max-w-360 mx-auto">
+    <section className="w-full py-16">
+      <div className="max-w-360 mx-auto px-20">
         <div className="grid grid-cols-4 gap-6">
           {stats.map((stat, index) => (
             <div key={index} className="text-left">

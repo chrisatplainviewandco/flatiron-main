@@ -43,11 +43,11 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function WhyFlatironSection() {
   return (
-    <section className="w-full py-20 px-20 bg-white">
-      <div className="max-w-[1440px] mx-auto">
+    <section className="w-full py-20 bg-white">
+      <div className="max-w-360 mx-auto px-20">
         {/* Section Header */}
         <div className="mb-12">
-          <div className="mb-4">
+          <div className="mb-10">
             <AccentPill />
           </div>
 

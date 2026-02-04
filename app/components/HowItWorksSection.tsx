@@ -51,12 +51,12 @@ function StepCard({ step }: { step: Step }) {
 
 export default function HowItWorksSection() {
   return (
-    <section className="w-full py-20 px-20">
-      <div className="max-w-360 mx-auto">
+    <section className="w-full py-20">
+      <div className="max-w-360 mx-auto px-20">
         <div className="grid grid-cols-2 gap-12 items-start">
           {/* Left Column - Header */}
           <div>
-            <div className="mb-6">
+            <div className="mb-10">
               <AccentPill />
             </div>
             <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">

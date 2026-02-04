@@ -125,7 +125,7 @@ export default function TestimonialsSection() {
     <section className=" py-24">
       {/* Section Header - Contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
-        <div className="mb-4">
+        <div className="mb-10">
           <AccentPill />
         </div>
 

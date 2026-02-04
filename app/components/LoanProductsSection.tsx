@@ -63,8 +63,8 @@ const loanProducts: LoanProduct[] = [
 
 function LoanProductCard({ product }: { product: LoanProduct }) {
   return (
-    <div className="bg-white rounded-xl">
-      <div className="relative w-full h-70 overflow-hidden rounded-t-xl">
+    <div className="bg-white rounded-xl border border-[#0000001A] shadow-[0_1px_3px_rgba(0,0,0,0.04)] overflow-hidden">
+      <div className="relative w-full h-70">
         <Image
           src={product.image}
           alt={product.title}
@@ -72,7 +72,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
           className="object-cover"
         />
       </div>
-      <div className="p-6 border border-[#0000001A] shadow-[0_1px_3px_rgba(0,0,0,0.04)] rounded-b-xl">
+      <div className="p-6">
         <h3 className="text-2xl font-medium text-black mb-3">
           {product.title}
         </h3>
@@ -101,23 +101,21 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
 
 export default function LoanProductsSection() {
   return (
-    <section className="w-full py-20 px-20">
-      <div className="max-w-360 mx-auto">
+    <section className="w-full py-20">
+      <div className="max-w-360 mx-auto px-20">
         {/* Header */}
         <div className="mb-16">
-          <div className="mb-6">
+          <div className="mb-10">
             <AccentPill />
           </div>
+          <p className="text-xs font-medium uppercase text-black tracking-wide mb-8">
+            OUR SOLUTIONS
+          </p>
           <div className="flex items-start justify-between mb-6">
-            <div>
-              <p className="text-xs font-medium uppercase text-black tracking-wide mb-8">
-                OUR SOLUTIONS
-              </p>
-              <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-6">
-                The <span className="text-[#0066FF]">right loan</span> for the{" "}
-                <span className="text-[#0066FF]">right strategy</span>.
-              </h2>
-            </div>
+            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-6">
+              The <span className="text-[#0066FF]">right loan</span> for the{" "}
+              <span className="text-[#0066FF]">right strategy</span>.
+            </h2>
             <button className="px-8 py-3 bg-[#0050E6] text-white text-sm font-semibold uppercase rounded-full whitespace-nowrap">
               BOOK A CALL
             </button>

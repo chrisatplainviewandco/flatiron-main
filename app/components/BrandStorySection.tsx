@@ -54,11 +54,11 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function BrandStorySection() {
   return (
-    <section className="w-full py-20 px-20 bg-[#fbfbfb]">
-      <div className="max-w-[1440px] mx-auto">
+    <section className="w-full py-20 bg-[#fbfbfb]">
+      <div className="max-w-360 mx-auto px-20">
         {/* Section Header - 2 Column */}
         <div className="mb-16">
-          <div className="mb-6">
+          <div className="mb-10">
             <AccentPill />
           </div>
           <div className="grid grid-cols-2 gap-12 items-start">
