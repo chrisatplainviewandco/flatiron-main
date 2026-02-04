@@ -13,6 +13,8 @@ import TestimonialsSection from "./components/TestimonialsSection";
 import CEOQuoteSection from "./components/CEOQuoteSection";
 import WhyFlatironSection from "./components/WhyFlatironSection";
 import EmailSubmissionSection from "./components/EmailSubmissionSection";
+import HeroFooterSection from "./components/HeroFooterSection";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
@@ -50,6 +52,9 @@ export default function Home() {
         <WhyFlatironSection />
         <EmailSubmissionSection />
       </GradientSection>
+
+      <HeroFooterSection />
+      <Footer />
     </>
   );
 }
