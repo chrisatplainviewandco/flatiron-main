@@ -101,12 +101,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
 
 export default function LoanProductsSection() {
   return (
-    <section
-      className="w-full py-20 px-20"
-      style={{
-        background: 'linear-gradient(0deg, #FFFFFF, #FFFFFF), linear-gradient(180deg, rgba(16, 16, 20, 0) 0%, rgba(16, 16, 20, 0.04) 100%)'
-      }}
-    >
+    <section className="w-full py-20 px-20">
       <div className="max-w-360 mx-auto">
         {/* Header */}
         <div className="mb-16">
