@@ -5,6 +5,7 @@ import StatsSection from "./components/StatsSection";
 import LoanProductsSection from "./components/LoanProductsSection";
 import BrandStorySection from "./components/BrandStorySection";
 import GeographicCoverageSection from "./components/GeographicCoverageSection";
+import PropertyListingsSection from "./components/PropertyListingsSection";
 import HowItWorksSection from "./components/HowItWorksSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
@@ -25,6 +26,7 @@ export default function Home() {
       </GradientSection>
       <BrandStorySection />
       <GeographicCoverageSection />
+      <PropertyListingsSection />
     </>
   );
 }
