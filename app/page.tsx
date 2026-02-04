@@ -19,40 +19,49 @@ import Footer from "./components/Footer";
 export default function Home() {
   return (
     <>
+      {/* Global navigation + primary hero */}
       <Nav />
       <Hero />
+      {/* Hero follow-up content grouped on gradient panel */}
       <GradientSection>
         <BigTextSection />
         <StatsSection />
         <LoanProductsSection />
       </GradientSection>
 
+      {/* Credibility + process overview */}
       <GradientSection>
         <WhoWeWorkWithSection />
         <HowItWorksSection />
       </GradientSection>
 
+      {/* Brand positioning narrative */}
       <GradientSection>
         <BrandStorySection />
       </GradientSection>
 
+      {/* Coverage map + featured listings */}
       <GradientSection>
         <GeographicCoverageSection />
         <PropertyListingsSection />
       </GradientSection>
 
+      {/* Social proof */}
       <GradientSection>
         <TestimonialsSection />
       </GradientSection>
 
+      {/* Executive quote spotlight */}
       <GradientSection>
         <CEOQuoteSection />
       </GradientSection>
+      {/* Value props + email capture */}
       <GradientSection>
         <WhyFlatironSection />
         <EmailSubmissionSection />
       </GradientSection>
 
+      {/* Footer hero + global footer */}
       <HeroFooterSection />
       <Footer />
     </>
