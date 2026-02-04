@@ -43,7 +43,7 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function WhyFlatironSection() {
   return (
-    <section className="w-full py-20 bg-white">
+    <section className="w-full py-20">
       <div className="max-w-360 mx-auto px-20">
         {/* Section Header */}
         <div className="mb-12">
