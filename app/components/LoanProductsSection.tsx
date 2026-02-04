@@ -111,20 +111,22 @@ export default function LoanProductsSection() {
           <p className="text-xs font-medium uppercase text-black tracking-wide mb-8">
             OUR SOLUTIONS
           </p>
-          <div className="flex items-start justify-between mb-6">
+          <div className="mb-6">
             <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-6">
               The <span className="text-[#0066FF]">right loan</span> for the{" "}
               <span className="text-[#0066FF]">right strategy</span>.
             </h2>
+          </div>
+          <div className="flex justify-between items-center">
+            <p className="text-base text-[#707070] leading-normal max-w-200">
+              Whether you're flipping homes, building from the ground up, or
+              bridging to your next opportunity, we provide flexible financing
+              tailored to real estate investors and developers.
+            </p>
             <button className="px-8 py-3 bg-[#0050E6] text-white text-sm font-semibold uppercase rounded-full whitespace-nowrap">
               BOOK A CALL
             </button>
           </div>
-          <p className="text-base text-[#707070] leading-normal max-w-200">
-            Whether you're flipping homes, building from the ground up, or
-            bridging to your next opportunity, we provide flexible financing
-            tailored to real estate investors and developers.
-          </p>
         </div>
 
         {/* Product Grid */}

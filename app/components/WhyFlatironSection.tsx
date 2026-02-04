@@ -51,18 +51,18 @@ export default function WhyFlatironSection() {
             <AccentPill />
           </div>
 
-          <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
+          <p className="text-xs font-medium uppercase text-black tracking-wide mb-6">
             WHY FLATIRON
           </p>
 
           <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
             This is why investors{" "}
-            <span className="text-[#0066FF] underline">choose Flatiron.</span>
+            <span className="text-[#0066FF]">choose Flatiron.</span>
           </h2>
         </div>
 
         {/* 2x2 Value Props Grid */}
-        <div className="grid grid-cols-2 gap-x-16 gap-y-12">
+        <div className="grid grid-cols-2 gap-x-16 gap-y-10">
           {valueProps.map((prop, index) => (
             <ValuePropCard key={index} prop={prop} />
           ))}

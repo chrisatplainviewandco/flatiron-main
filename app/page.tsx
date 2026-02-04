@@ -42,9 +42,13 @@ export default function Home() {
         <TestimonialsSection />
       </GradientSection>
 
-      <CEOQuoteSection />
-
-      <WhyFlatironSection />
+      <GradientSection>
+        <CEOQuoteSection />
+      </GradientSection>
+      <GradientSection>
+        <WhyFlatironSection />
+        {/* Email Section here also */}
+      </GradientSection>
     </>
   );
 }
