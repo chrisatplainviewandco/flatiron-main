@@ -52,7 +52,7 @@ export default function Hero() {
               </a>
               <a
                 href="#login-ironlinc"
-                className="px-6 py-3 border-2 border-white/90 text-white text-sm font-semibold rounded-full backdrop-blur-3xl bg-white/15 hover:bg-white/25 hover:text-white transition-colors tracking-wider"
+                className="px-6 py-3 border-2 border-white/60 text-white text-sm font-semibold rounded-full bg-white/5 backdrop-blur-lg backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] hover:bg-white/10 hover:text-white transition-colors tracking-wider"
               >
                 LOGIN TO IRONLINC
               </a>

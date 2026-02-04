@@ -61,14 +61,14 @@ const properties: Property[] = [
 
 function PropertyCard({ property }: { property: Property }) {
   return (
-    <div className="shrink-0 w-[370px] bg-white rounded-2xl shadow-md overflow-hidden">
+    <div className="shrink-0 w-92.5border overflow-hidden">
       {/* Image with Tags */}
-      <div className="relative h-[210px]">
+      <div className="relative h-52.5">
         <Image
           src={property.image}
           alt={property.location}
           fill
-          className="object-cover"
+          className="object-cover border-8 overflow-hidden"
         />
         {/* Tags */}
         <div className="absolute bottom-3 left-3 flex gap-2">
@@ -96,7 +96,7 @@ function PropertyCard({ property }: { property: Property }) {
         <p className="text-sm text-[#707070] mb-4">{property.details}</p>
         <a
           href="#"
-          className="inline-flex items-center gap-1 text-base font-semibold text-[#0066FF]"
+          className="inline-flex items-center justify-center gap-1 w-[129px] h-6 text-base font-semibold text-[#0066FF] rounded-full"
         >
           VIEW DETAILS
           <ChevronRight className="w-4 h-4" />
@@ -120,55 +120,60 @@ export default function PropertyListingsSection() {
   };
 
   return (
-    <section className="w-full py-20 px-20 bg-[#F5F5F5]">
-      <div className="max-w-360 mx-auto">
-        {/* Header */}
-        <div className="mb-12">
-          <div className="mb-6">
-            <AccentPill />
+    <section className="w-full py-20 bg-[#F5F5F5]">
+      {/* Header - contained */}
+      <div className="max-w-360 mx-auto px-20 mb-12">
+        <div className="mb-6">
+          <AccentPill />
+        </div>
+        <div className="flex items-start justify-between">
+          <div>
+            <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
+              RECENTLY FUNDED
+            </p>
+            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-4">
+              Proven successes,{" "}
+              <span className="text-[#0066FF]">time and time again.</span>
+            </h2>
+            <p className="text-base text-[#707070] leading-relaxed max-w-2xl">
+              We apply a structured, high-volume investor outreach process
+              designed for best results. Here&apos;s how we turn investor
+              interest into capital raised.
+            </p>
           </div>
-          <div className="flex items-start justify-between">
-            <div>
-              <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
-                RECENTLY FUNDED
-              </p>
-              <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-4">
-                Proven successes,{" "}
-                <span className="text-[#0066FF]">time and time again.</span>
-              </h2>
-              <p className="text-base text-[#707070] leading-relaxed max-w-2xl">
-                We apply a structured, high-volume investor outreach process
-                designed for best results. Here&apos;s how we turn investor
-                interest into capital raised.
-              </p>
-            </div>
 
-            {/* Navigation Arrows */}
-            <div className="flex gap-3 mt-12">
-              <button
-                onClick={() => scroll("left")}
-                className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
-              >
-                <ChevronLeft className="w-5 h-5" />
-              </button>
-              <button
-                onClick={() => scroll("right")}
-                className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
-              >
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
+          {/* Navigation Arrows */}
+          <div className="flex gap-3 mt-12">
+            <button
+              onClick={() => scroll("left")}
+              className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              onClick={() => scroll("right")}
+              className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
           </div>
         </div>
+      </div>
 
-        {/* Carousel */}
+      {/* Carousel - full width with content-aligned padding */}
+      <div className="w-full overflow-hidden">
         <div
           ref={scrollRef}
-          className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-4"
-          style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+          className="flex gap-6 overflow-x-auto scroll-smooth pb-4"
+          style={{
+            paddingLeft: "max(80px, calc((100vw - 1440px) / 2 + 80px))",
+            paddingRight: "max(80px, calc((100vw - 1440px) / 2 + 80px))",
+            scrollbarWidth: "none",
+            msOverflowStyle: "none",
+          }}
         >
           {properties.map((property) => (
-            <div key={property.id} className="snap-start">
+            <div key={property.id} className="shrink-0">
               <PropertyCard property={property} />
             </div>
           ))}
