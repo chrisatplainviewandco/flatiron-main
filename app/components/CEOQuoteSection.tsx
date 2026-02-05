@@ -18,13 +18,7 @@ export default function CEOQuoteSection() {
 
           {/* Right - Quote Content */}
           <div>
-            <div className="mb-10">
-              <AccentPill />
-            </div>
-
-            <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
-              FROM OUR FOUNDER
-            </p>
+            <AccentPill eyebrow="FROM OUR FOUNDER" />
 
             <blockquote className="text-[32px] font-medium leading-[1.2] tracking-[-0.02em] mb-8">
               "Our mission has always been simple: give investors and builders

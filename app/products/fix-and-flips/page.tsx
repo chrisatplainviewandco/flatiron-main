@@ -3,6 +3,7 @@ import FixFlipsHero from "./FixFlipsHero";
 import FixFlipsStats from "./FixFlipsStats";
 import FixFlipsWhyUs from "./FixFlipsWhyUs";
 import FixFlipsLoanDetails from "./FixFlipsLoanDetails";
+import FixFlipsProcessSteps from "./FixFlipsProcessSteps";
 import GradientSection from "@/app/components/GradientSection";
 
 export default function FixFlipsPage() {
@@ -14,7 +15,13 @@ export default function FixFlipsPage() {
         <FixFlipsStats />
         <FixFlipsWhyUs />
       </GradientSection>
-      <FixFlipsLoanDetails />
+      <GradientSection>
+        <FixFlipsLoanDetails />
+      </GradientSection>
+
+      <GradientSection>
+        <FixFlipsProcessSteps />
+      </GradientSection>
     </>
   );
 }

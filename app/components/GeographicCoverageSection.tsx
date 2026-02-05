@@ -6,14 +6,9 @@ export default function GeographicCoverageSection() {
       <div className="max-w-360 mx-auto px-20">
         {/* Section Header - 2 Column */}
         <div className="mb-16">
-          <div className="mb-10">
-            <AccentPill />
-          </div>
+          <AccentPill eyebrow="OUR REACH" />
           <div className="grid grid-cols-2 gap-12 items-start">
             <div>
-              <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
-                OUR REACH
-              </p>
               <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
                 Nationwide <span className="text-[#0066FF]">reach.</span>
                 <br />

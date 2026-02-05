@@ -125,13 +125,7 @@ export default function TestimonialsSection() {
     <section className=" py-24">
       {/* Section Header - Contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
-        <div className="mb-10">
-          <AccentPill />
-        </div>
-
-        <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
-          OUR REVIEWS
-        </p>
+        <AccentPill eyebrow="OUR REVIEWS" eyebrowMargin="mb-6" />
 
         {/* Heading */}
         <h2 className="text-5xl font-semibold text-black mb-6">

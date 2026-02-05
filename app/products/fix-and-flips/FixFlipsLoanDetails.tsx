@@ -1,4 +1,5 @@
 import Image from "next/image";
+import AccentPill from "@/app/components/AccentPill";
 
 export default function FixFlipsLoanDetails() {
   const loanStats = [
@@ -37,13 +38,7 @@ export default function FixFlipsLoanDetails() {
           <div>
             {/* Header Section - constrained to left column */}
             <div className="mb-12">
-              {/* Blue accent bar */}
-              <div className="w-12 h-1 bg-primary-blue mb-4" />
-
-              {/* Eyebrow */}
-              <p className="text-xs font-semibold uppercase tracking-wide text-black mb-4">
-                By The Numbers
-              </p>
+              <AccentPill eyebrow="By The Numbers" eyebrowMargin="mb-4" />
 
               {/* Headline */}
               <h2 className="text-[40px] font-medium text-black leading-[1.2] tracking-[-0.02em]">

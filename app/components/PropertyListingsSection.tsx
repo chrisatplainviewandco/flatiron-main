@@ -123,14 +123,9 @@ export default function PropertyListingsSection() {
     <section className="w-full py-20">
       {/* Header - contained */}
       <div className="max-w-360 mx-auto px-20 mb-12">
-        <div className="mb-10">
-          <AccentPill />
-        </div>
+        <AccentPill eyebrow="RECENTLY FUNDED" eyebrowMargin="mb-6" />
         <div className="flex items-start justify-between">
           <div>
-            <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
-              RECENTLY FUNDED
-            </p>
             <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-4">
               Proven successes,{" "}
               <span className="text-[#0066FF]">time and time again.</span>
