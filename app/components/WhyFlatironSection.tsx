@@ -1,6 +1,9 @@
 "use client";
 
-import AccentPill from "./AccentPill";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+import SectionHeader from "./shared/SectionHeader";
+import Grid from "./shared/Grid";
 
 interface ValueProp {
   title: string;
@@ -32,9 +35,9 @@ const valueProps: ValueProp[] = [
 
 function ValuePropCard({ prop }: { prop: ValueProp }) {
   return (
-    <div className="border-l-4 border-[#0066FF] pl-6">
-      <h3 className="text-xl font-semibold text-black mb-2">{prop.title}</h3>
-      <p className="text-base text-[#707070] leading-[1.5] tracking-[-0.02em]">
+    <div className="border-l-4 border-primary-blue pl-6">
+      <h3 className="text-xl font-semibold text-neutral-black mb-2">{prop.title}</h3>
+      <p className="text-base text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
         {prop.description}
       </p>
     </div>
@@ -43,31 +46,24 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function WhyFlatironSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Section Header */}
         <div className="mb-12">
-          <div className="mb-10">
-            <AccentPill />
-          </div>
-
-          <p className="text-xs font-medium uppercase text-black tracking-wide mb-6">
-            WHY FLATIRON
-          </p>
-
-          <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
-            This is why investors{" "}
-            <span className="text-[#0066FF]">choose Flatiron.</span>
-          </h2>
+          <SectionHeader
+            eyebrow="WHY FLATIRON"
+            heading="This is why investors choose Flatiron."
+            highlightWords={['choose Flatiron']}
+          />
         </div>
 
         {/* 2x2 Value Props Grid */}
-        <div className="grid grid-cols-2 gap-x-16 gap-y-10">
+        <Grid columns={2} gap="lg" className="gap-x-16 gap-y-10">
           {valueProps.map((prop, index) => (
             <ValuePropCard key={index} prop={prop} />
           ))}
-        </div>
-      </div>
-    </section>
+        </Grid>
+      </Container>
+    </Section>
   );
 }

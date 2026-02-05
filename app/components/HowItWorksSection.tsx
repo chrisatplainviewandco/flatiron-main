@@ -1,4 +1,8 @@
-import AccentPill from "./AccentPill";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+import SectionHeader from "./shared/SectionHeader";
+import Button from "./shared/Button";
+import Card from "./shared/Card";
 
 interface Step {
   number: number;
@@ -29,49 +33,42 @@ const steps: Step[] = [
 
 function StepCard({ step }: { step: Step }) {
   return (
-    <div className="bg-white p-6 rounded-xl border border-[#0000001A] shadow-[0_1px_3px_rgba(0,0,0,0.04)]">
+    <Card padding="md">
       <div className="flex items-start gap-4">
-        <div className="w-8 h-8 bg-[#0050E6] rounded-full flex items-center justify-center shrink-0">
-          <span className="text-white text-sm font-semibold">
+        <div className="w-8 h-8 bg-primary-dark-blue rounded-full flex items-center justify-center shrink-0">
+          <span className="text-neutral-white text-sm font-semibold">
             {step.number}
           </span>
         </div>
         <div>
-          <h3 className="text-2xl font-medium text-black leading-[1.2] tracking-[-0.02em] mb-2">
+          <h3 className="text-2xl font-medium text-neutral-black leading-[1.2] tracking-[-0.02em] mb-2">
             {step.title}
           </h3>
-          <p className="text-base text-[#707070] leading-[1.5] tracking-[-0.02em]">
+          <p className="text-base text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
             {step.description}
           </p>
         </div>
       </div>
-    </div>
+    </Card>
   );
 }
 
 export default function HowItWorksSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <div className="grid grid-cols-2 gap-12 items-start">
           {/* Left Column - Header */}
           <div>
-            <div className="mb-10">
-              <AccentPill />
-            </div>
-            <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
-              HOW IT WORKS
-            </p>
-            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-6">
-              Get funded in{" "}
-              <span className="text-[#0066FF]">under 5 days.</span>
-            </h2>
-            <p className="text-base text-[#707070] leading-[1.5] tracking-[-0.02em] mb-8">
-              Here's how we turn capital raised into real returns.
-            </p>
-            <button className="px-8 py-3 bg-[#0050E6] text-white text-sm font-semibold uppercase rounded-full">
+            <SectionHeader
+              eyebrow="HOW IT WORKS"
+              heading="Get funded in under 5 days."
+              highlightWords={['under 5 days']}
+              description="Here's how we turn capital raised into real returns."
+            />
+            <Button variant="primary" size="md" className="mt-8 uppercase">
               BOOK A CALL
-            </button>
+            </Button>
           </div>
 
           {/* Right Column - Steps */}
@@ -81,7 +78,7 @@ export default function HowItWorksSection() {
             ))}
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

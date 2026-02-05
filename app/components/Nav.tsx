@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Logo from "./Logo";
 import { ChevronDown } from "lucide-react";
+import Button from "./shared/Button";
 
 /**
  * Fixed navigation bar with scroll-aware styling
@@ -61,7 +62,7 @@ export default function Nav() {
                 className={`
                 text-base font-normal leading-normal tracking-[-0.02em]
                 flex items-center gap-1 hover:opacity-80 transition-all duration-300
-                ${isScrolled ? "text-black" : "text-white"}
+                ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
               `}
               >
                 {item}
@@ -73,12 +74,9 @@ export default function Nav() {
           {/* Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
           <div className="flex items-center gap-4">
             {/* Primary CTA: Login button (solid blue) */}
-            <a
-              href="#login"
-              className="px-6 py-2.5 bg-[#0050E6] text-white text-sm font-bold rounded-full hover:bg-[#0040B8] transition-colors tracking-wide"
-            >
+            <Button variant="primary" size="sm" href="#login" className="font-bold tracking-wide">
               LOGIN
-            </a>
+            </Button>
             {/* Secondary CTA: Get Rate (frosted glass effect, adapts to scroll state) */}
             <a
               href="#get-rate"
@@ -88,8 +86,8 @@ export default function Nav() {
               shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] transition-all duration-300 tracking-wide
               ${
                 isScrolled
-                  ? "border-black/20 text-black bg-white/20 hover:bg-white/30"
-                  : "border-white/60 text-white bg-white/10 hover:bg-white/20"
+                  ? "border-black/20 text-neutral-black bg-white/20 hover:bg-white/30"
+                  : "border-white/60 text-neutral-white bg-white/10 hover:bg-white/20"
               }
             `}
             >

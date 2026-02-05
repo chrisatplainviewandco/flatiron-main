@@ -1,0 +1,37 @@
+import React from 'react';
+
+interface SectionProps {
+  children: React.ReactNode;
+  className?: string;
+  paddingY?: 'none' | 'sm' | 'md' | 'lg';
+  background?: 'white' | 'gray' | 'navy' | 'transparent';
+}
+
+const Section: React.FC<SectionProps> = ({
+  children,
+  className = '',
+  paddingY = 'lg',
+  background = 'transparent',
+}) => {
+  const paddingStyles = {
+    none: '',
+    sm: 'py-10',
+    md: 'py-16',
+    lg: 'py-20',
+  };
+
+  const backgroundStyles = {
+    white: 'bg-neutral-white',
+    gray: 'bg-neutral-gray-100',
+    navy: 'bg-navy-900',
+    transparent: '',
+  };
+
+  return (
+    <section className={`w-full ${paddingStyles[paddingY]} ${backgroundStyles[background]} ${className}`.trim()}>
+      {children}
+    </section>
+  );
+};
+
+export default Section;

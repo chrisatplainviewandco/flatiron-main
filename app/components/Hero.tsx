@@ -1,6 +1,7 @@
 "use client";
 
 import { useVideoAutoplay } from "../hooks/useVideoAutoplay";
+import Button from "./shared/Button";
 
 export default function Hero() {
   const videoRef = useVideoAutoplay();
@@ -44,18 +45,12 @@ export default function Hero() {
 
             {/* CTA Buttons */}
             <div className="flex items-center gap-4">
-              <a
-                href="#get-quote"
-                className="px-6 py-3 bg-white text-black text-sm font-medium rounded-full hover:bg-gray-100 transition-colors"
-              >
+              <Button variant="ghost" size="md" href="#get-quote">
                 GET A QUOTE
-              </a>
-              <a
-                href="#login-ironlinc"
-                className="px-6 py-3 border-2 border-white/60 text-white text-sm font-semibold rounded-full bg-white/5 backdrop-blur-lg backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] hover:bg-white/10 hover:text-white transition-colors tracking-wider"
-              >
+              </Button>
+              <Button variant="frosted" size="md" href="#login-ironlinc" className="tracking-wider">
                 LOGIN TO IRONLINC
-              </a>
+              </Button>
             </div>
           </div>
         </div>

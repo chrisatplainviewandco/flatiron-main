@@ -1,6 +1,12 @@
 import Image from "next/image";
-import { Check, ChevronRight } from "lucide-react";
-import AccentPill from "./AccentPill";
+import { Check } from "lucide-react";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+import SectionHeader from "./shared/SectionHeader";
+import Button from "./shared/Button";
+import Card from "./shared/Card";
+import CTALink from "./shared/CTALink";
+import Grid from "./shared/Grid";
 
 /**
  * Loan product data structure
@@ -77,7 +83,7 @@ const loanProducts: LoanProduct[] = [
  */
 function LoanProductCard({ product }: { product: LoanProduct }) {
   return (
-    <div className="bg-white rounded-xl border border-[#0000001A] shadow-[0_1px_3px_rgba(0,0,0,0.04)] overflow-hidden">
+    <Card padding="none" className="overflow-hidden">
       {/* Product Image */}
       <div className="relative w-full h-70">
         <Image
@@ -91,12 +97,12 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
       {/* Card Content */}
       <div className="p-6">
         {/* Product Title */}
-        <h3 className="text-2xl font-medium text-black mb-3">
+        <h3 className="text-2xl font-medium text-neutral-black mb-3">
           {product.title}
         </h3>
 
         {/* Description */}
-        <p className="text-base text-[#707070] leading-normal mb-6">
+        <p className="text-base text-neutral-gray-600 leading-normal mb-6">
           {product.description}
         </p>
 
@@ -104,22 +110,16 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
         <ul className="space-y-3 mb-6">
           {product.features.map((feature, index) => (
             <li key={index} className="flex items-start gap-2">
-              <Check className="w-5 h-5 text-[#0066FF] shrink-0 mt-0.5" />
-              <span className="text-base text-black">{feature}</span>
+              <Check className="w-5 h-5 text-primary-blue shrink-0 mt-0.5" />
+              <span className="text-base text-neutral-black">{feature}</span>
             </li>
           ))}
         </ul>
 
         {/* CTA Link */}
-        <a
-          href="#"
-          className="inline-flex items-center gap-1 text-sm font-semibold text-[#0066FF]"
-        >
-          Learn more
-          <ChevronRight className="w-4 h-4" />
-        </a>
+        <CTALink href="#">Learn more</CTALink>
       </div>
-    </div>
+    </Card>
   );
 }
 
@@ -131,48 +131,36 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
  */
 export default function LoanProductsSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Section Header */}
         <div className="mb-16">
-          {/* Visual accent element */}
-          <div className="mb-10">
-            <AccentPill />
-          </div>
-
-          {/* Section Label: "OUR SOLUTIONS" */}
-          <p className="text-xs font-medium uppercase text-black tracking-wide mb-8">
-            OUR SOLUTIONS
-          </p>
-
-          {/* Section Headline */}
-          <div className="mb-6">
-            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-6">
-              The <span className="text-[#0066FF]">right loan</span> for the{" "}
-              <span className="text-[#0066FF]">right strategy</span>.
-            </h2>
-          </div>
+          <SectionHeader
+            eyebrow="OUR SOLUTIONS"
+            heading="The right loan for the right strategy."
+            highlightWords={['right loan', 'right strategy']}
+          />
 
           {/* Description + CTA Button */}
-          <div className="flex justify-between items-center">
-            <p className="text-base text-[#707070] leading-normal max-w-200">
-              Whether you're flipping homes, building from the ground up, or
+          <div className="flex justify-between items-center mt-6">
+            <p className="text-base text-neutral-gray-600 leading-normal max-w-200">
+              Whether you&apos;re flipping homes, building from the ground up, or
               bridging to your next opportunity, we provide flexible financing
               tailored to real estate investors and developers.
             </p>
-            <button className="px-8 py-3 bg-[#0050E6] text-white text-sm font-semibold uppercase rounded-full whitespace-nowrap">
+            <Button variant="primary" size="md" className="uppercase">
               BOOK A CALL
-            </button>
+            </Button>
           </div>
         </div>
 
         {/* Product Grid: 2 columns × 2 rows */}
-        <div className="grid grid-cols-2 gap-6">
+        <Grid columns={2} gap="md">
           {loanProducts.map((product) => (
             <LoanProductCard key={product.id} product={product} />
           ))}
-        </div>
-      </div>
-    </section>
+        </Grid>
+      </Container>
+    </Section>
   );
 }

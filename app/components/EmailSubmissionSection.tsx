@@ -1,34 +1,31 @@
-import AccentPill from "./AccentPill";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+import SectionHeader from "./shared/SectionHeader";
+import Button from "./shared/Button";
 
 export default function EmailSubmissionSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <div className="grid grid-cols-2 gap-16 items-start">
           {/* Left - Text Content */}
           <div>
-            <div className="mb-10">
-              <AccentPill />
-            </div>
-            <p className="text-xs font-semibold uppercase text-black tracking-wide mb-6">
-              CONTACT US
-            </p>
-            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-4">
-              Let&apos;s <span className="text-[#0066FF]">make it happen.</span>
-            </h2>
-            <p className="text-base text-[#707070] leading-relaxed">
-              Discover how we turn capital raised into real returns.
-            </p>
+            <SectionHeader
+              eyebrow="CONTACT US"
+              heading="Let's make it happen."
+              highlightWords={['make it happen']}
+              description="Discover how we turn capital raised into real returns."
+            />
           </div>
 
           {/* Right - Form Card */}
-          <div className="bg-white rounded-2xl p-8 shadow-sm border border-[#E5E5E5] mt-[88px]">
+          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-neutral-gray-200 mt-[88px]">
             <form className="space-y-4">
               {/* Name */}
               <input
                 type="text"
                 placeholder="Name"
-                className="w-full px-4 py-3 border border-[#E5E5E5] rounded-lg text-base placeholder:text-[#999999]"
+                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
               />
 
               {/* Email + Phone Row */}
@@ -36,12 +33,12 @@ export default function EmailSubmissionSection() {
                 <input
                   type="email"
                   placeholder="Email"
-                  className="w-full px-4 py-3 border border-[#E5E5E5] rounded-lg text-base placeholder:text-[#999999]"
+                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
                 />
                 <input
                   type="tel"
                   placeholder="Phone (optional)"
-                  className="w-full px-4 py-3 border border-[#E5E5E5] rounded-lg text-base placeholder:text-[#999999]"
+                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
                 />
               </div>
 
@@ -49,20 +46,17 @@ export default function EmailSubmissionSection() {
               <textarea
                 placeholder="Enter a message"
                 rows={5}
-                className="w-full px-4 py-3 border border-[#E5E5E5] rounded-lg text-base placeholder:text-[#999999] resize-y"
+                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400 resize-y"
               />
 
               {/* Submit Button */}
-              <button
-                type="button"
-                className="w-full px-8 py-3.5 bg-[#0050E6] text-white text-sm font-bold uppercase rounded-full hover:bg-[#0040B8] transition-colors tracking-wide"
-              >
+              <Button variant="primary" fullWidth className="uppercase font-bold">
                 BOOK A CALL
-              </button>
+              </Button>
             </form>
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

@@ -1,6 +1,9 @@
 import Image from "next/image";
-import { ChevronRight } from "lucide-react";
-import AccentPill from "./AccentPill";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+import SectionHeader from "./shared/SectionHeader";
+import CTALink from "./shared/CTALink";
+import Grid from "./shared/Grid";
 
 interface ClientType {
   id: string;
@@ -44,44 +47,36 @@ function ClientCard({ client }: { client: ClientType }) {
           className="object-cover"
         />
       </div>
-      <h3 className="text-2xl font-semibold text-black mb-3">
+      <h3 className="text-2xl font-semibold text-neutral-black mb-3">
         {client.title}
       </h3>
-      <p className="text-base text-[#707070] leading-relaxed mb-4">
+      <p className="text-base text-neutral-gray-600 leading-relaxed mb-4">
         {client.description}
       </p>
-      <a
-        href="#"
-        className="inline-flex items-center gap-1 text-base text-[#0066FF]"
-      >
-        Learn more
-        <ChevronRight className="w-4 h-4" />
-      </a>
+      <CTALink href="#">Learn more</CTALink>
     </div>
   );
 }
 
 export default function WhoWeWorkWithSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <div className="mb-16">
-          <div className="mb-10">
-            <AccentPill />
-          </div>
           <div className="grid grid-cols-2 gap-12 items-start">
             <div>
-              <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
-                OUR CLIENTS
-              </p>
-              <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
-                Capital for <span className="text-[#0066FF]">every role</span>.
-                <br />
-                Success for <span className="text-[#0066FF]">every client</span>
-                .
-              </h2>
+              <SectionHeader
+                eyebrow="OUR CLIENTS"
+                heading={
+                  <>
+                    Capital for <span className="text-primary-blue">every role</span>.
+                    <br />
+                    Success for <span className="text-primary-blue">every client</span>.
+                  </>
+                }
+              />
             </div>
-            <p className="text-base text-[#707070] leading-relaxed pt-14">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-14">
               Flatiron is the definitive choice for investors and brokers alike.
               We drive your real estate success through specialized capital,
               expert guidance, and unmatched service. No excuses, just
@@ -90,12 +85,12 @@ export default function WhoWeWorkWithSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-3 gap-6">
+        <Grid columns={3} gap="md">
           {clientTypes.map((client) => (
             <ClientCard key={client.id} client={client} />
           ))}
-        </div>
-      </div>
-    </section>
+        </Grid>
+      </Container>
+    </Section>
   );
 }
