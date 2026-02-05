@@ -30,7 +30,7 @@ export default function FixFlipsProcessSteps() {
         <div className="grid grid-cols-2 gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
-            <h2 className="text-[48px] font-medium text-black leading-[1.2] tracking-[-0.02em] mb-4">
+            <h2 className="text-display-md text-neutral-black mb-4">
               How fast can we close?
             </h2>
 
@@ -54,7 +54,7 @@ export default function FixFlipsProcessSteps() {
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-xl font-medium text-black leading-tight mb-1">
+                    <h3 className="text-xl font-medium text-neutral-black leading-tight mb-1">
                       {step.title}
                     </h3>
                     <p className="text-base text-neutral-gray-600 leading-relaxed">

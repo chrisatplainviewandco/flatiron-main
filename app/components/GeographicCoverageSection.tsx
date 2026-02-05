@@ -9,13 +9,13 @@ export default function GeographicCoverageSection() {
           <AccentPill eyebrow="OUR REACH" />
           <div className="grid grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
-                Nationwide <span className="text-[#0066FF]">reach.</span>
+              <h2 className="text-display-md">
+                Nationwide <span className="text-primary-blue">reach.</span>
                 <br />
-                Local <span className="text-[#0066FF]">expertise.</span>
+                Local <span className="text-primary-blue">expertise.</span>
               </h2>
             </div>
-            <p className="text-base text-[#707070] leading-relaxed pt-14">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-14">
               Real estate is local, but your access to capital shouldn&apos;t be
               limited by zip code. We combine the strength of a national balance
               sheet with deep, market-specific underwriting knowledge. Whether

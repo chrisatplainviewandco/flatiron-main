@@ -30,7 +30,7 @@ export default function FixFlipsHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-[72px] font-light text-white leading-tight tracking-tight mb-6">
+          <h1 className="text-display-xl font-light text-white mb-6">
             Don't let slow capital kill your deal.
           </h1>
 

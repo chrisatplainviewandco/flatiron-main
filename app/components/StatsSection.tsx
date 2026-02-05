@@ -21,11 +21,11 @@ export default function StatsSection() {
           {stats.map((stat, index) => (
             <div key={index} className="text-left">
               {/* Large number in brand blue */}
-              <div className="text-[72px] font-normal text-[#0066FF] leading-[1.2] tracking-[-0.02em]">
+              <div className="text-display-xl font-normal text-primary-blue">
                 {stat.number}
               </div>
               {/* Supporting label in black */}
-              <div className="text-[18px] font-medium text-black leading-[1.2] tracking-[-0.02em] mt-2">
+              <div className="text-body-lg font-medium text-neutral-black mt-2">
                 {stat.label}
               </div>
             </div>

@@ -41,7 +41,7 @@ export default function FixFlipsLoanDetails() {
               <AccentPill eyebrow="By The Numbers" />
 
               {/* Headline */}
-              <h2 className="text-[40px] font-medium text-black leading-[1.2] tracking-[-0.02em]">
+              <h2 className="text-heading-xl font-medium text-neutral-black">
                 Simply qualify and{" "}
                 <span className="text-primary-blue">
                   get moving immediately.
@@ -59,7 +59,7 @@ export default function FixFlipsLoanDetails() {
                   <p className="text-xs font-semibold uppercase tracking-wide text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-[32px] font-medium text-black leading-tight">
+                  <p className="text-heading-lg text-neutral-black">
                     {stat.value}
                   </p>
                   {stat.subtext && (
@@ -85,14 +85,14 @@ export default function FixFlipsLoanDetails() {
 
         {/* Ideal For - Centered Full Width */}
         <div className="mt-8 text-center">
-          <p className="text-lg font-normal text-black leading-[1.5] tracking-[-0.02em] mb-4">
+          <p className="text-lg font-normal text-neutral-black leading-[1.5] tracking-[-0.02em] mb-4">
             Ideal for
           </p>
           <div className="flex justify-center gap-30 mt-6">
             {idealFor.map((item, index) => (
               <p
                 key={index}
-                className="text-lg font-normal text-black leading-[1.5] tracking-[-0.02em]"
+                className="text-lg font-normal text-neutral-black leading-[1.5] tracking-[-0.02em]"
               >
                 {item}
               </p>

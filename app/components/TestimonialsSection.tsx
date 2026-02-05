@@ -18,16 +18,16 @@ function TestimonialCard({
   testimonial: Testimonial;
   index: number;
 }) {
-  const bgColor = index % 2 === 0 ? "bg-white" : "bg-[#e9ecf2]";
+  const bgColor = index % 2 === 0 ? "bg-white" : "bg-accent-lighter-blue";
 
   return (
     <div
-      className={`shrink-0 w-95 rounded-2xl shadow-sm p-8 border border-[#E5E5E5] ${bgColor} flex flex-col`}
+      className={`shrink-0 w-95 rounded-2xl shadow-sm p-8 border border-neutral-gray-200 ${bgColor} flex flex-col`}
     >
       {/* 5 Blue Stars */}
       <div className="flex gap-1 mb-4">
         {[...Array(5)].map((_, i) => (
-          <Star key={i} className="w-5 h-5 text-[#0066FF] fill-[#0066FF]" />
+          <Star key={i} className="w-5 h-5 text-primary-blue fill-primary-blue" />
         ))}
       </div>
 
@@ -128,12 +128,12 @@ export default function TestimonialsSection() {
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
-        <h2 className="text-5xl font-semibold text-black mb-6">
-          What our <span className="text-[#0066FF]">clients are saying.</span>
+        <h2 className="text-5xl font-semibold text-neutral-black mb-6">
+          What our <span className="text-primary-blue">clients are saying.</span>
         </h2>
 
         {/* Subtitle */}
-        <p className="text-lg text-[#707070] max-w-2xl">
+        <p className="text-lg text-neutral-gray-600 max-w-2xl">
           Trusted by companies around the world. See what our clients have to
           say about working with Flatiron Real Estate.
         </p>

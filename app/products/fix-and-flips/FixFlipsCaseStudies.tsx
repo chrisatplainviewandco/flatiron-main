@@ -24,9 +24,9 @@ export default function FixFlipsCaseStudies() {
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-[48px] font-medium text-black leading-[1.2] tracking-[-0.02em] mb-8">
-          <span className="font-semibold text-[#0066FF]">Real results</span> for
-          the <span className="font-semibold text-[#0066FF]">real world</span>.
+        <h2 className="text-display-md text-neutral-black mb-8">
+          <span className="font-semibold text-primary-blue">Real results</span> for
+          the <span className="font-semibold text-primary-blue">real world</span>.
         </h2>
 
         {/* Cards Grid */}
@@ -48,25 +48,25 @@ export default function FixFlipsCaseStudies() {
 
               {/* Content */}
               <div className="p-8">
-                <h3 className="text-[22px] font-medium text-black mb-6">
+                <h3 className="text-heading-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
                 {/* Challenge/Result Grid */}
                 <div className="grid grid-cols-2 gap-8 mb-6">
                   <div>
-                    <p className="text-sm font-medium uppercase text-[#707070] tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Challenge
                     </p>
-                    <p className="text-base font-normal text-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
                       {study.challenge}
                     </p>
                   </div>
                   <div>
-                    <p className="text-sm font-medium uppercase text-[#707070] tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
-                    <p className="text-base font-normal text-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>
@@ -75,7 +75,7 @@ export default function FixFlipsCaseStudies() {
                 {/* Learn More Link */}
                 <a
                   href="#"
-                  className="inline-flex items-center gap-1 text-[#0066FF] text-base font-medium hover:underline"
+                  className="inline-flex items-center gap-1 text-primary-blue text-base font-medium hover:underline"
                 >
                   Learn more
                   <ChevronRight className="w-4 h-4" />

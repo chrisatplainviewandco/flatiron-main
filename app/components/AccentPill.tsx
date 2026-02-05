@@ -13,9 +13,9 @@ interface AccentPillProps {
 export default function AccentPill({ eyebrow }: AccentPillProps) {
   return (
     <div>
-      <div className="w-12 h-2 bg-[#0066FF] rounded-full mb-8"></div>
+      <div className="w-12 h-2 bg-primary-blue rounded-full mb-8"></div>
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
+        <p className="text-xs font-semibold uppercase text-neutral-black tracking-wide mb-8">
           {eyebrow}
         </p>
       )}

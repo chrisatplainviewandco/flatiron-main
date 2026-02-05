@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#030A33] text-white">
+    <footer className="w-full bg-navy-950 text-white">
       {/* Main Footer Content */}
       <div className="max-w-360 mx-auto px-20 pb-12 pt-20">
         {/* Logo */}
@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="grid grid-cols-5 gap-6">
           {/* Column 1: Loan Programs */}
           <div>
-            <h3 className="text-[#6B9FFF] text-lg font-semibold mb-6">
+            <h3 className="text-footer-link text-lg font-semibold mb-6">
               Loan Programs
             </h3>
             <ul className="space-y-4">
@@ -54,7 +54,7 @@ export default function Footer() {
 
           {/* Column 2: Our Partners */}
           <div>
-            <h3 className="text-[#6B9FFF] text-lg font-semibold mb-6">
+            <h3 className="text-footer-link text-lg font-semibold mb-6">
               Our Partners
             </h3>
             <ul className="space-y-4">
@@ -78,7 +78,7 @@ export default function Footer() {
 
           {/* Column 3: Quick Links */}
           <div>
-            <h3 className="text-[#6B9FFF] text-lg font-semibold mb-6">
+            <h3 className="text-footer-link text-lg font-semibold mb-6">
               Quick Links
             </h3>
             <ul className="space-y-4">
@@ -97,7 +97,7 @@ export default function Footer() {
 
           {/* Column 4: Our Company */}
           <div>
-            <h3 className="text-[#6B9FFF] text-lg font-semibold mb-6">
+            <h3 className="text-footer-link text-lg font-semibold mb-6">
               Our Company
             </h3>
             <ul className="space-y-4">
@@ -126,7 +126,7 @@ export default function Footer() {
 
           {/* Column 5: Contact Us */}
           <div>
-            <h3 className="text-[#6B9FFF] text-lg font-semibold mb-6">
+            <h3 className="text-footer-link text-lg font-semibold mb-6">
               Contact Us
             </h3>
             <ul className="space-y-4">

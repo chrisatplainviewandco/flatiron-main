@@ -32,10 +32,10 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
   return (
     <div>
-      <h3 className="text-2xl font-semibold text-black mb-2">
+      <h3 className="text-2xl font-semibold text-neutral-black mb-2">
         {prop.title}
       </h3>
-      <p className="text-base text-[#707070] leading-relaxed mb-6">
+      <p className="text-base text-neutral-gray-600 leading-relaxed mb-6">
         {prop.description}
       </p>
       <div className="relative w-full aspect-[4/3] overflow-hidden rounded-xl">
@@ -54,19 +54,19 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function BrandStorySection() {
   return (
-    <section className="w-full py-20 bg-[#fbfbfb]">
+    <section className="w-full py-20 bg-neutral-gray-100">
       <div className="max-w-360 mx-auto px-20">
         {/* Section Header - 2 Column */}
         <div className="mb-16">
           <AccentPill eyebrow="OUR SOLUTIONS" />
           <div className="grid grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em]">
+              <h2 className="text-display-md">
                 Flatiron is the{" "}
-                <span className="text-[#0066FF]">future of lending.</span>
+                <span className="text-primary-blue">future of lending.</span>
               </h2>
             </div>
-            <p className="text-base text-[#707070] leading-relaxed pt-14">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-14">
               Real estate moves fast. Your lender should too. Our proprietary
               IronLinc platform streamlines underwriting, giving you
               transparency from application to draw management.

@@ -40,9 +40,9 @@ export default function FixFlipsLoanStrategy() {
         {/* Header */}
         <AccentPill eyebrow="The Process" />
 
-        <h2 className="text-[48px] font-medium text-black leading-[1.2] tracking-[-0.02em] mb-8">
-          The <span className="font-semibold text-[#0066FF]">right loan</span> for the{" "}
-          <span className="font-semibold text-[#0066FF]">right strategy</span>.
+        <h2 className="text-display-md text-neutral-black mb-8">
+          The <span className="font-semibold text-primary-blue">right loan</span> for the{" "}
+          <span className="font-semibold text-primary-blue">right strategy</span>.
         </h2>
 
         {/* Tab Buttons */}
@@ -51,8 +51,8 @@ export default function FixFlipsLoanStrategy() {
             onClick={() => setActiveTab("investor")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "investor"
-                ? "bg-[#0066FF] text-white"
-                : "bg-white border border-neutral-gray-300 text-black hover:bg-neutral-gray-100"
+                ? "bg-primary-blue text-white"
+                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I Am An Investor
@@ -61,8 +61,8 @@ export default function FixFlipsLoanStrategy() {
             onClick={() => setActiveTab("broker")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "broker"
-                ? "bg-[#0066FF] text-white"
-                : "bg-white border border-neutral-gray-300 text-black hover:bg-neutral-gray-100"
+                ? "bg-primary-blue text-white"
+                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I Am A Broker/Agent
@@ -75,10 +75,10 @@ export default function FixFlipsLoanStrategy() {
             <div key={index} className="grid grid-cols-2 gap-16">
               {/* Left - Benefit Block */}
               <div className="flex flex-col justify-start">
-                <h3 className="text-2xl font-semibold text-black mb-3">
+                <h3 className="text-2xl font-semibold text-neutral-black mb-3">
                   {item.title}
                 </h3>
-                <p className="text-base text-[#3D3D47] leading-relaxed">
+                <p className="text-base text-neutral-gray-900 leading-relaxed">
                   {item.description}
                 </p>
               </div>

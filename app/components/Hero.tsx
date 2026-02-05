@@ -32,7 +32,7 @@ export default function Hero() {
       <div className="relative z-10 h-full flex flex-col justify-center py-20">
         <div className="max-w-360 mx-auto px-20 w-full">
           <div className="max-w-4xl">
-            <h1 className="text-[72px] font-medium text-white leading-none tracking-[-0.02em] mb-6">
+            <h1 className="text-display-xl text-white mb-6">
               Move Fast.
               <br />
               Build Faster.

@@ -79,24 +79,24 @@ function PropertyCard({ property }: { property: Property }) {
           {property.tags.map((tag) => (
             <span
               key={tag}
-              className="px-3 py-1 text-[11px] font-medium uppercase text-black border border-black rounded-full"
+              className="px-3 py-1 text-[11px] font-medium uppercase text-neutral-black border border-neutral-black rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
-        <p className="text-xs font-semibold uppercase text-[#707070] tracking-wide mb-2">
+        <p className="text-xs font-semibold uppercase text-neutral-gray-600 tracking-wide mb-2">
           {property.location}
         </p>
-        <p className="text-2xl font-bold text-black mb-2">{property.price}</p>
-        <p className="text-base font-medium text-black mb-1">
+        <p className="text-2xl font-bold text-neutral-black mb-2">{property.price}</p>
+        <p className="text-base font-medium text-neutral-black mb-1">
           {property.address}
         </p>
-        <p className="text-base text-black mb-2">{property.cityState}</p>
-        <p className="text-sm text-[#707070] mb-4">{property.details}</p>
+        <p className="text-base text-neutral-black mb-2">{property.cityState}</p>
+        <p className="text-sm text-neutral-gray-600 mb-4">{property.details}</p>
         <a
           href="#"
-          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-[#0066FF] rounded-full"
+          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-primary-blue rounded-full"
         >
           VIEW DETAILS
           <ChevronRight className="w-4 h-4" />
@@ -126,11 +126,11 @@ export default function PropertyListingsSection() {
         <AccentPill eyebrow="RECENTLY FUNDED" />
         <div className="flex items-start justify-between">
           <div>
-            <h2 className="text-[48px] font-medium leading-[1.2] tracking-[-0.02em] mb-4">
+            <h2 className="text-display-md mb-4">
               Proven successes,{" "}
-              <span className="text-[#0066FF]">time and time again.</span>
+              <span className="text-primary-blue">time and time again.</span>
             </h2>
-            <p className="text-base text-[#707070] leading-relaxed max-w-2xl">
+            <p className="text-base text-neutral-gray-600 leading-relaxed max-w-2xl">
               We apply a structured, high-volume investor outreach process
               designed for best results. Here&apos;s how we turn investor
               interest into capital raised.
@@ -141,13 +141,13 @@ export default function PropertyListingsSection() {
           <div className="flex gap-3 mt-12">
             <button
               onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
+              className="w-12 h-12 rounded-full border border-neutral-gray-200 bg-white flex items-center justify-center hover:bg-primary-blue hover:border-primary-blue hover:text-white transition-colors"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
             <button
               onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full border border-[#E5E5E5] bg-white flex items-center justify-center hover:bg-[#0066FF] hover:border-[#0066FF] hover:text-white transition-colors"
+              className="w-12 h-12 rounded-full border border-neutral-gray-200 bg-white flex items-center justify-center hover:bg-primary-blue hover:border-primary-blue hover:text-white transition-colors"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
