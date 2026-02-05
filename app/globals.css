@@ -46,7 +46,7 @@
   --font-size-display-lg: 3.75rem;
   --font-size-display-md: 3rem;
   --font-size-heading-xl: 2.25rem;
-  --font-size-heading-lg: 1.875rem;
+  --font-size-heading-lg: 2rem;
   --font-size-heading-md: 1.5rem;
   --font-size-heading-sm: 1.25rem;
   --font-size-body-lg: 1.125rem;
@@ -57,8 +57,15 @@
 
   /* Line Heights */
   --line-height-tight: 1.2;
+  --line-height-headings: 1.3;
+  --line-height-medium: 1.4;
   --line-height-normal: 1.5;
   --line-height-relaxed: 1.6;
+
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-headings: -0.01em;
+  --letter-spacing-eyebrow: 0.1em;
 
   /* Spacing Scale */
   --spacing-section-y: 5rem;
@@ -75,6 +82,101 @@
 
   /* Font Family */
   --font-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Typography Utilities - Semantic Classes */
+@utility text-display-xl {
+  font-size: var(--font-size-display-xl);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+@utility text-display-lg {
+  font-size: var(--font-size-display-lg);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+@utility text-display-md {
+  font-size: var(--font-size-display-md);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+@utility text-heading-lg {
+  font-size: var(--font-size-heading-lg);
+  font-weight: 600;
+  line-height: var(--line-height-headings);
+  letter-spacing: var(--letter-spacing-headings);
+}
+
+@utility text-heading-md {
+  font-size: var(--font-size-heading-md);
+  font-weight: 600;
+  line-height: var(--line-height-medium);
+}
+
+@utility text-body-lg {
+  font-size: var(--font-size-body-lg);
+  font-weight: 400;
+  line-height: var(--line-height-normal);
+}
+
+@utility text-body-md {
+  font-size: var(--font-size-body-md);
+  font-weight: 400;
+  line-height: var(--line-height-normal);
+}
+
+@utility text-eyebrow {
+  font-size: var(--font-size-eyebrow);
+  font-weight: 600;
+  line-height: var(--line-height-medium);
+  letter-spacing: var(--letter-spacing-eyebrow);
+  text-transform: uppercase;
+}
+
+/* Typography Utilities - Size-based Aliases */
+@utility text-72 {
+  font-size: var(--font-size-display-xl);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+@utility text-48 {
+  font-size: var(--font-size-display-md);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+@utility text-32 {
+  font-size: var(--font-size-heading-lg);
+  font-weight: 600;
+  line-height: var(--line-height-headings);
+  letter-spacing: var(--letter-spacing-headings);
+}
+
+@utility text-24 {
+  font-size: var(--font-size-heading-md);
+  font-weight: 600;
+  line-height: var(--line-height-medium);
+}
+
+@utility text-18 {
+  font-size: var(--font-size-body-lg);
+  font-weight: 400;
+  line-height: var(--line-height-normal);
+}
+
+@utility text-16 {
+  font-size: var(--font-size-body-md);
+  font-weight: 400;
+  line-height: var(--line-height-normal);
 }
 
 body {
