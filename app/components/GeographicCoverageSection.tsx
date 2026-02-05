@@ -1,9 +1,11 @@
+import Section from "./shared/Section";
+import Container from "./shared/Container";
 import AccentPill from "./AccentPill";
 
 export default function GeographicCoverageSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Section Header - 2 Column */}
         <div className="mb-16">
           <AccentPill eyebrow="OUR REACH" />
@@ -33,7 +35,7 @@ export default function GeographicCoverageSection() {
             className="w-full h-auto"
           />
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

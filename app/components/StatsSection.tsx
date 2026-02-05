@@ -1,3 +1,6 @@
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+
 /**
  * Social proof section displaying key metrics
  * - Four-column grid layout
@@ -14,8 +17,8 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="w-full py-14">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="none" className="py-14">
+      <Container>
         {/* Four-column grid: each stat has a large number + label */}
         <div className="grid grid-cols-4 gap-6">
           {stats.map((stat, index) => (
@@ -31,7 +34,7 @@ export default function StatsSection() {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

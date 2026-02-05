@@ -1,11 +1,13 @@
 "use client";
 
+import Section from "./shared/Section";
+import Container from "./shared/Container";
 import AccentPill from "./AccentPill";
 
 export default function CEOQuoteSection() {
   return (
-    <section className="bg-off-white w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg" background="off-white">
+      <Container>
         <div className="grid grid-cols-2 gap-16 items-center">
           {/* Left - CEO Photo */}
           <div>
@@ -36,7 +38,7 @@ export default function CEOQuoteSection() {
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

@@ -1,3 +1,6 @@
+import Section from "./shared/Section";
+import Container from "./shared/Container";
+
 /**
  * Feature section with prominent headline + supporting body text
  * - Two-column layout (left: headline, right: body)
@@ -6,8 +9,8 @@
  */
 export default function BigTextSection() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <div className="grid grid-cols-2 gap-12 items-start">
           {/* Left Column - Headline: Large, bold statement with blue accent */}
           <h2 className="text-display-md text-neutral-black">
@@ -28,7 +31,7 @@ export default function BigTextSection() {
             with us.
           </p>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

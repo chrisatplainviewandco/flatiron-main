@@ -4,7 +4,7 @@ interface SectionProps {
   children: React.ReactNode;
   className?: string;
   paddingY?: 'none' | 'sm' | 'md' | 'lg';
-  background?: 'white' | 'gray' | 'navy' | 'transparent';
+  background?: 'white' | 'gray' | 'navy' | 'transparent' | 'off-white';
 }
 
 const Section: React.FC<SectionProps> = ({
@@ -25,6 +25,7 @@ const Section: React.FC<SectionProps> = ({
     gray: 'bg-neutral-gray-100',
     navy: 'bg-navy-900',
     transparent: '',
+    'off-white': 'bg-off-white',
   };
 
   return (
