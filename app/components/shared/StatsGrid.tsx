@@ -1,0 +1,68 @@
+import React from 'react';
+
+interface Stat {
+  value: string;
+  label: string;
+}
+
+interface StatsGridProps {
+  stats: Stat[];
+  columns?: 2 | 3 | 4;
+  alignment?: 'left' | 'center';
+  valueSize?: 'xl' | 'md';
+  className?: string;
+}
+
+/**
+ * Reusable stats grid component for displaying key metrics
+ * - Flexible column layout (2, 3, or 4 columns)
+ * - Configurable text alignment and value size
+ * - Large blue numbers with supporting labels
+ */
+const StatsGrid: React.FC<StatsGridProps> = ({
+  stats,
+  columns = 4,
+  alignment = 'left',
+  valueSize = 'xl',
+  className = '',
+}) => {
+  const gridColsClass = {
+    2: 'grid-cols-2',
+    3: 'grid-cols-3',
+    4: 'grid-cols-4',
+  }[columns];
+
+  const alignmentClass = {
+    left: 'text-left',
+    center: 'text-center',
+  }[alignment];
+
+  const valueSizeClass = {
+    xl: 'text-display-xl',
+    md: 'text-display-md',
+  }[valueSize];
+
+  const labelSizeClass = {
+    xl: 'text-body-lg',
+    md: 'text-lg',
+  }[valueSize];
+
+  return (
+    <div className={`grid ${gridColsClass} gap-6 ${className}`}>
+      {stats.map((stat, index) => (
+        <div key={index} className={alignmentClass}>
+          {/* Large value in brand blue */}
+          <div className={`${valueSizeClass} font-normal text-primary-blue`}>
+            {stat.value}
+          </div>
+          {/* Supporting label in black */}
+          <div className={`${labelSizeClass} font-medium text-neutral-black mt-2`}>
+            {stat.label}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+export default StatsGrid;

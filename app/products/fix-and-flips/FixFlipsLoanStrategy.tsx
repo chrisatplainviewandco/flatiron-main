@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useState } from "react";
 import AccentPill from "@/app/components/AccentPill";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
 
 export default function FixFlipsLoanStrategy() {
   const [activeTab, setActiveTab] = useState<"investor" | "broker">("investor");
@@ -35,8 +37,8 @@ export default function FixFlipsLoanStrategy() {
   };
 
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Header */}
         <AccentPill eyebrow="The Process" />
 
@@ -95,7 +97,7 @@ export default function FixFlipsLoanStrategy() {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

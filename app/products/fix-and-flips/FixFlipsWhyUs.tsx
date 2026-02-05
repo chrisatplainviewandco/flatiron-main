@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { Check } from "lucide-react";
 import AccentPill from "@/app/components/AccentPill";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
 
 export default function FixFlipsWhyUs() {
   const benefits = [
@@ -20,8 +22,8 @@ export default function FixFlipsWhyUs() {
   ];
 
   return (
-    <section className="w-full pb-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <div className="grid grid-cols-2 gap-16 items-center">
           {/* Left Column - Text */}
           <div>
@@ -64,7 +66,7 @@ export default function FixFlipsWhyUs() {
             />
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

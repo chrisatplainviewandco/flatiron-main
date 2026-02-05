@@ -1,6 +1,8 @@
 import AccentPill from "@/app/components/AccentPill";
 import Card from "@/app/components/shared/Card";
 import Button from "@/app/components/shared/Button";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
 
 export default function FixFlipsProcessSteps() {
   const steps = [
@@ -23,8 +25,8 @@ export default function FixFlipsProcessSteps() {
   ];
 
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         <AccentPill eyebrow="The Process" />
 
         <div className="grid grid-cols-2 gap-16 items-start">
@@ -66,7 +68,7 @@ export default function FixFlipsProcessSteps() {
             ))}
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

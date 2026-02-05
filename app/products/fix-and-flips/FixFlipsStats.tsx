@@ -1,3 +1,7 @@
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
+import StatsGrid from "@/app/components/shared/StatsGrid";
+
 /**
  * Stats section for Fix & Flips page
  * - Four-column grid layout with center-aligned content
@@ -13,21 +17,15 @@ export default function FixFlipsStats() {
   ];
 
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
-        <div className="grid grid-cols-4 gap-6">
-          {stats.map((stat, index) => (
-            <div key={index} className="text-center">
-              <div className="text-display-md text-primary-blue">
-                {stat.value}
-              </div>
-              <div className="text-lg font-medium text-neutral-black mt-2">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <Section paddingY="lg">
+      <Container>
+        <StatsGrid
+          stats={stats}
+          columns={4}
+          alignment="center"
+          valueSize="md"
+        />
+      </Container>
+    </Section>
   );
 }

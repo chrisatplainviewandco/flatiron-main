@@ -2,7 +2,7 @@ import Section from "./shared/Section";
 import Container from "./shared/Container";
 import SectionHeader from "./shared/SectionHeader";
 import Button from "./shared/Button";
-import Card from "./shared/Card";
+import StepCard from "./shared/StepCard";
 
 interface Step {
   number: number;
@@ -31,28 +31,6 @@ const steps: Step[] = [
   },
 ];
 
-function StepCard({ step }: { step: Step }) {
-  return (
-    <Card padding="md">
-      <div className="flex items-start gap-4">
-        <div className="w-8 h-8 bg-primary-dark-blue rounded-full flex items-center justify-center shrink-0">
-          <span className="text-neutral-white text-sm font-semibold">
-            {step.number}
-          </span>
-        </div>
-        <div>
-          <h3 className="text-2xl font-medium text-neutral-black leading-[1.2] tracking-[-0.02em] mb-2">
-            {step.title}
-          </h3>
-          <p className="text-base text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
-            {step.description}
-          </p>
-        </div>
-      </div>
-    </Card>
-  );
-}
-
 export default function HowItWorksSection() {
   return (
     <Section paddingY="lg">
@@ -74,7 +52,12 @@ export default function HowItWorksSection() {
           {/* Right Column - Steps */}
           <div className="flex flex-col gap-4">
             {steps.map((step) => (
-              <StepCard key={step.number} step={step} />
+              <StepCard
+                key={step.number}
+                number={step.number}
+                title={step.title}
+                description={step.description}
+              />
             ))}
           </div>
         </div>

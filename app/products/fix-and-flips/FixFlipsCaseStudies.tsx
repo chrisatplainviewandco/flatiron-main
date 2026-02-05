@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { ChevronRight } from "lucide-react";
 import AccentPill from "@/app/components/AccentPill";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
 
 const caseStudies = [
   {
@@ -19,8 +21,8 @@ const caseStudies = [
 
 export default function FixFlipsCaseStudies() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
@@ -84,7 +86,7 @@ export default function FixFlipsCaseStudies() {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

@@ -1,5 +1,6 @@
 import Section from "./shared/Section";
 import Container from "./shared/Container";
+import StatsGrid from "./shared/StatsGrid";
 
 /**
  * Social proof section displaying key metrics
@@ -10,30 +11,21 @@ import Container from "./shared/Container";
 export default function StatsSection() {
   // Key performance metrics that demonstrate scale and success
   const stats = [
-    { number: "10K+", label: "Transactions" },
-    { number: "$1B+", label: "Capital Deployed" },
-    { number: "96%", label: "Satisfaction Rating" },
-    { number: "2.5k+", label: "Investors Supported" },
+    { value: "10K+", label: "Transactions" },
+    { value: "$1B+", label: "Capital Deployed" },
+    { value: "96%", label: "Satisfaction Rating" },
+    { value: "2.5k+", label: "Investors Supported" },
   ];
 
   return (
     <Section paddingY="none" className="py-14">
       <Container>
-        {/* Four-column grid: each stat has a large number + label */}
-        <div className="grid grid-cols-4 gap-6">
-          {stats.map((stat, index) => (
-            <div key={index} className="text-left">
-              {/* Large number in brand blue */}
-              <div className="text-display-xl font-normal text-primary-blue">
-                {stat.number}
-              </div>
-              {/* Supporting label in black */}
-              <div className="text-body-lg font-medium text-neutral-black mt-2">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
+        <StatsGrid
+          stats={stats}
+          columns={4}
+          alignment="left"
+          valueSize="xl"
+        />
       </Container>
     </Section>
   );

@@ -1,5 +1,8 @@
 import Image from "next/image";
 import AccentPill from "@/app/components/AccentPill";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
+import Button from "@/app/components/shared/Button";
 
 export default function FixFlipsLoanDetails() {
   const loanStats = [
@@ -30,8 +33,8 @@ export default function FixFlipsLoanDetails() {
   ];
 
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <Section paddingY="lg">
+      <Container>
         {/* Content Grid - Stats/Header and Image */}
         <div className="grid grid-cols-2 gap-16 items-end">
           {/* Left Column - Header + Loan Stats */}
@@ -101,10 +104,10 @@ export default function FixFlipsLoanDetails() {
         </div>
 
         {/* CTA Button */}
-        <button className="mt-8 px-6 py-3 border border-black text-sm font-semibold uppercase tracking-wide rounded-full hover:bg-black hover:text-white transition-colors">
+        <Button variant="secondary" size="md" className="mt-8 uppercase">
           Check Rate Sheet
-        </button>
-      </div>
-    </section>
+        </Button>
+      </Container>
+    </Section>
   );
 }
