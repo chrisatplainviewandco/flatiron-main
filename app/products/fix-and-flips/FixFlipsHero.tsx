@@ -22,7 +22,7 @@ export default function FixFlipsHero() {
       <div className="absolute top-0 left-0 w-full h-full bg-black/30" />
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center py-24">
+      <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
         <div className="max-w-360 mx-auto px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">

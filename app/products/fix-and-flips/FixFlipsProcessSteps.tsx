@@ -23,7 +23,7 @@ export default function FixFlipsProcessSteps() {
   ];
 
   return (
-    <section className="w-full py-24">
+    <section className="w-full py-20">
       <div className="max-w-container-max mx-auto px-20">
         <AccentPill eyebrow="The Process" />
 

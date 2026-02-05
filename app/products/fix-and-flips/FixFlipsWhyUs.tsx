@@ -20,7 +20,7 @@ export default function FixFlipsWhyUs() {
   ];
 
   return (
-    <section className="w-full py-24">
+    <section className="w-full">
       <div className="max-w-container-max mx-auto px-20">
         <div className="grid grid-cols-2 gap-16 items-center">
           {/* Left Column - Text */}

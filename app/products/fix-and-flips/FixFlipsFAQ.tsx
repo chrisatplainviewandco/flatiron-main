@@ -27,7 +27,7 @@ const faqItems = [
 
 export default function FixFlipsFAQ() {
   return (
-    <section className="w-full py-24">
+    <section className="w-full py-20">
       <div className="max-w-container-max mx-auto px-20">
         <AccentPill eyebrow="FREQUENTLY ASKED QUESTIONS" />
         <div className="grid grid-cols-2 gap-16">

@@ -19,7 +19,7 @@ const caseStudies = [
 
 export default function FixFlipsCaseStudies() {
   return (
-    <section className="w-full py-24">
+    <section className="w-full py-20">
       <div className="max-w-container-max mx-auto px-20">
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />

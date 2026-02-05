@@ -30,7 +30,7 @@ export default function FixFlipsLoanDetails() {
   ];
 
   return (
-    <section className="w-full py-24">
+    <section className="w-full py-20">
       <div className="max-w-container-max mx-auto px-20">
         {/* Content Grid - Stats/Header and Image */}
         <div className="grid grid-cols-2 gap-16 items-end">
