@@ -1,13 +1,20 @@
 import Nav from "@/app/components/Nav";
 import FixFlipsHero from "./FixFlipsHero";
 import FixFlipsStats from "./FixFlipsStats";
+import FixFlipsWhyUs from "./FixFlipsWhyUs";
+import FixFlipsLoanDetails from "./FixFlipsLoanDetails";
+import GradientSection from "@/app/components/GradientSection";
 
 export default function FixFlipsPage() {
   return (
     <>
       <Nav />
       <FixFlipsHero />
-      <FixFlipsStats />
+      <GradientSection>
+        <FixFlipsStats />
+        <FixFlipsWhyUs />
+      </GradientSection>
+      <FixFlipsLoanDetails />
     </>
   );
 }

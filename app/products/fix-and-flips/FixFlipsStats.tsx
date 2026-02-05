@@ -13,12 +13,12 @@ export default function FixFlipsStats() {
   ];
 
   return (
-    <section className="w-full py-20 bg-white">
-      <div className="max-w-360 mx-auto px-20">
+    <section className="w-full py-20">
+      <div className="max-w-container-max mx-auto px-20">
         <div className="grid grid-cols-4 gap-6">
           {stats.map((stat, index) => (
             <div key={index} className="text-center">
-              <div className="text-[48px] font-medium text-[#0066FF] leading-[1.2] tracking-[-0.02em]">
+              <div className="text-[48px] font-medium text-primary-blue leading-[1.2] tracking-[-0.02em]">
                 {stat.value}
               </div>
               <div className="text-lg font-medium text-black mt-2">
