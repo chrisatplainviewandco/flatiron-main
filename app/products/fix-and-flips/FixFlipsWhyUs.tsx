@@ -25,7 +25,7 @@ export default function FixFlipsWhyUs() {
         <div className="grid grid-cols-2 gap-16 items-center">
           {/* Left Column - Text */}
           <div>
-            <AccentPill eyebrow="Why Us" eyebrowMargin="mb-4" />
+            <AccentPill eyebrow="Why Us" />
 
             {/* Headline */}
             <h2 className="text-[40px] font-medium text-black leading-[1.2] tracking-[-0.02em] mb-6">

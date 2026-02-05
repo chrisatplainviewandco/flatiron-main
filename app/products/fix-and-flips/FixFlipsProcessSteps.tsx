@@ -25,7 +25,7 @@ export default function FixFlipsProcessSteps() {
   return (
     <section className="w-full py-24">
       <div className="max-w-container-max mx-auto px-20">
-        <AccentPill eyebrow="The Process" eyebrowMargin="mb-6" />
+        <AccentPill eyebrow="The Process" />
 
         <div className="grid grid-cols-2 gap-16 items-start">
           {/* Left Column - Header + CTA */}

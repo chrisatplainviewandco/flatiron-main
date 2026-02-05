@@ -46,11 +46,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
 
   return (
     <div className={`flex flex-col ${alignmentStyles} ${className}`.trim()}>
-      {showAccentPill && (
-        <div className="mb-10">
-          <AccentPill />
-        </div>
-      )}
+      {showAccentPill && <AccentPill />}
 
       {eyebrow && (
         <p className="text-xs font-semibold uppercase text-neutral-black tracking-wide mb-8">

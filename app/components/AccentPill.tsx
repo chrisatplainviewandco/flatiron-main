@@ -8,18 +8,14 @@
 
 interface AccentPillProps {
   eyebrow?: string;
-  eyebrowMargin?: 'mb-4' | 'mb-6' | 'mb-8';
 }
 
-export default function AccentPill({
-  eyebrow,
-  eyebrowMargin = 'mb-8'
-}: AccentPillProps) {
+export default function AccentPill({ eyebrow }: AccentPillProps) {
   return (
     <div>
-      <div className="w-12 h-2 bg-[#0066FF] rounded-full mb-10"></div>
+      <div className="w-12 h-2 bg-[#0066FF] rounded-full mb-8"></div>
       {eyebrow && (
-        <p className={`text-xs font-semibold uppercase text-black tracking-wide ${eyebrowMargin}`}>
+        <p className="text-xs font-semibold uppercase text-black tracking-wide mb-8">
           {eyebrow}
         </p>
       )}

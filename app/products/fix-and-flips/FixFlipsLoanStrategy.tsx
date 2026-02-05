@@ -35,10 +35,10 @@ export default function FixFlipsLoanStrategy() {
   };
 
   return (
-    <section className="w-full py-24 bg-[#f8f8f8]">
+    <section className="w-full py-24">
       <div className="max-w-container-max mx-auto px-20">
         {/* Header */}
-        <AccentPill eyebrow="The Process" eyebrowMargin="mb-6" />
+        <AccentPill eyebrow="The Process" />
 
         <h2 className="text-[48px] font-medium text-black leading-[1.2] tracking-[-0.02em] mb-8">
           The <span className="font-semibold text-[#0066FF]">right loan</span> for the{" "}

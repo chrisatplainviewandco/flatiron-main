@@ -38,7 +38,7 @@ export default function FixFlipsLoanDetails() {
           <div>
             {/* Header Section - constrained to left column */}
             <div className="mb-12">
-              <AccentPill eyebrow="By The Numbers" eyebrowMargin="mb-4" />
+              <AccentPill eyebrow="By The Numbers" />
 
               {/* Headline */}
               <h2 className="text-[40px] font-medium text-black leading-[1.2] tracking-[-0.02em]">

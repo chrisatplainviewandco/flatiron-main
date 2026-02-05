@@ -6,7 +6,7 @@ export default function HeroFooterSection() {
   const videoRef = useVideoAutoplay();
 
   return (
-    <section className="relative w-full h-[600px] overflow-hidden">
+    <section className="relative w-full h-150 overflow-hidden">
       {/* Video Background */}
       <video
         ref={videoRef}
