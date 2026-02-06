@@ -62,7 +62,7 @@ export default function RentalLoansCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Scenario
                     </p>
-                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.scenario}
                     </p>
                   </div>
@@ -70,7 +70,7 @@ export default function RentalLoansCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
-                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>

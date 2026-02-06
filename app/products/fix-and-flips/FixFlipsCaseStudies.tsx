@@ -60,7 +60,7 @@ export default function FixFlipsCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Challenge
                     </p>
-                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.challenge}
                     </p>
                   </div>
@@ -68,7 +68,7 @@ export default function FixFlipsCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
-                    <p className="text-base font-normal text-neutral-black leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>
