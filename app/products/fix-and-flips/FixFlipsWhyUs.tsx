@@ -36,7 +36,7 @@ export default function FixFlipsWhyUs() {
             </h2>
 
             {/* Body */}
-            <p className="text-base text-neutral-gray-900 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               When you find the perfect property, you don't have 30 days to wait
               for a bank committee. Flatiron Realty Capital is a direct lender.
               That means we hold the checkbook, we make the decisions, and we
@@ -47,8 +47,8 @@ export default function FixFlipsWhyUs() {
             <ul className="space-y-4">
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-neutral-black mt-0.5 shrink-0" />
-                  <p className="text-base text-neutral-gray-900 leading-normal tracking-[-0.02em]">
+                  <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
+                  <p className="text-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                     {benefit.title} {benefit.description}
                   </p>
                 </li>

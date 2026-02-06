@@ -28,7 +28,7 @@ export default function RentalLoansWhyUs() {
             </h2>
 
             {/* Body */}
-            <p className="text-base text-neutral-gray-900 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               Traditional banks want your life history. We just want to know if
               the property makes money. We use the DSCR (Debt Service Coverage
               Ratio) method.
@@ -38,8 +38,8 @@ export default function RentalLoansWhyUs() {
             <ul className="space-y-4">
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-neutral-black mt-0.5 shrink-0" />
-                  <p className="text-base text-neutral-gray-900 leading-normal tracking-[-0.02em]">
+                  <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
+                  <p className="text-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                     {benefit}
                   </p>
                 </li>
