@@ -5,6 +5,8 @@ import StabilizedBridgeStats from "./StabilizedBridgeStats";
 import StabilizedBridgeWhyUs from "./StabilizedBridgeWhyUs";
 import StabilizedBridgeLoanDetails from "./StabilizedBridgeLoanDetails";
 import StabilizedBridgeProcessSteps from "./StabilizedBridgeProcessSteps";
+import StabilizedBridgeLoanStrategy from "./StabilizedBridgeLoanStrategy";
+import StabilizedBridgeCaseStudies from "./StabilizedBridgeCaseStudies";
 import Footer from "@/app/components/Footer";
 
 export default function StabilizedBridgePage() {
@@ -21,6 +23,12 @@ export default function StabilizedBridgePage() {
       </GradientSection>
       <GradientSection>
         <StabilizedBridgeProcessSteps />
+      </GradientSection>
+      <GradientSection>
+        <StabilizedBridgeLoanStrategy />
+      </GradientSection>
+      <GradientSection>
+        <StabilizedBridgeCaseStudies />
       </GradientSection>
       <Footer />
     </>
