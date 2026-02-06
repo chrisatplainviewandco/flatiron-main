@@ -69,14 +69,16 @@ export default function WhoWeWorkWithSection() {
                 eyebrow="OUR CLIENTS"
                 heading={
                   <>
-                    Capital for <span className="text-primary-blue">every role</span>.
+                    Capital for{" "}
+                    <span className="text-primary-blue">every role</span>.
                     <br />
-                    Success for <span className="text-primary-blue">every client</span>.
+                    Success for{" "}
+                    <span className="text-primary-blue">every client</span>.
                   </>
                 }
               />
             </div>
-            <p className="text-base text-neutral-gray-600 leading-relaxed pt-14">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-24">
               Flatiron is the definitive choice for investors and brokers alike.
               We drive your real estate success through specialized capital,
               expert guidance, and unmatched service. No excuses, just
