@@ -43,8 +43,8 @@ export default function FixFlipsLoanStrategy() {
         <AccentPill eyebrow="The Process" />
 
         <h2 className="text-display-md text-neutral-black mb-8">
-          The <span className="font-semibold text-primary-blue">right loan</span> for the{" "}
-          <span className="font-semibold text-primary-blue">right strategy</span>.
+          The <span className="font-medium text-primary-blue">right loan</span> for the{" "}
+          <span className="font-medium text-primary-blue">right strategy</span>.
         </h2>
 
         {/* Tab Buttons */}
@@ -77,7 +77,7 @@ export default function FixFlipsLoanStrategy() {
             <div key={index} className="grid grid-cols-2 gap-16">
               {/* Left - Benefit Block */}
               <div className="flex flex-col justify-start">
-                <h3 className="text-2xl font-semibold text-neutral-black mb-3">
+                <h3 className="text-2xl font-medium text-neutral-black mb-3">
                   {item.title}
                 </h3>
                 <p className="text-base text-neutral-gray-900 leading-relaxed">

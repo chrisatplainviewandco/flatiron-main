@@ -47,7 +47,7 @@ function ClientCard({ client }: { client: ClientType }) {
           className="object-cover"
         />
       </div>
-      <h3 className="text-2xl font-semibold text-neutral-black mb-3">
+      <h3 className="text-2xl font-medium text-neutral-black mb-3">
         {client.title}
       </h3>
       <p className="text-base text-neutral-gray-600 leading-relaxed mb-4">

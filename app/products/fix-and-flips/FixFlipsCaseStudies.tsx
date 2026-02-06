@@ -27,8 +27,8 @@ export default function FixFlipsCaseStudies() {
         <AccentPill eyebrow="Case Studies" />
 
         <h2 className="text-display-md text-neutral-black mb-8">
-          <span className="font-semibold text-primary-blue">Real results</span> for
-          the <span className="font-semibold text-primary-blue">real world</span>.
+          <span className="font-medium text-primary-blue">Real results</span> for
+          the <span className="font-medium text-primary-blue">real world</span>.
         </h2>
 
         {/* Cards Grid */}
