@@ -6,6 +6,7 @@ import RentalLoansLoanDetails from "./RentalLoansLoanDetails";
 import RentalLoansProcessSteps from "./RentalLoansProcessSteps";
 import RentalLoansLoanStrategy from "./RentalLoansLoanStrategy";
 import RentalLoansCaseStudies from "./RentalLoansCaseStudies";
+import RentalLoansFAQ from "./RentalLoansFAQ";
 import GradientSection from "@/app/components/GradientSection";
 import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
@@ -36,6 +37,10 @@ export default function RentalLoansPage() {
 
       <GradientSection>
         <RentalLoansCaseStudies />
+      </GradientSection>
+
+      <GradientSection>
+        <RentalLoansFAQ />
       </GradientSection>
 
       <GradientSection>
