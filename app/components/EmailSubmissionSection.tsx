@@ -7,7 +7,7 @@ export default function EmailSubmissionSection() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="grid grid-cols-2 gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Text Content */}
           <div>
             <SectionHeader
@@ -29,7 +29,7 @@ export default function EmailSubmissionSection() {
               />
 
               {/* Email + Phone Row */}
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <input
                   type="email"
                   placeholder="Email"

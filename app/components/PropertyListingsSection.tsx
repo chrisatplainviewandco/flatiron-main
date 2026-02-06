@@ -61,7 +61,7 @@ const properties: Property[] = [
 
 function PropertyCard({ property }: { property: Property }) {
   return (
-    <div className="shrink-0 w-92.5 overflow-hidden">
+    <div className="shrink-0 w-80 md:w-92.5 overflow-hidden">
       {/* Image with Tags */}
       <div className="relative h-52.5 rounded-lg overflow-hidden">
         <Image

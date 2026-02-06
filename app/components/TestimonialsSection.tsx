@@ -22,7 +22,7 @@ function TestimonialCard({
 
   return (
     <div
-      className={`shrink-0 w-95 rounded-2xl shadow-sm p-8 border border-neutral-gray-200 ${bgColor} flex flex-col`}
+      className={`shrink-0 w-80 md:w-95 rounded-2xl shadow-sm p-6 md:p-8 border border-neutral-gray-200 ${bgColor} flex flex-col`}
     >
       {/* 5 Blue Stars */}
       <div className="flex gap-1 mb-4">

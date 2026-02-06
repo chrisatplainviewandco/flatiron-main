@@ -1,6 +1,8 @@
 "use client";
 
 import AccentPill from "./AccentPill";
+import Section from "./shared/Section";
+import Container from "./shared/Container";
 import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
 
 interface ValueProp {
@@ -54,12 +56,12 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
 
 export default function BrandStorySection() {
   return (
-    <section className="w-full py-20 bg-neutral-gray-100">
-      <div className="max-w-360 mx-auto px-20">
+    <Section paddingY="lg" background="gray">
+      <Container>
         {/* Section Header - 2 Column */}
         <div className="mb-16">
           <AccentPill eyebrow="OUR SOLUTIONS" />
-          <div className="grid grid-cols-2 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
               <h2 className="text-display-md">
                 Flatiron is the{" "}
@@ -75,12 +77,12 @@ export default function BrandStorySection() {
         </div>
 
         {/* Value Props Grid - 3 Column */}
-        <div className="grid grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {valueProps.map((prop) => (
             <ValuePropCard key={prop.title} prop={prop} />
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }

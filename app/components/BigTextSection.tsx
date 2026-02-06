@@ -4,14 +4,13 @@ import Container from "./shared/Container";
 /**
  * Feature section with prominent headline + supporting body text
  * - Two-column layout (left: headline, right: body)
- * - Used to introduce key value propositions
  * - Headline includes blue accent text for emphasis
  */
 export default function BigTextSection() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="grid grid-cols-2 gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column - Headline: Large, bold statement with blue accent */}
           <h2 className="text-display-md text-neutral-black">
             Flatiron is the{" "}

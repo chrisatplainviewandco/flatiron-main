@@ -63,7 +63,7 @@ export default function WhoWeWorkWithSection() {
     <Section paddingY="lg">
       <Container>
         <div className="mb-16">
-          <div className="grid grid-cols-2 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
               <SectionHeader
                 eyebrow="OUR CLIENTS"

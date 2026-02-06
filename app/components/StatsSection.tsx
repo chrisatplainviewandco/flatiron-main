@@ -6,7 +6,6 @@ import StatsGrid from "./shared/StatsGrid";
  * Social proof section displaying key metrics
  * - Four-column grid layout
  * - Large blue numbers with supporting labels
- * - Used to build credibility and trust
  */
 export default function StatsSection() {
   // Key performance metrics that demonstrate scale and success

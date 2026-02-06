@@ -10,7 +10,6 @@ import Grid from "./shared/Grid";
 
 /**
  * Loan product data structure
- * Used to render product cards with images, descriptions, and feature lists
  */
 interface LoanProduct {
   id: string;
