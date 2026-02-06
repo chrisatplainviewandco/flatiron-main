@@ -1,0 +1,79 @@
+import AccentPill from "@/app/components/AccentPill";
+import Button from "@/app/components/shared/Button";
+import { Minus } from "lucide-react";
+
+const faqItems = [
+  {
+    question: "When Can I Get a Quote?",
+    answer:
+      "Provide some basic information about your project, and we will contact you promptly.",
+  },
+  {
+    question: "How do I pre-qualify?",
+    answer:
+      "For qualified applicants, we can issue pre-authorization and a rate lock on the same day.",
+  },
+  {
+    question: "What Is the Loan Process?",
+    answer:
+      "Submit all requested information and we can address appraisal and title concerns.",
+  },
+  {
+    question: "How soon can you fund the project?",
+    answer:
+      "With a clear title and appraisal, we can schedule closing as soon as 5 business days*.",
+  },
+];
+
+export default function StabilizedBridgeFAQ() {
+  return (
+    <section className="w-full py-20">
+      <div className="max-w-container-max mx-auto px-20">
+        <AccentPill eyebrow="FREQUENTLY ASKED QUESTIONS" />
+        <div className="grid grid-cols-2 gap-16">
+          {/* Left Column - Header & CTA */}
+          <div>
+            {/* Headline */}
+            <h2 className="text-display-md text-neutral-black mb-6">
+              We've got answers.
+            </h2>
+
+            {/* Description */}
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
+              Read about some of our most frequent questions. If you can't find
+              the answer you're looking for here, feel free to send us a
+              message or a mail.
+            </p>
+
+            {/* CTA Button */}
+            <Button variant="primary" size="md">
+              BOOK A CALL
+            </Button>
+          </div>
+
+          {/* Right Column - FAQ Cards */}
+          <div className="space-y-4">
+            {faqItems.map((item, index) => (
+              <div
+                key={index}
+                className="bg-white rounded-xl p-6 shadow-sm border border-neutral-gray-200"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex-1">
+                    <h3 className="text-lg font-medium text-neutral-black mb-3 leading-tight">
+                      {item.question}
+                    </h3>
+                    <p className="text-neutral-gray-600 leading-normal tracking-[-0.02em]">
+                      {item.answer}
+                    </p>
+                  </div>
+                  <Minus className="w-5 h-5 text-neutral-gray-600 shrink-0 mt-1" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
