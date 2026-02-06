@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Flatiron Real Estate
+
+A modern real estate website built with Next.js, featuring a comprehensive design system and reusable component architecture.
+
+## Tech Stack
+
+- **Next.js 16** - React framework with App Router
+- **React 19** - UI library
+- **TypeScript 5** - Type safety
+- **Tailwind CSS 4** - Utility-first styling with design tokens
+- **Lucide React** - Icon library
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Run linter
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+/app
+  /components
+    /shared              # Reusable components
+    *.tsx                # Page sections
+  /products              # Product pages
+  page.tsx               # Home page
+  globals.css            # Design tokens and global styles
+/public                  # Static assets
+```
 
-## Learn More
+## Design System
 
-To learn more about Next.js, take a look at the following resources:
+The project uses a semantic design token system for consistent styling across all components.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Color Tokens
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `text-primary-blue` / `bg-primary-blue` - Brand colors
+- `text-neutral-black` / `bg-neutral-black` - Text and backgrounds
+- `text-neutral-gray-{100-900}` / `bg-neutral-gray-{100-900}` - Gray scale
+- `bg-navy-{800-950}` - Navy backgrounds
+- `bg-off-white` - Subtle backgrounds
 
-## Deploy on Vercel
+### Typography
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `text-display-{xl|lg|md}` - Display headings (48px - 72px)
+- `text-heading-{xl|lg|md|sm}` - Section headings (20px - 36px)
+- `text-body-{lg|md}` - Body text (16px - 18px)
+- `text-eyebrow` - Labels and tags
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Components
+
+### Container
+
+Provides consistent max-width and horizontal padding.
+
+```tsx
+import Container from "@/app/components/shared/Container";
+
+<Container>
+  {/* Your content */}
+</Container>
+```
+
+### Section
+
+Provides consistent vertical spacing and optional backgrounds.
+
+```tsx
+import Section from "@/app/components/shared/Section";
+
+<Section paddingY="lg" background="off-white">
+  <Container>
+    {/* Your content */}
+  </Container>
+</Section>
+```
+
+## Design Reference
+
+**Figma**: [Flatiron Web Design](https://www.figma.com/design/ch5p2vDLgV4Ilz0JyLg1lF/Flatiron-Web?node-id=456-1239&m=dev)
+
+## License
+
+All rights reserved.
