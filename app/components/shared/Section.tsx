@@ -15,9 +15,9 @@ const Section: React.FC<SectionProps> = ({
 }) => {
   const paddingStyles = {
     none: '',
-    sm: 'py-10',
-    md: 'py-16',
-    lg: 'py-20',
+    sm: 'py-6 lg:py-10',
+    md: 'py-10 lg:py-16',
+    lg: 'py-12 lg:py-20',
   };
 
   const backgroundStyles = {

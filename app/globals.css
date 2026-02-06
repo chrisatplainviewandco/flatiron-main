@@ -77,6 +77,7 @@
   --spacing-section-y: 5rem;
   --spacing-section-x: 5rem;
   --spacing-container-max: 90rem;
+  --spacing-container-mobile: 1rem; /* 16px - mobile horizontal padding */
 
   /* Shadows */
   --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04);
@@ -91,50 +92,50 @@
     Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Typography Utilities - Semantic Classes */
+/* Typography Utilities - Semantic Classes with Fluid Scaling */
 @utility text-display-xl {
-  font-size: var(--font-size-display-xl);
+  font-size: clamp(2.5rem, 2rem + 3vw, 4.5rem); /* 40px → 72px */
   font-weight: 700;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
 }
 
 @utility text-display-lg {
-  font-size: var(--font-size-display-lg);
+  font-size: clamp(2.25rem, 1.75rem + 2.5vw, 3.75rem); /* 36px → 60px */
   font-weight: 700;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
 }
 
 @utility text-display-md {
-  font-size: var(--font-size-display-md);
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); /* 32px → 48px */
   font-weight: 500;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
 }
 
 @utility text-heading-xl {
-  font-size: var(--font-size-heading-xl);
+  font-size: clamp(1.75rem, 1.5rem + 1.5vw, 2.25rem); /* 28px → 36px */
   font-weight: 500;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-headings);
 }
 
 @utility text-heading-lg {
-  font-size: var(--font-size-heading-lg);
+  font-size: clamp(1.5rem, 1.25rem + 1.25vw, 2rem); /* 24px → 32px */
   font-weight: 500;
   line-height: var(--line-height-headings);
   letter-spacing: var(--letter-spacing-headings);
 }
 
 @utility text-heading-md {
-  font-size: var(--font-size-heading-md);
+  font-size: clamp(1.25rem, 1.125rem + 0.75vw, 1.5rem); /* 20px → 24px */
   font-weight: 500;
   line-height: var(--line-height-medium);
 }
 
 @utility text-heading-sm {
-  font-size: var(--font-size-heading-sm);
+  font-size: var(--font-size-heading-sm); /* Keep fixed at 20px */
   font-weight: 500;
   line-height: var(--line-height-medium);
 }
@@ -159,36 +160,36 @@
   text-transform: uppercase;
 }
 
-/* Typography Utilities - Size-based Aliases */
+/* Typography Utilities - Size-based Aliases (Responsive) */
 @utility text-72 {
-  font-size: var(--font-size-display-xl);
+  font-size: clamp(2.5rem, 2rem + 3vw, 4.5rem); /* 40px → 72px */
   font-weight: 700;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
 }
 
 @utility text-48 {
-  font-size: var(--font-size-display-md);
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); /* 32px → 48px */
   font-weight: 500;
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
 }
 
 @utility text-32 {
-  font-size: var(--font-size-heading-lg);
+  font-size: clamp(1.5rem, 1.25rem + 1.25vw, 2rem); /* 24px → 32px */
   font-weight: 500;
   line-height: var(--line-height-headings);
   letter-spacing: var(--letter-spacing-headings);
 }
 
 @utility text-24 {
-  font-size: var(--font-size-heading-md);
+  font-size: clamp(1.25rem, 1.125rem + 0.75vw, 1.5rem); /* 20px → 24px */
   font-weight: 500;
   line-height: var(--line-height-medium);
 }
 
 @utility text-18 {
-  font-size: var(--font-size-body-lg);
+  font-size: var(--font-size-body-lg); /* Keep body text fixed at 18px */
   font-weight: 400;
   line-height: var(--line-height-normal);
 }

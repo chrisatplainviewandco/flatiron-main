@@ -18,7 +18,7 @@ const Container: React.FC<ContainerProps> = ({
   };
 
   return (
-    <div className={`${maxWidthStyles[maxWidth]} mx-auto px-20 ${className}`.trim()}>
+    <div className={`${maxWidthStyles[maxWidth]} mx-auto px-4 md:px-8 lg:px-20 ${className}`.trim()}>
       {children}
     </div>
   );
