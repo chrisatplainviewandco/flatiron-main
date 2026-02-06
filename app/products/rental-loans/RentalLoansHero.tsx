@@ -2,6 +2,7 @@
 
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
 import Button from "@/app/components/shared/Button";
+import GradientOverlay from "@/app/components/shared/GradientOverlay";
 
 export default function RentalLoansHero() {
   const videoRef = useVideoAutoplay();
@@ -18,8 +19,8 @@ export default function RentalLoansHero() {
         <source src="/videos/rental-loans-hero.mp4" type="video/mp4" />
       </video>
 
-      {/* Dark Overlay */}
-      <div className="absolute top-0 left-0 w-full h-full bg-black/30" />
+      {/* Gradient Overlay */}
+      <GradientOverlay />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">

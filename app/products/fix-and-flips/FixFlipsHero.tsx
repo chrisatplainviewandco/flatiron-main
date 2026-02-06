@@ -2,6 +2,7 @@
 
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
 import Button from "@/app/components/shared/Button";
+import GradientOverlay from "@/app/components/shared/GradientOverlay";
 
 export default function FixFlipsHero() {
   const videoRef = useVideoAutoplay();
@@ -19,7 +20,7 @@ export default function FixFlipsHero() {
       </video>
 
       {/* Gradient Overlay */}
-      <div className="absolute top-0 left-0 w-full h-full bg-black/30" />
+      <GradientOverlay />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
