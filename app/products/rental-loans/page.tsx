@@ -48,8 +48,8 @@ export default function RentalLoansPage() {
       </GradientSection>
 
       <HeroFooterSection
-        title="Ready to work?"
-        subtitle="Upload your deal details now. You'll have an answer by end-of-day."
+        title="How much equity can you pull out today?"
+        subtitle="Get a free rental analysis in minutes."
         ctaText="BOOK A CALL"
       />
       <Footer />
