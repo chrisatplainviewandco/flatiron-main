@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Logo from "./Logo";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import Button from "./shared/Button";
 
 /**
@@ -12,19 +12,38 @@ import Button from "./shared/Button";
  * - Logo color and text color adapt based on scroll state
  * - Includes: Logo, Menu Items, Login + Get Rate CTAs
  */
+// Scroll threshold for nav styling transition (px)
+const SCROLL_THRESHOLD = 50;
+
 export default function Nav() {
   // Track scroll position to toggle nav styling
   const [isScrolled, setIsScrolled] = useState(false);
+  // Track mobile menu open/close state
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  // Detect when user scrolls past 50px and update nav appearance
+  // Detect when user scrolls past threshold and update nav appearance
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
     };
 
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // Prevent body scroll when mobile menu is open
+  useEffect(() => {
+    if (typeof window === 'undefined') return; // SSR guard
+
+    if (isMobileMenuOpen) {
+      document.body.classList.add('overflow-hidden');
+    } else {
+      document.body.classList.remove('overflow-hidden');
+    }
+    return () => {
+      document.body.classList.remove('overflow-hidden');
+    };
+  }, [isMobileMenuOpen]);
 
   // Primary menu navigation items with dropdowns
   const menuItems = [
@@ -48,13 +67,13 @@ export default function Nav() {
       `}
       style={{ willChange: "background-color, backdrop-filter, box-shadow" }}
     >
-      <div className="max-w-360 mx-auto px-20">
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20">
         <div className="flex items-center justify-between">
           {/* Logo: Changes from white to black based on scroll state */}
           <Logo variant={isScrolled ? "black" : "white"} />
 
-          {/* Navigation Menu: Links with dropdown indicators */}
-          <div className="flex items-center gap-8">
+          {/* Desktop Navigation Menu: Links with dropdown indicators */}
+          <div className="hidden lg:flex items-center gap-8">
             {menuItems.map((item) => (
               <a
                 key={item}
@@ -71,8 +90,8 @@ export default function Nav() {
             ))}
           </div>
 
-          {/* Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
-          <div className="flex items-center gap-4">
+          {/* Desktop Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
+          <div className="hidden lg:flex items-center gap-4">
             {/* Primary CTA: Login button (solid blue) */}
             <Button variant="primary" size="sm" href="#login" className="font-bold tracking-wide">
               LOGIN
@@ -90,6 +109,80 @@ export default function Nav() {
                   : "border-white/60 text-neutral-white bg-white/10 hover:bg-white/20"
               }
             `}
+            >
+              GET A RATE
+            </a>
+          </div>
+
+          {/* Mobile Hamburger Menu Button */}
+          <button
+            onClick={() => setIsMobileMenuOpen(true)}
+            className={`
+              block lg:hidden p-3 transition-all duration-300
+              ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+            `}
+            aria-label="Open menu"
+          >
+            <Menu className="w-6 h-6" />
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Menu Overlay */}
+      <div
+        className={`
+          fixed inset-0 z-50 bg-navy-950 transform transition-transform duration-300 ease-in-out lg:hidden
+          ${isMobileMenuOpen ? "translate-x-0" : "translate-x-full"}
+        `}
+      >
+        <div className="flex flex-col h-full">
+          {/* Mobile Menu Header */}
+          <div className="flex items-center justify-between px-4 md:px-8 py-4 border-b border-white/10">
+            <Logo variant="white" />
+            <button
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="p-3 text-neutral-white"
+              aria-label="Close menu"
+            >
+              <X className="w-6 h-6" />
+            </button>
+          </div>
+
+          {/* Mobile Menu Items */}
+          <div className="flex-1 overflow-y-auto px-4 md:px-8 py-8">
+            <nav className="space-y-6">
+              {menuItems.map((item) => (
+                <a
+                  key={item}
+                  href={`#${item.toLowerCase().replace(" ", "-")}`}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="block text-neutral-white text-2xl font-normal leading-normal tracking-[-0.02em] py-3 hover:text-primary-blue transition-colors"
+                >
+                  {item}
+                </a>
+              ))}
+            </nav>
+          </div>
+
+          {/* Mobile Menu CTAs */}
+          <div className="px-4 md:px-8 py-8 border-t border-white/10 space-y-3">
+            <Button
+              variant="primary"
+              size="md"
+              href="#login"
+              className="w-full font-bold tracking-wide"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              LOGIN
+            </Button>
+            <a
+              href="#get-rate"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="
+                block w-full text-center px-6 py-3 border-2 border-white/60 text-neutral-white bg-white/10
+                text-base font-bold rounded-full backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
+                shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] hover:bg-white/20 transition-all duration-300 tracking-wide
+              "
             >
               GET A RATE
             </a>

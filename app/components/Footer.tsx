@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="w-full bg-navy-950 text-white">
       {/* Main Footer Content */}
-      <div className="max-w-360 mx-auto px-20 pb-12 pt-20">
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 pb-12 pt-20">
         {/* Logo */}
         <div className="flex items-center gap-3 mb-6">
           <Image
@@ -22,7 +22,7 @@ export default function Footer() {
         </div>
 
         {/* 5 Column Links */}
-        <div className="grid grid-cols-5 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-6">
           {/* Column 1: Loan Programs */}
           <div>
             <h3 className="text-footer-link text-lg font-semibold mb-6">
@@ -152,8 +152,8 @@ export default function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="max-w-360 mx-auto px-20 pb-20">
-        <div className="border-t border-white/20 py-8 flex justify-between items-center">
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 pb-20">
+        <div className="border-t border-white/20 py-8 flex flex-col lg:flex-row gap-4 lg:justify-between items-center">
           <p className="text-white text-sm">© 2025 Flatiron Realty Capital</p>
           <div className="flex items-center gap-2 text-white text-sm">
             <a href="#" className="hover:opacity-80">
