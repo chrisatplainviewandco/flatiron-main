@@ -1,40 +1,20 @@
 import Nav from "@/app/components/Nav";
-import Section from "@/app/components/shared/Section";
-import Container from "@/app/components/shared/Container";
 import Footer from "@/app/components/Footer";
+import GradientSection from "@/app/components/GradientSection";
+import InvestorsHero from "./InvestorsHero";
+import InvestorsStats from "./InvestorsStats";
+import InvestorsWhyUs from "./InvestorsWhyUs";
 
 export default function InvestorsPage() {
   return (
     <>
       <Nav />
+      <InvestorsHero />
 
-      {/* Hero Section */}
-      <Section paddingY="lg" background="navy">
-        <Container>
-          <div className="py-20 text-center">
-            <h1 className="text-display-xl text-neutral-white mb-6">
-              Invest with <span className="text-primary-blue">Flatiron</span>
-            </h1>
-            <p className="text-body-lg text-neutral-white/80 max-w-3xl mx-auto">
-              Partnering with investors to fund real estate opportunities.
-            </p>
-          </div>
-        </Container>
-      </Section>
-
-      {/* Placeholder Content */}
-      <Section paddingY="lg">
-        <Container>
-          <div className="text-center">
-            <h2 className="text-display-md text-neutral-black mb-6">
-              Investors Page Content
-            </h2>
-            <p className="text-body-lg text-neutral-gray-600">
-              This page is ready for content implementation.
-            </p>
-          </div>
-        </Container>
-      </Section>
+      <GradientSection>
+        <InvestorsStats />
+        <InvestorsWhyUs />
+      </GradientSection>
 
       <Footer />
     </>
