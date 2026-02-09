@@ -62,7 +62,7 @@ export default function WhoWeWorkWithSection() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="mb-16">
+        <div className="mb-8 lg:mb-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
               <SectionHeader
@@ -78,7 +78,7 @@ export default function WhoWeWorkWithSection() {
                 }
               />
             </div>
-            <p className="text-base text-neutral-gray-600 leading-relaxed pt-24">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-0 lg:pt-24">
               Flatiron is the definitive choice for investors and brokers alike.
               We drive your real estate success through specialized capital,
               expert guidance, and unmatched service. No excuses, just

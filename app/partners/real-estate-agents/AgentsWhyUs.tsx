@@ -46,7 +46,7 @@ export default function AgentsWhyUs() {
                 <li key={index} className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
                   <p className="text-base text-neutral-gray-600 leading-normal tracking-[-0.02em]">
-                    <span className="font-semibold text-neutral-black">
+                    <span className="text-neutral-black">
                       {benefit.title}
                     </span>{" "}
                     {benefit.description}

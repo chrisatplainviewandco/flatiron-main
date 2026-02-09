@@ -21,8 +21,8 @@ export default function AgentsProductOffering() {
       <Container>
         <AccentPill eyebrow="THE TOOLKIT" />
 
-        <h2 className="text-display-md text-primary-blue mb-8">
-          Your &quot;pocket&quot; financing options.
+        <h2 className="text-display-md text-neutral-black mb-8">
+          Your &quot;pocket&quot; <span className="text-primary-blue">financing options.</span>
         </h2>
 
         {/* Tab Buttons */}

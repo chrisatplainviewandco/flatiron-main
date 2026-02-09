@@ -49,7 +49,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
       {showAccentPill && <AccentPill />}
 
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase text-neutral-black tracking-wide mb-8">
+        <p className="text-xs font-semibold uppercase text-neutral-black tracking-wide mb-4 lg:mb-8">
           {eyebrow}
         </p>
       )}
@@ -59,7 +59,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
       </h2>
 
       {description && (
-        <p className="mt-6 text-base text-neutral-gray-600 leading-relaxed max-w-2xl">
+        <p className="mt-4 lg:mt-6 text-base text-neutral-gray-600 leading-relaxed max-w-2xl">
           {description}
         </p>
       )}

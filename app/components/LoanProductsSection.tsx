@@ -133,7 +133,7 @@ export default function LoanProductsSection() {
     <Section paddingY="lg">
       <Container>
         {/* Section Header */}
-        <div className="mb-16">
+        <div className="mb-8 lg:mb-16">
           <SectionHeader
             eyebrow="OUR SOLUTIONS"
             heading="The right loan for the right strategy."
@@ -141,13 +141,13 @@ export default function LoanProductsSection() {
           />
 
           {/* Description + CTA Button */}
-          <div className="flex justify-between items-center mt-6">
+          <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mt-6 gap-6">
             <p className="text-base text-neutral-gray-600 leading-normal max-w-200">
               Whether you&apos;re flipping homes, building from the ground up, or
               bridging to your next opportunity, we provide flexible financing
               tailored to real estate investors and developers.
             </p>
-            <Button variant="primary" size="md" className="uppercase">
+            <Button variant="primary" size="md" className="uppercase whitespace-nowrap">
               BOOK A CALL
             </Button>
           </div>

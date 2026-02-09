@@ -49,7 +49,7 @@ export default function WhyFlatironSection() {
     <Section paddingY="lg">
       <Container>
         {/* Section Header */}
-        <div className="mb-12">
+        <div className="mb-6 lg:mb-12">
           <SectionHeader
             eyebrow="WHY FLATIRON"
             heading="This is why investors choose Flatiron."

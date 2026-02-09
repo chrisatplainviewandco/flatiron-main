@@ -59,7 +59,7 @@ export default function BrandStorySection() {
     <Section paddingY="lg" background="gray">
       <Container>
         {/* Section Header - 2 Column */}
-        <div className="mb-16">
+        <div className="mb-8 lg:mb-16">
           <AccentPill eyebrow="OUR SOLUTIONS" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
@@ -68,7 +68,7 @@ export default function BrandStorySection() {
                 <span className="text-primary-blue">future of lending.</span>
               </h2>
             </div>
-            <p className="text-base text-neutral-gray-600 leading-relaxed pt-14">
+            <p className="text-base text-neutral-gray-600 leading-relaxed pt-0 lg:pt-14">
               Real estate moves fast. Your lender should too. Our proprietary
               IronLinc platform streamlines underwriting, giving you
               transparency from application to draw management.

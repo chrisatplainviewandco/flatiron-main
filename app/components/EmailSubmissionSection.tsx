@@ -13,13 +13,13 @@ export default function EmailSubmissionSection() {
             <SectionHeader
               eyebrow="CONTACT US"
               heading="Let's make it happen."
-              highlightWords={['make it happen']}
+              highlightWords={["make it happen"]}
               description="Discover how we turn capital raised into real returns."
             />
           </div>
 
           {/* Right - Form Card */}
-          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-neutral-gray-200 mt-[88px]">
+          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-neutral-gray-200 mt-0 lg:mt-22">
             <form className="space-y-4">
               {/* Name */}
               <input
@@ -50,7 +50,11 @@ export default function EmailSubmissionSection() {
               />
 
               {/* Submit Button */}
-              <Button variant="primary" fullWidth className="uppercase font-bold">
+              <Button
+                variant="primary"
+                fullWidth
+                className="uppercase font-bold"
+              >
                 BOOK A CALL
               </Button>
             </form>
