@@ -8,16 +8,13 @@ export default function StabilizedBridgeHero() {
   const videoRef = useVideoAutoplay();
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Background - Gradient on mobile, video on desktop */}
-      <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 block lg:hidden" />
-
-      {/* Video Background - Desktop only */}
+      {/* Video Background */}
       <video
         ref={videoRef}
         loop
         muted
         playsInline
-        className="absolute top-0 left-0 w-full h-full object-cover hidden lg:block"
+        className="absolute top-0 left-0 w-full h-full object-cover"
       >
         <source src="/videos/stabilized-bridge-hero.mp4" type="video/mp4" />
       </video>

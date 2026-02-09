@@ -122,12 +122,8 @@ export default function Nav() {
             <button
               onClick={() => setIsMobileMenuOpen(true)}
               className={`
-                block lg:hidden rounded-full p-2.5 transition-all duration-300
-                ${
-                  isScrolled
-                    ? "bg-neutral-white/90 text-neutral-black shadow-sm"
-                    : "bg-neutral-white/10 text-neutral-white backdrop-blur-md"
-                }
+                block lg:hidden p-2.5 transition-colors duration-300
+                ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
               `}
               aria-label="Open menu"
             >

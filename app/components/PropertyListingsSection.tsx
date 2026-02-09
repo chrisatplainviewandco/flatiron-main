@@ -120,12 +120,12 @@ export default function PropertyListingsSection() {
   };
 
   return (
-    <section className="w-full py-20">
+    <section className="w-full py-12 lg:py-20">
       {/* Header - contained */}
-      <div className="max-w-360 mx-auto px-20 mb-12">
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 mb-12">
         <AccentPill eyebrow="RECENTLY FUNDED" />
-        <div className="flex items-start justify-between">
-          <div>
+        <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 lg:gap-8">
+          <div className="max-w-2xl">
             <h2 className="text-display-md mb-4">
               Proven successes,{" "}
               <span className="text-primary-blue">time and time again.</span>
@@ -138,7 +138,7 @@ export default function PropertyListingsSection() {
           </div>
 
           {/* Navigation Arrows */}
-          <div className="flex gap-3 mt-12">
+          <div className="flex gap-3 shrink-0 lg:mt-12">
             <button
               onClick={() => scroll("left")}
               className="w-12 h-12 rounded-full border border-neutral-gray-200 bg-white flex items-center justify-center hover:bg-primary-blue hover:border-primary-blue hover:text-white transition-colors"
@@ -159,10 +159,8 @@ export default function PropertyListingsSection() {
       <div className="w-full overflow-hidden">
         <div
           ref={scrollRef}
-          className="flex gap-6 overflow-x-auto scroll-smooth pb-4"
+          className="flex gap-6 overflow-x-auto scroll-smooth pb-4 pl-4 md:pl-8 pr-4 md:pr-8 lg:[padding-left:max(80px,calc((100vw-1440px)/2+80px))] lg:[padding-right:max(80px,calc((100vw-1440px)/2+80px))]"
           style={{
-            paddingLeft: "max(80px, calc((100vw - 1440px) / 2 + 80px))",
-            paddingRight: "max(80px, calc((100vw - 1440px) / 2 + 80px))",
             scrollbarWidth: "none",
             msOverflowStyle: "none",
           }}

@@ -27,7 +27,10 @@ function TestimonialCard({
       {/* 5 Blue Stars */}
       <div className="flex gap-1 mb-4">
         {[...Array(5)].map((_, i) => (
-          <Star key={i} className="w-5 h-5 text-primary-blue fill-primary-blue" />
+          <Star
+            key={i}
+            className="w-5 h-5 text-primary-blue fill-primary-blue"
+          />
         ))}
       </div>
 
@@ -122,14 +125,15 @@ const row2Testimonials: Testimonial[] = [
 
 export default function TestimonialsSection() {
   return (
-    <section className=" py-20">
+    <section className="py-12 lg:py-20">
       {/* Section Header - Contained */}
-      <div className="max-w-360 mx-auto px-20 mb-12">
+      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 mb-10 lg:mb-12">
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
         <h2 className="text-5xl font-semibold text-neutral-black mb-6">
-          What our <span className="text-primary-blue">clients are saying.</span>
+          What our{" "}
+          <span className="text-primary-blue">clients are saying.</span>
         </h2>
 
         {/* Subtitle */}
