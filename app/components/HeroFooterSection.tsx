@@ -1,7 +1,7 @@
 "use client";
 
-import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
-import Button from './shared/Button';
+import { useVideoAutoplay } from "../hooks/useVideoAutoplay";
+import Button from "./shared/Button";
 
 interface HeroFooterSectionProps {
   title?: string;
@@ -14,7 +14,7 @@ export default function HeroFooterSection({
   title = "We are the fastest lender in real estate.",
   subtitle = "With 25 years in the industry, we will grow your real estate business. Get an immediate response today.",
   ctaText,
-  ctaHref = "/contact"
+  ctaHref = "/contact",
 }: HeroFooterSectionProps) {
   const videoRef = useVideoAutoplay();
 
@@ -39,7 +39,7 @@ export default function HeroFooterSection({
         <h2 className="text-display-xl font-medium text-white tracking-[-0.02em] mb-6">
           {title}
         </h2>
-        <p className="text-base font-normal text-white leading-[1.5] tracking-[-0.02em] max-w-3xl">
+        <p className="text-base font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl">
           {subtitle}
         </p>
         {ctaText && (
