@@ -44,7 +44,7 @@ const StatsGrid: React.FC<StatsGridProps> = ({
 
   const labelSizeClass = {
     xl: 'text-body-lg',
-    md: 'text-lg',
+    md: 'text-body-lg',
   }[valueSize];
 
   return (

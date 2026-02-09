@@ -18,15 +18,15 @@ const StepCard: React.FC<StepCardProps> = ({
     <Card padding="md" className={className}>
       <div className="flex items-start gap-4">
         <div className="w-8 h-8 bg-primary-dark-blue rounded-full flex items-center justify-center shrink-0">
-          <span className="text-neutral-white text-sm font-semibold">
+          <span className="text-neutral-white text-body-sm font-semibold">
             {number}
           </span>
         </div>
         <div>
-          <h3 className="text-2xl font-medium text-neutral-black leading-[1.2] tracking-[-0.02em] mb-2">
+          <h3 className="text-heading-md font-medium text-neutral-black leading-[1.2] tracking-[-0.02em] mb-2">
             {title}
           </h3>
-          <p className="text-base text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
+          <p className="text-body-md text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
             {description}
           </p>
         </div>

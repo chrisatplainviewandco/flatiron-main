@@ -38,12 +38,12 @@ const ProductCard: React.FC<ProductCardProps> = ({
       {/* Card Content */}
       <div className="p-6">
         {/* Product Title */}
-        <h3 className="text-2xl font-medium text-neutral-black mb-3">
+        <h3 className="text-heading-md font-medium text-neutral-black mb-3">
           {title}
         </h3>
 
         {/* Description */}
-        <p className="text-base text-neutral-gray-600 leading-normal mb-6">
+        <p className="text-body-md text-neutral-gray-600 leading-normal mb-6">
           {description}
         </p>
 
@@ -52,7 +52,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
           {features.map((feature, index) => (
             <li key={index} className="flex items-start gap-2">
               <Check className="w-5 h-5 text-primary-blue shrink-0 mt-0.5" />
-              <span className="text-base text-neutral-black">{feature}</span>
+              <span className="text-body-md text-neutral-black">{feature}</span>
             </li>
           ))}
         </ul>
