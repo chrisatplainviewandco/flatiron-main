@@ -34,12 +34,12 @@ export default function Nav() {
   // Prevent body scroll when mobile menu is open
   useEffect(() => {
     if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
+      document.body.style.overflow = "hidden";
     } else {
-      document.body.style.overflow = '';
+      document.body.style.overflow = "";
     }
     return () => {
-      document.body.style.overflow = '';
+      document.body.style.overflow = "";
     };
   }, [isMobileMenuOpen]);
 
@@ -66,7 +66,7 @@ export default function Nav() {
         `}
         style={{ willChange: "background-color, backdrop-filter, box-shadow" }}
       >
-        <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
           <div className="flex items-center justify-between">
             {/* Logo: Changes from white to black based on scroll state */}
             <Logo variant={isScrolled ? "black" : "white"} />
@@ -92,7 +92,12 @@ export default function Nav() {
             {/* Desktop Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
             <div className="hidden lg:flex items-center gap-4">
               {/* Primary CTA: Login button (solid blue) */}
-              <Button variant="primary" size="sm" href="#login" className="font-bold tracking-wide">
+              <Button
+                variant="primary"
+                size="sm"
+                href="#login"
+                className="font-bold tracking-wide"
+              >
                 LOGIN
               </Button>
               {/* Secondary CTA: Get Rate (frosted glass effect, adapts to scroll state) */}
@@ -117,8 +122,12 @@ export default function Nav() {
             <button
               onClick={() => setIsMobileMenuOpen(true)}
               className={`
-                block lg:hidden p-3 transition-all duration-300
-                ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                block lg:hidden rounded-full p-2.5 transition-all duration-300
+                ${
+                  isScrolled
+                    ? "bg-neutral-white/90 text-neutral-black shadow-sm"
+                    : "bg-neutral-white/10 text-neutral-white backdrop-blur-md"
+                }
               `}
               aria-label="Open menu"
             >
@@ -131,52 +140,60 @@ export default function Nav() {
       {/* Mobile Menu Backdrop */}
       <div
         className={`
-          fixed inset-0 bg-black/60 backdrop-blur-sm z-40 lg:hidden transition-opacity duration-300 ease-in-out
+          fixed inset-0 z-40 bg-neutral-black/55 backdrop-blur-sm lg:hidden transition-opacity duration-300 ease-in-out
           ${isMobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"}
         `}
         onClick={() => setIsMobileMenuOpen(false)}
         aria-label="Close menu"
       />
 
-      {/* Mobile Menu Drawer (75% width, slide-in from right) */}
+      {/* Mobile Menu Drawer (glassmorphism panel, slide-in from right) */}
       <div
         className={`
-          fixed top-0 right-0 bottom-0 w-3/4 z-50 bg-gradient-to-b from-navy-950 to-navy-900 transform transition-transform duration-300 ease-in-out lg:hidden
-          ${isMobileMenuOpen ? "translate-x-0" : "translate-x-full"}
+          fixed top-0 right-0 bottom-0 z-50 w-[84%] max-w-[360px] bg-linear-to-b from-navy-950 to-navy-900
+          transform transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] lg:hidden
+          ${
+            isMobileMenuOpen
+              ? "translate-x-0 opacity-100 shadow-[-12px_0_32px_rgba(3,10,51,0.45)]"
+              : "translate-x-full opacity-0 pointer-events-none shadow-none"
+          }
         `}
       >
-        <div className="flex flex-col h-full">
+        <div className="flex h-full flex-col">
           {/* Mobile Menu Header */}
-          <div className="flex items-center justify-between px-4 md:px-8 py-5 border-b border-white/10 bg-white/[0.03]">
-            <Logo variant="white" />
+          <div className="flex items-center justify-between px-5 py-6 md:px-8">
+            <div className="space-y-1">
+              <p className="text-eyebrow text-neutral-white/60">Menu</p>
+              <Logo variant="white" />
+            </div>
             <button
               onClick={() => setIsMobileMenuOpen(false)}
-              className="p-3 text-neutral-white hover:bg-white/10 rounded-full transition-all duration-300"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-white/[0.08] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.14]"
               aria-label="Close menu"
             >
-              <X className="w-6 h-6" />
+              <X className="h-5 w-5" />
             </button>
           </div>
 
           {/* Mobile Menu Items */}
-          <div className="flex-1 overflow-y-auto py-4">
-            <nav className="flex flex-col">
+          <div className="flex-1 overflow-y-auto px-5 pb-6 md:px-8">
+            <nav className="flex flex-col gap-1">
               {menuItems.map((item) => (
                 <a
                   key={item}
                   href={`#${item.toLowerCase().replace(" ", "-")}`}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="flex items-center justify-between px-4 md:px-6 py-4 border-b border-white/[0.06] text-neutral-white text-heading-md hover:bg-white/[0.05] active:bg-white/10 transition-all duration-300"
+                  className="group flex items-center justify-between rounded-xl px-3 py-3 text-body-lg font-medium tracking-[-0.01em] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.07] active:bg-neutral-white/[0.12]"
                 >
-                  {item}
-                  <ChevronRight className="w-5 h-5 text-white/30" />
+                  <span>{item}</span>
+                  <ChevronRight className="h-4 w-4 text-neutral-white/35 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-neutral-white/70" />
                 </a>
               ))}
             </nav>
           </div>
 
           {/* Mobile Menu CTAs */}
-          <div className="px-4 md:px-8 py-6 border-t border-white/10 bg-white/[0.02] space-y-3">
+          <div className="px-5 pb-7 pt-4 md:px-8">
             <Button
               variant="primary"
               size="md"
@@ -189,11 +206,7 @@ export default function Nav() {
             <a
               href="#get-rate"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="
-                block w-full text-center px-6 py-3 border-2 border-white/60 text-neutral-white bg-white/10
-                text-base font-bold rounded-full backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
-                shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] hover:bg-white/20 transition-all duration-300 tracking-wide
-              "
+              className="mt-3 block w-full rounded-full border border-neutral-white/35 px-6 py-3 text-center text-sm font-bold tracking-wide text-neutral-white transition-all duration-300 hover:border-neutral-white/55 hover:bg-neutral-white/[0.08]"
             >
               GET A RATE
             </a>
