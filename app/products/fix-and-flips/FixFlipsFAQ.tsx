@@ -1,5 +1,7 @@
 import AccentPill from "@/app/components/AccentPill";
 import Button from "@/app/components/shared/Button";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
 import { Minus } from "lucide-react";
 
 const faqItems = [
@@ -27,8 +29,8 @@ const faqItems = [
 
 export default function FixFlipsFAQ() {
   return (
-    <section className="w-full py-12 lg:py-20">
-      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
+    <Section paddingY="lg">
+      <Container>
         <AccentPill eyebrow="FREQUENTLY ASKED QUESTIONS" />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           {/* Left Column - Header & CTA */}
@@ -39,7 +41,7 @@ export default function FixFlipsFAQ() {
             </h2>
 
             {/* Description */}
-            <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-8">
               Have questions about our Fix & Flip loans? We&apos;re here to help you
               understand the process and get you started quickly.
             </p>
@@ -59,7 +61,7 @@ export default function FixFlipsFAQ() {
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
-                    <h3 className="text-lg font-medium text-neutral-black mb-3 leading-tight">
+                    <h3 className="text-body-lg font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
                     <p className="text-neutral-gray-600 leading-normal tracking-[-0.02em]">
@@ -72,7 +74,7 @@ export default function FixFlipsFAQ() {
             ))}
           </div>
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 }
