@@ -27,21 +27,21 @@ const faqItems = [
 
 export default function RentalLoansFAQ() {
   return (
-    <section className="w-full py-20">
-      <div className="max-w-container-max mx-auto px-20">
+    <section className="w-full py-12 lg:py-20">
+      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
         <AccentPill eyebrow="FREQUENTLY ASKED QUESTIONS" />
-        <div className="grid grid-cols-2 gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           {/* Left Column - Header & CTA */}
           <div>
             {/* Headline */}
             <h2 className="text-display-md text-neutral-black mb-6">
-              We've got answers.
+              We&apos;ve got answers.
             </h2>
 
             {/* Description */}
             <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
-              Read about some of our most frequent questions. If you can't find
-              the answer you're looking for here, feel free to send us a
+              Read about some of our most frequent questions. If you can&apos;t find
+              the answer you&apos;re looking for here, feel free to send us a
               message or a mail.
             </p>
 

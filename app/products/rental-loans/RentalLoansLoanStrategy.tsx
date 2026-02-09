@@ -48,7 +48,7 @@ export default function RentalLoansLoanStrategy() {
         </h2>
 
         {/* Tab Buttons */}
-        <div className="flex gap-3 mb-16">
+        <div className="flex flex-wrap gap-3 mb-8 lg:mb-16">
           <button
             onClick={() => setActiveTab("buying")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
@@ -74,7 +74,7 @@ export default function RentalLoansLoanStrategy() {
         {/* Two-Column Content - Row by Row */}
         <div className="flex flex-col gap-4">
           {content[activeTab].map((item, index) => (
-            <div key={index} className="grid grid-cols-2 gap-16">
+            <div key={index} className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
               {/* Left - Benefit Block */}
               <div className="flex flex-col justify-start">
                 <h3 className="text-2xl font-medium text-neutral-black mb-3">

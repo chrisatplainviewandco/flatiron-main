@@ -24,7 +24,7 @@ export default function FixFlipsWhyUs() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="grid grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left Column - Text */}
           <div>
             <AccentPill eyebrow="Why Us" />
@@ -37,7 +37,7 @@ export default function FixFlipsWhyUs() {
 
             {/* Body */}
             <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
-              When you find the perfect property, you don't have 30 days to wait
+              When you find the perfect property, you don&apos;t have 30 days to wait
               for a bank committee. Flatiron Realty Capital is a direct lender.
               That means we hold the checkbook, we make the decisions, and we
               wire the funds.

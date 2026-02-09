@@ -29,7 +29,7 @@ export default function FixFlipsProcessSteps() {
       <Container>
         <AccentPill eyebrow="The Process" />
 
-        <div className="grid grid-cols-2 gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
             <h2 className="text-display-md text-neutral-black mb-4">
@@ -37,7 +37,7 @@ export default function FixFlipsProcessSteps() {
             </h2>
 
             <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
-              Here's how we turn capital raised into real returns.
+              Here&apos;s how we turn capital raised into real returns.
             </p>
 
             <Button variant="primary" size="md" className="uppercase">

@@ -33,7 +33,7 @@ export default function StabilizedBridgeCaseStudies() {
         </h2>
 
         {/* Cards Grid */}
-        <div className="grid grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {caseStudies.map((study, index) => (
             <div
               key={index}
@@ -50,13 +50,13 @@ export default function StabilizedBridgeCaseStudies() {
               </div>
 
               {/* Content */}
-              <div className="p-8">
+              <div className="p-4 lg:p-8">
                 <h3 className="text-heading-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
                 {/* Scenario/Result Grid */}
-                <div className="grid grid-cols-2 gap-8 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8 mb-6">
                   <div>
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Scenario

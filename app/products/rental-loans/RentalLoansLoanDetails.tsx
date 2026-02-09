@@ -36,7 +36,7 @@ export default function RentalLoansLoanDetails() {
     <Section paddingY="lg">
       <Container>
         {/* Content Grid - Stats/Header and Image */}
-        <div className="grid grid-cols-2 gap-16 items-end">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-end">
           {/* Left Column - Header + Loan Stats */}
           <div>
             {/* Header Section - constrained to left column */}
@@ -76,7 +76,7 @@ export default function RentalLoansLoanDetails() {
           </div>
 
           {/* Right Column - Image */}
-          <div className="relative aspect-4/3 h-[411] rounded-xl overflow-hidden shadow-md ml-auto">
+          <div className="relative aspect-4/3 rounded-xl overflow-hidden shadow-md lg:ml-auto">
             <Image
               src="/images/property-1.jpg"
               alt="Luxury estate property"
@@ -91,7 +91,7 @@ export default function RentalLoansLoanDetails() {
           <p className="text-lg font-normal text-neutral-black leading-[1.5] tracking-[-0.02em] mb-4">
             Ideal for
           </p>
-          <div className="flex justify-center gap-30 mt-6">
+          <div className="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-30 mt-6">
             {idealFor.map((item, index) => (
               <p
                 key={index}
