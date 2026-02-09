@@ -240,7 +240,3 @@ body {
   animation: scroll-right 40s linear infinite;
 }
 
-/* Mobile menu body scroll lock */
-.overflow-hidden {
-  overflow: hidden;
-}

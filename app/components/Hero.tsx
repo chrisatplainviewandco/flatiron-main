@@ -7,16 +7,13 @@ export default function Hero() {
   const videoRef = useVideoAutoplay();
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Background - Video on desktop, fallback for mobile */}
-      <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 block lg:hidden" />
-
-      {/* Video Background - Desktop only */}
+      {/* Video Background */}
       <video
         ref={videoRef}
         loop
         muted
         playsInline
-        className="absolute top-0 left-0 w-full h-full object-cover hidden lg:block"
+        className="absolute top-0 left-0 w-full h-full object-cover"
       >
         <source src="/Flatiron_1.mp4" type="video/mp4" />
       </video>
@@ -26,7 +23,7 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center py-20">
-        <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 w-full">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full">
           <div className="max-w-4xl">
             <h1 className="text-display-xl text-white mb-6">
               Move Fast.
@@ -44,7 +41,12 @@ export default function Hero() {
               <Button variant="ghost" size="md" href="#get-quote">
                 GET A QUOTE
               </Button>
-              <Button variant="frosted" size="md" href="#login-ironlinc" className="tracking-wider">
+              <Button
+                variant="frosted"
+                size="md"
+                href="#login-ironlinc"
+                className="tracking-wider"
+              >
                 LOGIN TO IRONLINC
               </Button>
             </div>
