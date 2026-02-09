@@ -23,11 +23,11 @@ export default function CEOQuoteSection() {
             <AccentPill eyebrow="FROM OUR FOUNDER" />
 
             <blockquote className="text-heading-lg mb-8">
-              "Our mission has always been simple: give investors and builders
+              &quot;Our mission has always been simple: give investors and builders
               the <span className="text-primary-blue">speed and certainty</span>{" "}
               they need to capitalize on every opportunity. When you move fast,
               you win more.{" "}
-              <span className="text-primary-blue">We make fast possible</span>."
+              <span className="text-primary-blue">We make fast possible</span>.&quot;
             </blockquote>
 
             <div>
