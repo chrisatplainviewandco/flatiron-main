@@ -1,0 +1,47 @@
+"use client";
+
+import { useState } from "react";
+import AccentPill from "@/app/components/AccentPill";
+import Section from "@/app/components/shared/Section";
+import Container from "@/app/components/shared/Container";
+
+type TabKey = "flippers" | "landlord" | "portfolio";
+
+export default function AgentsProductOffering() {
+  const [activeTab, setActiveTab] = useState<TabKey>("flippers");
+
+  const tabs: { key: TabKey; label: string }[] = [
+    { key: "flippers", label: "FOR FLIPPERS" },
+    { key: "landlord", label: "FOR THE LANDLORD" },
+    { key: "portfolio", label: "FOR THE PORTFOLIO BUILDER" },
+  ];
+
+  return (
+    <Section paddingY="lg">
+      <Container>
+        <AccentPill eyebrow="THE TOOLKIT" />
+
+        <h2 className="text-display-md text-primary-blue mb-8">
+          Your &quot;pocket&quot; financing options.
+        </h2>
+
+        {/* Tab Buttons */}
+        <div className="flex flex-wrap gap-3">
+          {tabs.map((tab) => (
+            <button
+              key={tab.key}
+              onClick={() => setActiveTab(tab.key)}
+              className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+                activeTab === tab.key
+                  ? "bg-primary-blue text-white"
+                  : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+              }`}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+      </Container>
+    </Section>
+  );
+}

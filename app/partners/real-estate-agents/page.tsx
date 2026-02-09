@@ -4,6 +4,7 @@ import GradientSection from "@/app/components/GradientSection";
 import RealEstateAgentsHero from "./RealEstateAgentsHero";
 import AgentsStats from "./AgentsStats";
 import AgentsWhyUs from "./AgentsWhyUs";
+import AgentsProductOffering from "./AgentsProductOffering";
 
 export default function RealEstateAgentsPage() {
   return (
@@ -14,6 +15,10 @@ export default function RealEstateAgentsPage() {
       <GradientSection>
         <AgentsStats />
         <AgentsWhyUs />
+      </GradientSection>
+
+      <GradientSection>
+        <AgentsProductOffering />
       </GradientSection>
 
       <Footer />
