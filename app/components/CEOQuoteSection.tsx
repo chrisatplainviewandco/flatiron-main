@@ -31,10 +31,10 @@ export default function CEOQuoteSection() {
             </blockquote>
 
             <div>
-              <p className="text-lg tracking-[-0.02em] text-neutral-black">
+              <p className="text-body-lg tracking-[-0.02em] text-neutral-black">
                 Robert J. Talas
               </p>
-              <p className="text-xs text-neutral-gray-600">Co-founder & CEO</p>
+              <p className="text-eyebrow text-neutral-gray-600">Co-founder & CEO</p>
             </div>
           </div>
         </div>

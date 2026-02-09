@@ -78,7 +78,7 @@ export default function Nav() {
                   key={item}
                   href={`#${item.toLowerCase().replace(" ", "-")}`}
                   className={`
-                  text-base font-normal leading-normal tracking-[-0.02em]
+                  text-body-md font-normal leading-normal tracking-[-0.02em]
                   flex items-center gap-1 hover:opacity-80 transition-all duration-300
                   ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
                 `}
@@ -104,7 +104,7 @@ export default function Nav() {
               <a
                 href="#get-rate"
                 className={`
-                px-6 py-2.5 border-2 text-sm font-bold rounded-full
+                px-6 py-2.5 border-2 text-body-sm font-bold rounded-full
                 backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
                 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] transition-all duration-300 tracking-wide
                 ${
@@ -202,7 +202,7 @@ export default function Nav() {
             <a
               href="#get-rate"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="mt-3 block w-full rounded-full border border-neutral-white/35 px-6 py-3 text-center text-sm font-bold tracking-wide text-neutral-white transition-all duration-300 hover:border-neutral-white/55 hover:bg-neutral-white/[0.08]"
+              className="mt-3 block w-full rounded-full border border-neutral-white/35 px-6 py-3 text-center text-body-sm font-bold tracking-wide text-neutral-white transition-all duration-300 hover:border-neutral-white/55 hover:bg-neutral-white/[0.08]"
             >
               GET A RATE
             </a>

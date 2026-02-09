@@ -79,24 +79,24 @@ function PropertyCard({ property }: { property: Property }) {
           {property.tags.map((tag) => (
             <span
               key={tag}
-              className="px-3 py-1 text-[11px] font-medium uppercase text-neutral-black border border-neutral-black rounded-full"
+              className="px-3 py-1 text-eyebrow text-neutral-black border border-neutral-black rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
-        <p className="text-xs font-semibold uppercase text-neutral-gray-600 tracking-wide mb-2">
+        <p className="text-eyebrow text-neutral-gray-600 mb-2">
           {property.location}
         </p>
-        <p className="text-2xl font-bold text-neutral-black mb-2">{property.price}</p>
-        <p className="text-base font-medium text-neutral-black mb-1">
+        <p className="text-heading-md font-bold text-neutral-black mb-2">{property.price}</p>
+        <p className="text-body-md font-medium text-neutral-black mb-1">
           {property.address}
         </p>
-        <p className="text-base text-neutral-black mb-2">{property.cityState}</p>
-        <p className="text-sm text-neutral-gray-600 mb-4">{property.details}</p>
+        <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
+        <p className="text-body-sm text-neutral-gray-600 mb-4">{property.details}</p>
         <a
           href="#"
-          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-primary-blue rounded-full"
+          className="inline-flex items-center justify-center gap-1 h-6 text-body-md font-semibold text-primary-blue rounded-full"
         >
           VIEW DETAILS
           <ChevronRight className="w-4 h-4" />
@@ -130,7 +130,7 @@ export default function PropertyListingsSection() {
               Proven successes,{" "}
               <span className="text-primary-blue">time and time again.</span>
             </h2>
-            <p className="text-base text-neutral-gray-600 leading-relaxed max-w-2xl">
+            <p className="text-body-md text-neutral-gray-600 leading-relaxed max-w-2xl">
               We apply a structured, high-volume investor outreach process
               designed for best results. Here&apos;s how we turn investor
               interest into capital raised.

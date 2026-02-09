@@ -25,7 +25,7 @@ export default function EmailSubmissionSection() {
               <input
                 type="text"
                 placeholder="Name"
-                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
+                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
               />
 
               {/* Email + Phone Row */}
@@ -33,12 +33,12 @@ export default function EmailSubmissionSection() {
                 <input
                   type="email"
                   placeholder="Email"
-                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
+                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
                 />
                 <input
                   type="tel"
                   placeholder="Phone (optional)"
-                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400"
+                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
                 />
               </div>
 
@@ -46,7 +46,7 @@ export default function EmailSubmissionSection() {
               <textarea
                 placeholder="Enter a message"
                 rows={5}
-                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-base placeholder:text-neutral-gray-400 resize-y"
+                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400 resize-y"
               />
 
               {/* Submit Button */}

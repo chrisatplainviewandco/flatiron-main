@@ -47,10 +47,10 @@ function ClientCard({ client }: { client: ClientType }) {
           className="object-cover"
         />
       </div>
-      <h3 className="text-2xl font-medium text-neutral-black mb-3">
+      <h3 className="text-heading-md font-medium text-neutral-black mb-3">
         {client.title}
       </h3>
-      <p className="text-base text-neutral-gray-600 leading-relaxed mb-4">
+      <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-4">
         {client.description}
       </p>
       <CTALink href="#">Learn more</CTALink>
@@ -78,7 +78,7 @@ export default function WhoWeWorkWithSection() {
                 }
               />
             </div>
-            <p className="text-base text-neutral-gray-600 leading-relaxed pt-0 lg:pt-24">
+            <p className="text-body-md text-neutral-gray-600 leading-relaxed pt-0 lg:pt-24">
               Flatiron is the definitive choice for investors and brokers alike.
               We drive your real estate success through specialized capital,
               expert guidance, and unmatched service. No excuses, just

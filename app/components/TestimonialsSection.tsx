@@ -35,7 +35,7 @@ function TestimonialCard({
       </div>
 
       {/* Quote */}
-      <p className="text-base leading-normal tracking-[-0.02em] mb-6">
+      <p className="text-body-md leading-normal tracking-[-0.02em] mb-6">
         {testimonial.quote}
       </p>
 
@@ -131,13 +131,13 @@ export default function TestimonialsSection() {
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
-        <h2 className="text-5xl font-semibold text-neutral-black mb-6">
+        <h2 className="text-display-lg text-neutral-black mb-6">
           What our{" "}
           <span className="text-primary-blue">clients are saying.</span>
         </h2>
 
         {/* Subtitle */}
-        <p className="text-lg text-neutral-gray-600 max-w-2xl">
+        <p className="text-body-lg text-neutral-gray-600 max-w-2xl">
           Trusted by companies around the world. See what our clients have to
           say about working with Flatiron Real Estate.
         </p>

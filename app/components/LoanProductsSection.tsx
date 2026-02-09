@@ -96,12 +96,12 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
       {/* Card Content */}
       <div className="p-6">
         {/* Product Title */}
-        <h3 className="text-2xl font-medium text-neutral-black mb-3">
+        <h3 className="text-heading-md font-medium text-neutral-black mb-3">
           {product.title}
         </h3>
 
         {/* Description */}
-        <p className="text-base text-neutral-gray-600 leading-normal mb-6">
+        <p className="text-body-md text-neutral-gray-600 leading-normal mb-6">
           {product.description}
         </p>
 
@@ -110,7 +110,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
           {product.features.map((feature, index) => (
             <li key={index} className="flex items-start gap-2">
               <Check className="w-5 h-5 text-primary-blue shrink-0 mt-0.5" />
-              <span className="text-base text-neutral-black">{feature}</span>
+              <span className="text-body-md text-neutral-black">{feature}</span>
             </li>
           ))}
         </ul>
@@ -142,7 +142,7 @@ export default function LoanProductsSection() {
 
           {/* Description + CTA Button */}
           <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mt-6 gap-6">
-            <p className="text-base text-neutral-gray-600 leading-normal max-w-200">
+            <p className="text-body-md text-neutral-gray-600 leading-normal max-w-200">
               Whether you&apos;re flipping homes, building from the ground up, or
               bridging to your next opportunity, we provide flexible financing
               tailored to real estate investors and developers.

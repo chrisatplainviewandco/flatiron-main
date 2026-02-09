@@ -17,7 +17,7 @@ export default function GeographicCoverageSection() {
                 Local <span className="text-primary-blue">expertise.</span>
               </h2>
             </div>
-            <p className="text-base text-neutral-gray-600 leading-relaxed pt-0 lg:pt-14">
+            <p className="text-body-md text-neutral-gray-600 leading-relaxed pt-0 lg:pt-14">
               Real estate is local, but your access to capital shouldn&apos;t be
               limited by zip code. We combine the strength of a national balance
               sheet with deep, market-specific underwriting knowledge. Whether

@@ -39,7 +39,7 @@ export default function HeroFooterSection({
         <h2 className="text-display-xl font-medium text-white tracking-[-0.02em] mb-6">
           {title}
         </h2>
-        <p className="text-base font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl">
+        <p className="text-body-md font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl">
           {subtitle}
         </p>
         {ctaText && (

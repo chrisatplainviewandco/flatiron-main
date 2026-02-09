@@ -30,7 +30,7 @@ export default function Hero() {
               <br />
               Build Faster.
             </h1>
-            <p className="text-xl text-white max-w-3xl mb-8 leading-normal tracking-[-0.02em]">
+            <p className="text-heading-sm text-white max-w-3xl mb-8 leading-normal tracking-[-0.02em]">
               We are real estate at speed: the fastest private lender in luxury
               home building in the world; built for the builders, developers,
               and investors who push the market forward.
