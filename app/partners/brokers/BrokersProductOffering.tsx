@@ -30,29 +30,83 @@ export default function BrokersProductOffering() {
           { label: "REHAB COSTS", value: "100% rehab costs" },
           { label: "TIMELINE", value: "Close in 5 days" },
         ],
-        image: "/images/fix-flips-house.jpg",
+        image: "/images/brokers-product-waterfront.png",
         imageAlt: "Waterfront properties",
       },
-    ],
-    rental: [
       {
         specs: [
           { label: "TERM", value: "30-year fixed" },
           { label: "TAX RETURNS", value: "No tax returns" },
           { label: "TIMELINE", value: "Close in 10 days" },
         ],
-        image: "/images/rental-loans-cabin.jpg",
+        image: "/images/brokers-product-cabin.png",
         imageAlt: "Luxury cabin with pool",
       },
-    ],
-    stabilized: [
       {
         specs: [
           { label: "TERM", value: "12-24 month term" },
           { label: "REPAYMENT", value: "Interest-only" },
           { label: "TIMELINE", value: "Close in 5 days" },
         ],
-        image: "/images/stabilized-bridge-house.jpg",
+        image: "/images/brokers-product-modern.png",
+        imageAlt: "Modern residential property",
+      },
+    ],
+    rental: [
+      {
+        specs: [
+          { label: "LEVERAGE", value: "Up to 85% LTV" },
+          { label: "REHAB COSTS", value: "100% rehab costs" },
+          { label: "TIMELINE", value: "Close in 5 days" },
+        ],
+        image: "/images/brokers-product-waterfront.png",
+        imageAlt: "Waterfront properties",
+      },
+      {
+        specs: [
+          { label: "TERM", value: "30-year fixed" },
+          { label: "TAX RETURNS", value: "No tax returns" },
+          { label: "TIMELINE", value: "Close in 10 days" },
+        ],
+        image: "/images/brokers-product-cabin.png",
+        imageAlt: "Luxury cabin with pool",
+      },
+      {
+        specs: [
+          { label: "TERM", value: "12-24 month term" },
+          { label: "REPAYMENT", value: "Interest-only" },
+          { label: "TIMELINE", value: "Close in 5 days" },
+        ],
+        image: "/images/brokers-product-modern.png",
+        imageAlt: "Modern residential property",
+      },
+    ],
+    stabilized: [
+      {
+        specs: [
+          { label: "LEVERAGE", value: "Up to 85% LTV" },
+          { label: "REHAB COSTS", value: "100% rehab costs" },
+          { label: "TIMELINE", value: "Close in 5 days" },
+        ],
+        image: "/images/brokers-product-waterfront.png",
+        imageAlt: "Waterfront properties",
+      },
+      {
+        specs: [
+          { label: "TERM", value: "30-year fixed" },
+          { label: "TAX RETURNS", value: "No tax returns" },
+          { label: "TIMELINE", value: "Close in 10 days" },
+        ],
+        image: "/images/brokers-product-cabin.png",
+        imageAlt: "Luxury cabin with pool",
+      },
+      {
+        specs: [
+          { label: "TERM", value: "12-24 month term" },
+          { label: "REPAYMENT", value: "Interest-only" },
+          { label: "TIMELINE", value: "Close in 5 days" },
+        ],
+        image: "/images/brokers-product-modern.png",
         imageAlt: "Modern residential property",
       },
     ],
@@ -110,7 +164,7 @@ export default function BrokersProductOffering() {
               className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start"
             >
               {/* Left - Loan Specifications */}
-              <div className="space-y-6">
+              <div className="space-y-4">
                 {product.specs.map((spec, specIndex) => (
                   <div key={specIndex} className="border-l-4 border-primary-blue pl-6">
                     <p className="text-xs font-semibold text-primary-blue uppercase tracking-wider mb-1">
@@ -124,7 +178,7 @@ export default function BrokersProductOffering() {
               </div>
 
               {/* Right - Property Image */}
-              <div className="relative w-full aspect-4/3 rounded-xl overflow-hidden shadow-md">
+              <div className="relative w-full aspect-[21/9] rounded-xl overflow-hidden shadow-md">
                 <Image
                   src={product.image}
                   alt={product.imageAlt}
