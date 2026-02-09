@@ -8,13 +8,16 @@ export default function StabilizedBridgeHero() {
   const videoRef = useVideoAutoplay();
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Video Background */}
+      {/* Background - Gradient on mobile, video on desktop */}
+      <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 block lg:hidden" />
+
+      {/* Video Background - Desktop only */}
       <video
         ref={videoRef}
         loop
         muted
         playsInline
-        className="absolute top-0 left-0 w-full h-full object-cover"
+        className="absolute top-0 left-0 w-full h-full object-cover hidden lg:block"
       >
         <source src="/videos/stabilized-bridge-hero.mp4" type="video/mp4" />
       </video>
@@ -24,7 +27,7 @@ export default function StabilizedBridgeHero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-container-max mx-auto px-20 w-full text-center">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
             STABILIZED BRIDGE
@@ -37,7 +40,7 @@ export default function StabilizedBridgeHero() {
 
           {/* Subtext */}
           <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
-            Flexible 12-24 month financing for "in-between" deals. Close in 5 days. No heavy rehab required. No long-term lock-in.
+            Flexible 12-24 month financing for &quot;in-between&quot; deals. Close in 5 days. No heavy rehab required. No long-term lock-in.
           </p>
 
           {/* CTA Button */}

@@ -8,13 +8,16 @@ export default function FixFlipsHero() {
   const videoRef = useVideoAutoplay();
   return (
     <section className="relative h-screen w-full overflow-hidden">
-      {/* Video Background */}
+      {/* Background - Gradient on mobile, video on desktop */}
+      <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 block lg:hidden" />
+
+      {/* Video Background - Desktop only */}
       <video
         ref={videoRef}
         loop
         muted
         playsInline
-        className="absolute top-0 left-0 w-full h-full object-cover"
+        className="absolute top-0 left-0 w-full h-full object-cover hidden lg:block"
       >
         <source src="/videos/fix-flips-hero.mp4" type="video/mp4" />
       </video>
@@ -24,15 +27,15 @@ export default function FixFlipsHero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-360 mx-auto px-20 w-full text-center">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            RENTAL LOANS
+            FIX & FLIPS
           </p>
 
           {/* Headline */}
           <h1 className="text-display-xl font-light text-white mb-6">
-            Don't let slow capital kill your deal.
+            Don&apos;t let slow capital kill your deal.
           </h1>
 
           {/* Subtext */}
