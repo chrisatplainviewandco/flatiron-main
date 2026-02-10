@@ -66,37 +66,37 @@ export default function Nav() {
         `}
         style={{ willChange: "background-color, backdrop-filter, box-shadow" }}
       >
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-6 xl:px-10 2xl:px-20">
           <div className="flex items-center justify-between">
             {/* Logo: Changes from white to black based on scroll state */}
-            <Logo variant={isScrolled ? "black" : "white"} />
+            <Logo className="shrink-0" variant={isScrolled ? "black" : "white"} />
 
             {/* Desktop Navigation Menu: Links with dropdown indicators */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden lg:flex shrink-0 items-center gap-3 xl:gap-5 2xl:gap-8">
               {menuItems.map((item) => (
                 <a
                   key={item}
                   href={`#${item.toLowerCase().replace(" ", "-")}`}
                   className={`
-                  text-body-md font-normal leading-normal tracking-[-0.02em]
-                  flex items-center gap-1 hover:opacity-80 transition-all duration-300
+                  text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
+                  flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
                   ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
                 `}
                 >
                   {item}
-                  <ChevronDown className="w-4 h-4" />
+                  <ChevronDown className="h-3.5 w-3.5 xl:h-4 xl:w-4" />
                 </a>
               ))}
             </div>
 
             {/* Desktop Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
-            <div className="hidden lg:flex items-center gap-4">
+            <div className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-4">
               {/* Primary CTA: Login button (solid blue) */}
               <Button
                 variant="primary"
                 size="sm"
                 href="#login"
-                className="font-bold tracking-wide"
+                className="px-3 xl:px-4 font-bold tracking-wide"
               >
                 LOGIN
               </Button>
@@ -104,7 +104,7 @@ export default function Nav() {
               <a
                 href="#get-rate"
                 className={`
-                px-6 py-2.5 border-2 text-body-sm font-bold rounded-full
+                px-4 xl:px-6 py-2.5 border-2 text-body-sm font-bold rounded-full whitespace-nowrap
                 backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
                 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] transition-all duration-300 tracking-wide
                 ${
