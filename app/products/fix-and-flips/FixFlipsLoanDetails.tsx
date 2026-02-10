@@ -76,7 +76,7 @@ export default function FixFlipsLoanDetails() {
           </div>
 
           {/* Right Column - Image */}
-          <div className="relative aspect-4/3 rounded-xl overflow-hidden shadow-md lg:ml-auto">
+          <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
             <Image
               src="/images/property-1.jpg"
               alt="Luxury estate property"
