@@ -10,6 +10,7 @@ interface ClientType {
   title: string;
   description: string;
   image: string;
+  href: string;
 }
 
 const clientTypes: ClientType[] = [
@@ -19,6 +20,7 @@ const clientTypes: ClientType[] = [
     description:
       "Expand your lending capacity with a partner that prioritizes speed. We offer competitive rates, protect your referral fees, and provide the reliable execution needed to get your clients to the closing table.",
     image: "/images/client-brokers.png",
+    href: "/partners/brokers",
   },
   {
     id: "agents",
@@ -26,6 +28,7 @@ const clientTypes: ClientType[] = [
     description:
       "Help your clients win in competitive markets by removing financing hurdles. Our streamlined approval process turns contingencies into confidence, ensuring your deals close on time, every time.",
     image: "/images/client-agents.png",
+    href: "/partners/real-estate-agents",
   },
   {
     id: "borrowers",
@@ -33,6 +36,7 @@ const clientTypes: ClientType[] = [
     description:
       "Access the liquidity you need to seize investment opportunities instantly. From fix-and-flip to ground-up construction, we offer flexible terms and rapid funding to fuel your portfolio growth.",
     image: "/images/client-borrowers.png",
+    href: "/partners/investors",
   },
 ];
 
@@ -53,7 +57,7 @@ function ClientCard({ client }: { client: ClientType }) {
       <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-4">
         {client.description}
       </p>
-      <CTALink href="#">Learn more</CTALink>
+      <CTALink href={client.href}>Learn more</CTALink>
     </div>
   );
 }

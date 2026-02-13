@@ -17,6 +17,7 @@ interface LoanProduct {
   description: string;
   features: string[];
   image: string;
+  href: string;
 }
 
 /**
@@ -35,6 +36,7 @@ const loanProducts: LoanProduct[] = [
       "Close within 5 days*",
     ],
     image: "/images/loan-fix-flip.jpg",
+    href: "/products/fix-and-flips",
   },
   {
     id: "ground-up-construction",
@@ -47,6 +49,7 @@ const loanProducts: LoanProduct[] = [
       "Land purchases or knockdowns",
     ],
     image: "/images/loan-construction.jpg",
+    href: "#",
   },
   {
     id: "land-purchase",
@@ -59,6 +62,7 @@ const loanProducts: LoanProduct[] = [
       "Close within 5 days*",
     ],
     image: "/images/loan-land.jpg",
+    href: "#",
   },
   {
     id: "stabilized-bridge",
@@ -71,6 +75,7 @@ const loanProducts: LoanProduct[] = [
       "Short term loans on cash flowing properties",
     ],
     image: "/images/loan-bridge.jpg",
+    href: "/products/stabilized-bridge",
   },
 ];
 
@@ -116,7 +121,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
         </ul>
 
         {/* CTA Link */}
-        <CTALink href="#">Learn more</CTALink>
+        <CTALink href={product.href}>Learn more</CTALink>
       </div>
     </Card>
   );

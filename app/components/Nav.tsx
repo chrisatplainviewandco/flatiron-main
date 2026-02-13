@@ -1,37 +1,62 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
+import Link from "next/link";
 import Logo from "./Logo";
 import { ChevronDown, ChevronRight, Menu, X } from "lucide-react";
 import Button from "./shared/Button";
 
-/**
- * Fixed navigation bar with scroll-aware styling
- * - Initially transparent (shows over hero video background)
- * - Becomes opaque white when scrolled past 50px
- * - Logo color and text color adapt based on scroll state
- * - Includes: Logo, Menu Items, Login + Get Rate CTAs
- */
-// Scroll threshold for nav styling transition (px)
 const SCROLL_THRESHOLD = 50;
 
-export default function Nav() {
-  // Track scroll position to toggle nav styling
-  const [isScrolled, setIsScrolled] = useState(false);
-  // Track mobile menu open/close state
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+interface MenuChild {
+  label: string;
+  href: string;
+}
 
-  // Detect when user scrolls past threshold and update nav appearance
+interface MenuItem {
+  label: string;
+  href?: string;
+  children?: MenuChild[];
+}
+
+const menuItems: MenuItem[] = [
+  {
+    label: "Loan Programs",
+    children: [
+      { label: "Fix & Flip", href: "/products/fix-and-flips" },
+      { label: "Rental Loans", href: "/products/rental-loans" },
+      { label: "Stabilized Bridge", href: "/products/stabilized-bridge" },
+    ],
+  },
+  {
+    label: "For Partners",
+    children: [
+      { label: "For Brokers", href: "/partners/brokers" },
+      { label: "For Agents", href: "/partners/real-estate-agents" },
+      { label: "For Investors", href: "/partners/investors" },
+    ],
+  },
+  { label: "Portfolio", href: "#portfolio" },
+  { label: "Resources", href: "#resources" },
+  { label: "Company", href: "#company" },
+  { label: "Contact", href: "#contact" },
+];
+
+export default function Nav() {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const [expandedMobile, setExpandedMobile] = useState<string | null>(null);
+  const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
     };
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Prevent body scroll when mobile menu is open
   useEffect(() => {
     if (isMobileMenuOpen) {
       document.body.style.overflow = "hidden";
@@ -43,15 +68,28 @@ export default function Nav() {
     };
   }, [isMobileMenuOpen]);
 
-  // Primary menu navigation items with dropdowns
-  const menuItems = [
-    "Loan Programs",
-    "For Partners",
-    "Portfolio",
-    "Resources",
-    "Company",
-    "Contact",
-  ];
+  const handleMouseEnter = useCallback((label: string) => {
+    if (closeTimeoutRef.current) {
+      clearTimeout(closeTimeoutRef.current);
+      closeTimeoutRef.current = null;
+    }
+    setActiveDropdown(label);
+  }, []);
+
+  const handleMouseLeave = useCallback(() => {
+    closeTimeoutRef.current = setTimeout(() => {
+      setActiveDropdown(null);
+    }, 150);
+  }, []);
+
+  const toggleMobileAccordion = (label: string) => {
+    setExpandedMobile((prev) => (prev === label ? null : label));
+  };
+
+  const closeMobileMenu = () => {
+    setIsMobileMenuOpen(false);
+    setExpandedMobile(null);
+  };
 
   return (
     <>
@@ -68,30 +106,89 @@ export default function Nav() {
       >
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-6 xl:px-10 2xl:px-20">
           <div className="flex items-center justify-between">
-            {/* Logo: Changes from white to black based on scroll state */}
             <Logo className="shrink-0" variant={isScrolled ? "black" : "white"} />
 
-            {/* Desktop Navigation Menu: Links with dropdown indicators */}
+            {/* Desktop Navigation */}
             <div className="hidden lg:flex shrink-0 items-center gap-3 xl:gap-5 2xl:gap-8">
               {menuItems.map((item) => (
-                <a
-                  key={item}
-                  href={`#${item.toLowerCase().replace(" ", "-")}`}
-                  className={`
-                  text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
-                  flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
-                  ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
-                `}
+                <div
+                  key={item.label}
+                  className="relative"
+                  onMouseEnter={() => item.children && handleMouseEnter(item.label)}
+                  onMouseLeave={() => item.children && handleMouseLeave()}
                 >
-                  {item}
-                  <ChevronDown className="h-3.5 w-3.5 xl:h-4 xl:w-4" />
-                </a>
+                  {item.children ? (
+                    <button
+                      type="button"
+                      className={`
+                        text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
+                        flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
+                        ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                      `}
+                    >
+                      {item.label}
+                      <ChevronDown
+                        className={`h-3.5 w-3.5 xl:h-4 xl:w-4 transition-transform duration-200 ${
+                          activeDropdown === item.label ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                  ) : (
+                    <a
+                      href={item.href || "#"}
+                      className={`
+                        text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
+                        flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
+                        ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                      `}
+                    >
+                      {item.label}
+                    </a>
+                  )}
+
+                  {/* Desktop Dropdown Panel */}
+                  {item.children && (
+                    <div
+                      className={`
+                        absolute top-full left-1/2 -translate-x-1/2 pt-3 transition-all duration-200
+                        ${activeDropdown === item.label ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-1"}
+                      `}
+                    >
+                      <div
+                        className={`
+                          min-w-[220px] rounded-xl py-2 shadow-lg border
+                          ${
+                            isScrolled
+                              ? "bg-neutral-white border-neutral-gray-200"
+                              : "bg-navy-900/95 backdrop-blur-xl border-white/10"
+                          }
+                        `}
+                      >
+                        {item.children.map((child) => (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            className={`
+                              block px-5 py-2.5 text-body-sm transition-colors duration-200
+                              ${
+                                isScrolled
+                                  ? "text-neutral-gray-600 hover:text-neutral-black hover:bg-neutral-gray-100"
+                                  : "text-neutral-white/80 hover:text-neutral-white hover:bg-white/10"
+                              }
+                            `}
+                          >
+                            {child.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
               ))}
             </div>
 
-            {/* Desktop Action Buttons: Primary (Login) + Secondary (Get Rate quote) */}
+            {/* Desktop CTAs */}
             <div className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-4">
-              {/* Primary CTA: Login button (solid blue) */}
               <Button
                 variant="primary"
                 size="sm"
@@ -100,7 +197,6 @@ export default function Nav() {
               >
                 LOGIN
               </Button>
-              {/* Secondary CTA: Get Rate (frosted glass effect, adapts to scroll state) */}
               <a
                 href="#get-rate"
                 className={`
@@ -118,7 +214,7 @@ export default function Nav() {
               </a>
             </div>
 
-            {/* Mobile Hamburger Menu Button */}
+            {/* Mobile Hamburger */}
             <button
               onClick={() => setIsMobileMenuOpen(true)}
               className={`
@@ -133,17 +229,17 @@ export default function Nav() {
         </div>
       </nav>
 
-      {/* Mobile Menu Backdrop */}
+      {/* Mobile Backdrop */}
       <div
         className={`
           fixed inset-0 z-40 bg-neutral-black/55 backdrop-blur-sm lg:hidden transition-opacity duration-300 ease-in-out
           ${isMobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"}
         `}
-        onClick={() => setIsMobileMenuOpen(false)}
+        onClick={closeMobileMenu}
         aria-label="Close menu"
       />
 
-      {/* Mobile Menu Drawer (glassmorphism panel, slide-in from right) */}
+      {/* Mobile Drawer */}
       <div
         className={`
           fixed top-0 right-0 bottom-0 z-50 w-[84%] max-w-[360px] bg-linear-to-b from-navy-950 to-navy-900
@@ -156,14 +252,14 @@ export default function Nav() {
         `}
       >
         <div className="flex h-full flex-col">
-          {/* Mobile Menu Header */}
+          {/* Mobile Header */}
           <div className="flex items-center justify-between px-5 py-6 md:px-8">
             <div className="space-y-1">
               <p className="text-eyebrow text-neutral-white/60">Menu</p>
               <Logo variant="white" />
             </div>
             <button
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
               className="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-white/[0.08] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.14]"
               aria-label="Close menu"
             >
@@ -175,33 +271,72 @@ export default function Nav() {
           <div className="flex-1 overflow-y-auto px-5 pb-6 md:px-8">
             <nav className="flex flex-col gap-1">
               {menuItems.map((item) => (
-                <a
-                  key={item}
-                  href={`#${item.toLowerCase().replace(" ", "-")}`}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="group flex items-center justify-between rounded-xl px-3 py-3 text-body-lg font-medium tracking-[-0.01em] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.07] active:bg-neutral-white/[0.12]"
-                >
-                  <span>{item}</span>
-                  <ChevronRight className="h-4 w-4 text-neutral-white/35 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-neutral-white/70" />
-                </a>
+                <div key={item.label}>
+                  {item.children ? (
+                    <>
+                      {/* Accordion trigger */}
+                      <button
+                        type="button"
+                        onClick={() => toggleMobileAccordion(item.label)}
+                        className="group flex w-full items-center justify-between rounded-xl px-3 py-3 text-body-lg font-medium tracking-[-0.01em] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.07] active:bg-neutral-white/[0.12]"
+                      >
+                        <span>{item.label}</span>
+                        <ChevronDown
+                          className={`h-4 w-4 text-neutral-white/35 transition-all duration-300 group-hover:text-neutral-white/70 ${
+                            expandedMobile === item.label ? "rotate-180" : ""
+                          }`}
+                        />
+                      </button>
+                      {/* Accordion content */}
+                      <div
+                        className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                          expandedMobile === item.label ? "max-h-60 opacity-100" : "max-h-0 opacity-0"
+                        }`}
+                      >
+                        <div className="pl-4 pb-1">
+                          {item.children.map((child) => (
+                            <Link
+                              key={child.href}
+                              href={child.href}
+                              onClick={closeMobileMenu}
+                              className="flex items-center justify-between rounded-lg px-3 py-2.5 text-body-md text-neutral-white/70 transition-all duration-300 hover:bg-neutral-white/[0.07] hover:text-neutral-white"
+                            >
+                              <span>{child.label}</span>
+                              <ChevronRight className="h-3.5 w-3.5 text-neutral-white/25" />
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </>
+                  ) : (
+                    <a
+                      href={item.href || "#"}
+                      onClick={closeMobileMenu}
+                      className="group flex items-center justify-between rounded-xl px-3 py-3 text-body-lg font-medium tracking-[-0.01em] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.07] active:bg-neutral-white/[0.12]"
+                    >
+                      <span>{item.label}</span>
+                      <ChevronRight className="h-4 w-4 text-neutral-white/35 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-neutral-white/70" />
+                    </a>
+                  )}
+                </div>
               ))}
             </nav>
           </div>
 
-          {/* Mobile Menu CTAs */}
+          {/* Mobile CTAs */}
           <div className="px-5 pb-7 pt-4 md:px-8">
             <Button
               variant="primary"
               size="md"
               href="#login"
               className="w-full font-bold tracking-wide"
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
             >
               LOGIN
             </Button>
             <a
               href="#get-rate"
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={closeMobileMenu}
               className="mt-3 block w-full rounded-full border border-neutral-white/35 px-6 py-3 text-center text-body-sm font-bold tracking-wide text-neutral-white transition-all duration-300 hover:border-neutral-white/55 hover:bg-neutral-white/[0.08]"
             >
               GET A RATE

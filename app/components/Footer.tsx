@@ -1,10 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
     <footer className="w-full bg-navy-950 text-white">
       {/* Main Footer Content */}
-      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 pb-12 pt-20">
+      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 pb-12 pt-20">
         {/* Logo */}
         <div className="flex items-center gap-3 mb-6">
           <Image
@@ -30,24 +31,44 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 lg:space-y-4">
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <Link
+                  href="/products/fix-and-flips"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Renovate & Resell
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Vertical Construction
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Lot & Land Acquisition
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <Link
+                  href="/products/stabilized-bridge"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Short-Term Liquidity
-                </a>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/products/rental-loans"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
+                  Rental Loans
+                </Link>
               </li>
             </ul>
           </div>
@@ -59,19 +80,28 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 lg:space-y-4">
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <Link
+                  href="/partners/brokers"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   For Brokers
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <Link
+                  href="/partners/real-estate-agents"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   For Agents
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <Link
+                  href="/partners/investors"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   For Borrowers
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -83,12 +113,18 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 lg:space-y-4">
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   IronLinc Login
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Submit a Scenario
                 </a>
               </li>
@@ -102,22 +138,34 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 lg:space-y-4">
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   LinkedIn
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Terms of Service
                 </a>
               </li>
               <li>
-                <a href="#" className="text-white text-body-md hover:opacity-80 py-1 inline-block">
+                <a
+                  href="#"
+                  className="text-white text-body-md hover:opacity-80 py-1 inline-block"
+                >
                   Privacy Policy
                 </a>
               </li>
@@ -154,7 +202,9 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 pb-20">
         <div className="border-t border-white/20 py-8 flex flex-col lg:flex-row gap-4 lg:justify-between items-center">
-          <p className="text-white text-body-sm">© 2025 Flatiron Realty Capital</p>
+          <p className="text-white text-body-sm">
+            © 2025 Flatiron Realty Capital
+          </p>
           <div className="flex items-center gap-2 text-white text-body-sm">
             <a href="#" className="hover:opacity-80 py-2 px-1">
               X

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 interface LogoProps {
   className?: string;
@@ -18,7 +19,7 @@ export default function Logo({ className = "", variant = 'white' }: LogoProps) {
   const textSrc = variant === 'black' ? '/logo-text-black.svg' : '/logo-text-white.svg';
 
   return (
-    <a href="#home" className={`flex items-center gap-2 ${className}`}>
+    <Link href="/" className={`flex items-center gap-2 ${className}`}>
       {/* Logo Icon: Symbol mark */}
       <Image
         src={iconSrc}
@@ -35,6 +36,6 @@ export default function Logo({ className = "", variant = 'white' }: LogoProps) {
         height={17}
         className="h-[17px] w-auto transition-opacity duration-300"
       />
-    </a>
+    </Link>
   );
 }
