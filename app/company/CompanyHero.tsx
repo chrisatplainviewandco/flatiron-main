@@ -30,7 +30,7 @@ export default function CompanyHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-neutral-white mb-6">
+          <h1 className="text-display-xl text-neutral-white mb-6">
             Expertise. Execution. Excellence.
           </h1>
 
