@@ -31,7 +31,7 @@ export default function RealEstateAgentsHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl text-white mb-6">
+          <h1 className="text-display-lg text-white mb-6">
             Make your buyer&apos;s offer
             <br />
             indestructible.
