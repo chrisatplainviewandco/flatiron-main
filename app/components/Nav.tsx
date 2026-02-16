@@ -38,16 +38,23 @@ const menuItems: MenuItem[] = [
   },
   { label: "Portfolio", href: "#portfolio" },
   { label: "Resources", href: "#resources" },
-  { label: "Company", href: "#company" },
+  { label: "Company", href: "/company" },
   { label: "Contact", href: "#contact" },
 ];
 
-export default function Nav() {
+interface NavProps {
+  variant?: 'default' | 'light';
+}
+
+export default function Nav({ variant = 'default' }: NavProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [expandedMobile, setExpandedMobile] = useState<string | null>(null);
   const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // Compute whether to use light appearance (white bg, dark text)
+  const useLightAppearance = variant === 'light' || isScrolled;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -106,7 +113,7 @@ export default function Nav() {
       >
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-6 xl:px-10 2xl:px-20">
           <div className="flex items-center justify-between">
-            <Logo className="shrink-0" variant={isScrolled ? "black" : "white"} />
+            <Logo className="shrink-0" variant={useLightAppearance ? "black" : "white"} />
 
             {/* Desktop Navigation */}
             <div className="hidden lg:flex shrink-0 items-center gap-3 xl:gap-5 2xl:gap-8">
@@ -123,7 +130,7 @@ export default function Nav() {
                       className={`
                         text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
                         flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
-                        ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                        ${useLightAppearance ? "text-neutral-black" : "text-neutral-white"}
                       `}
                     >
                       {item.label}
@@ -139,7 +146,7 @@ export default function Nav() {
                       className={`
                         text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
                         flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
-                        ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                        ${useLightAppearance ? "text-neutral-black" : "text-neutral-white"}
                       `}
                     >
                       {item.label}
@@ -158,7 +165,7 @@ export default function Nav() {
                         className={`
                           min-w-[220px] rounded-xl py-2 shadow-lg border
                           ${
-                            isScrolled
+                            useLightAppearance
                               ? "bg-neutral-white border-neutral-gray-200"
                               : "bg-navy-900/95 backdrop-blur-xl border-white/10"
                           }
@@ -171,7 +178,7 @@ export default function Nav() {
                             className={`
                               block px-5 py-2.5 text-body-sm transition-colors duration-200
                               ${
-                                isScrolled
+                                useLightAppearance
                                   ? "text-neutral-gray-600 hover:text-neutral-black hover:bg-neutral-gray-100"
                                   : "text-neutral-white/80 hover:text-neutral-white hover:bg-white/10"
                               }
@@ -204,7 +211,7 @@ export default function Nav() {
                 backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
                 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] transition-all duration-300 tracking-wide
                 ${
-                  isScrolled
+                  useLightAppearance
                     ? "border-black/20 text-neutral-black bg-white/20 hover:bg-white/30"
                     : "border-white/60 text-neutral-white bg-white/10 hover:bg-white/20"
                 }
@@ -219,7 +226,7 @@ export default function Nav() {
               onClick={() => setIsMobileMenuOpen(true)}
               className={`
                 block lg:hidden p-2.5 transition-colors duration-300
-                ${isScrolled ? "text-neutral-black" : "text-neutral-white"}
+                ${useLightAppearance ? "text-neutral-black" : "text-neutral-white"}
               `}
               aria-label="Open menu"
             >
