@@ -26,7 +26,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-4">
           {/* Column 1: Loan Programs */}
           <div>
-            <h3 className="text-footer-link text-body-lg font-medium tracking-[-0.02em] mb-6">
+            <h3 className="text-footer-link text-heading-sm mb-6">
               Loan Programs
             </h3>
             <ul className="space-y-2 lg:space-y-4">
@@ -75,7 +75,7 @@ export default function Footer() {
 
           {/* Column 2: Our Partners */}
           <div>
-            <h3 className="text-footer-link text-body-lg font-medium tracking-[-0.02em] mb-6">
+            <h3 className="text-footer-link text-heading-sm mb-6">
               Our Partners
             </h3>
             <ul className="space-y-2 lg:space-y-4">
@@ -108,7 +108,7 @@ export default function Footer() {
 
           {/* Column 3: Quick Links */}
           <div>
-            <h3 className="text-footer-link text-body-lg font-medium tracking-[-0.02em] mb-6">
+            <h3 className="text-footer-link text-heading-sm mb-6">
               Quick Links
             </h3>
             <ul className="space-y-2 lg:space-y-4">
@@ -133,7 +133,7 @@ export default function Footer() {
 
           {/* Column 4: Our Company */}
           <div>
-            <h3 className="text-footer-link text-body-lg font-medium tracking-[-0.02em] mb-6">
+            <h3 className="text-footer-link text-heading-sm mb-6">
               Our Company
             </h3>
             <ul className="space-y-2 lg:space-y-4">
@@ -174,7 +174,7 @@ export default function Footer() {
 
           {/* Column 5: Contact Us */}
           <div>
-            <h3 className="text-footer-link text-body-lg font-medium tracking-[-0.02em] mb-6">
+            <h3 className="text-footer-link text-heading-sm mb-6">
               Contact Us
             </h3>
             <ul className="space-y-2 lg:space-y-4">
