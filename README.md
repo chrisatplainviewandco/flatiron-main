@@ -28,6 +28,26 @@ npm run lint
 
 Open [http://localhost:3000](http://localhost:3000) to view the application.
 
+## Available Routes
+
+### Main Pages
+- `/` - Homepage
+- `/company` - Company/About page
+- `/privacy-policy` - Privacy Policy
+
+### Product Pages
+- `/products/fix-and-flips` - Fix & Flip loans
+- `/products/rental-loans` - Rental Loans
+- `/products/stabilized-bridge` - Stabilized Bridge loans
+
+### Partner Pages
+- `/partners/real-estate-agents` - Real Estate Agents
+- `/partners/brokers` - Brokers
+- `/partners/investors` - Investors
+
+### Utility Pages
+- `/typography-test` - Typography testing utility
+
 ## Project Structure
 
 ```
