@@ -6,7 +6,7 @@ import PrivacyPolicyContent from "./PrivacyPolicyContent";
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <Nav />
+      <Nav variant="light" />
       <PrivacyPolicyHero />
       <PrivacyPolicyContent />
       <Footer />

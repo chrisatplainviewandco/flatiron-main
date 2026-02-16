@@ -1,8 +1,28 @@
+"use client";
+
+import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
+
 export default function PrivacyPolicyHero() {
+  const videoRef = useVideoAutoplay();
+
   return (
     <section className="relative w-full overflow-hidden">
-      {/* Background - dark gradient placeholder for office photo */}
-      <div className="absolute inset-0 bg-gradient-to-b from-neutral-gray-600/80 via-neutral-black/60 to-neutral-black/90" />
+      {/* Video Background */}
+      <video
+        ref={videoRef}
+        loop
+        muted
+        playsInline
+        className="absolute top-0 left-0 w-full h-full object-cover"
+      >
+        <source src="/videos/privacy-policy-hero.mp4" type="video/mp4" />
+      </video>
+
+      {/* Dark Overlay */}
+      <div
+        className="absolute inset-0 bg-black/50"
+        aria-hidden="true"
+      />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col justify-center items-center py-28 md:py-36 lg:py-44">
