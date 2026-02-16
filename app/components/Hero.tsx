@@ -18,9 +18,6 @@ export default function Hero() {
         <source src="/Flatiron_1.mp4" type="video/mp4" />
       </video>
 
-      {/* Gradient Overlay */}
-      <div className="absolute top-0 left-0 w-full h-full bg-linear-to-r from-black/40 via-black/10 to-transparent" />
-
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center py-20">
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full">
@@ -30,15 +27,15 @@ export default function Hero() {
               <br />
               Build Faster.
             </h1>
-            <p className="text-heading-sm text-white max-w-3xl mb-8 leading-normal tracking-[-0.02em]">
+            <p className="text-hero-subtitle text-white max-w-3xl mb-12">
               We are real estate at speed: the fastest private lender in luxury
               home building in the world; built for the builders, developers,
               and investors who push the market forward.
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-3 lg:gap-4">
-              <Button variant="ghost" size="md" href="#get-quote">
+            <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4">
+              <Button variant="ghost" size="md" href="#get-quote" className="px-6 py-3 min-h-[48px]">
                 GET A QUOTE
               </Button>
               <Button
