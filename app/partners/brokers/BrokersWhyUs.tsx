@@ -58,13 +58,15 @@ export default function BrokersWhyUs() {
           </div>
 
           {/* Right Column - Image */}
-          <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
-            <Image
-              src="/images/fix-flips-construction.jpg"
-              alt="Construction framing aerial view"
-              fill
-              className="object-cover"
-            />
+          <div className="lg:pt-[86px]">
+            <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
+              <Image
+                src="/images/fix-flips-construction.jpg"
+                alt="Construction framing aerial view"
+                fill
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </Container>

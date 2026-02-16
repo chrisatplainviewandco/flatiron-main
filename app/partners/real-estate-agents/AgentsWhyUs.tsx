@@ -57,13 +57,15 @@ export default function AgentsWhyUs() {
           </div>
 
           {/* Right Column - Image */}
-          <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
-            <Image
-              src="/images/agents-why-us-luxury-home.png"
-              alt="Modern luxury home with pool"
-              fill
-              className="object-cover"
-            />
+          <div className="lg:pt-[86px]">
+            <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
+              <Image
+                src="/images/agents-why-us-luxury-home.png"
+                alt="Modern luxury home with pool"
+                fill
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </Container>
