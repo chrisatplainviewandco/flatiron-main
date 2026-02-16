@@ -58,7 +58,7 @@ export default function RentalLoansProcessSteps() {
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-xl font-medium text-neutral-black leading-tight mb-1">
+                    <h3 className="text-heading-sm text-neutral-black leading-tight mb-1">
                       {step.title}
                     </h3>
                     <p className="text-body-md text-neutral-gray-700 leading-relaxed">

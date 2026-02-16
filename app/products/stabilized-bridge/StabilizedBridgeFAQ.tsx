@@ -62,7 +62,7 @@ export default function StabilizedBridgeFAQ() {
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
-                    <h3 className="text-body-lg font-medium text-neutral-black mb-3 leading-tight">
+                    <h3 className="text-heading-sm text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
                     <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">

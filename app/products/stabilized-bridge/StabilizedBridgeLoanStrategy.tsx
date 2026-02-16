@@ -77,7 +77,7 @@ export default function StabilizedBridgeLoanStrategy() {
             <div key={index} className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
               {/* Left - Benefit Block */}
               <div className="flex flex-col justify-start">
-                <h3 className="text-2xl font-medium text-neutral-black mb-3">
+                <h3 className="text-display-sm text-neutral-black mb-3">
                   {item.title}
                 </h3>
                 <p className="text-body-md text-neutral-gray-700 leading-relaxed">
