@@ -104,7 +104,11 @@ export default function FixFlipsLoanDetails() {
         </div>
 
         {/* CTA Button */}
-        <Button variant="secondary" size="md" className="mt-8 uppercase">
+        <Button
+          variant="ghost"
+          size="md"
+          className="mt-8 uppercase border border-neutral-black"
+        >
           Check Rate Sheet
         </Button>
       </Container>
