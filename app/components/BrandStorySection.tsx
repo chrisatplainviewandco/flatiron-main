@@ -33,8 +33,8 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
   const videoRef = useVideoAutoplay();
 
   return (
-    <div className="flex flex-col gap-8">
-      <div>
+    <div className="flex flex-col h-full gap-8">
+      <div className="flex-grow">
         <h3 className="text-heading-md font-medium text-neutral-black mb-2">
           {prop.title}
         </h3>
@@ -70,7 +70,7 @@ export default function BrandStorySection() {
                 <span className="text-primary-blue">future of lending.</span>
               </h2>
             </div>
-            <p className="text-body-md text-neutral-gray-700 leading-relaxed pt-0 lg:pt-14">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed">
               Real estate moves fast. Your lender should too. Our proprietary
               IronLinc platform streamlines underwriting, giving you
               transparency from application to draw management.
