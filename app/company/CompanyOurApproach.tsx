@@ -46,7 +46,7 @@ export default function CompanyOurApproach() {
               investment framework.
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-16">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
             We employ a &quot;belt and suspenders&quot; philosophy to
             underwriting, simultaneously evaluating loan collateral, borrower
             profiles, and business plans.

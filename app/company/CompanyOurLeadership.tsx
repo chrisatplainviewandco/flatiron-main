@@ -44,7 +44,7 @@ export default function CompanyOurLeadership() {
               Experience that <span className="text-primary-blue">executes</span>.
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-16">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
             Our founders and executive team combine institutional expertise with
             real-world operating experience to deliver consistent results for
             clients.

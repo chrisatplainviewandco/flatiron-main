@@ -15,7 +15,7 @@ export default function CompanyOurReach() {
               <span className="text-primary-blue">coast-to-coast.</span>
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-16">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
             We provide lending opportunities throughout the United States, with
             active presence in New York, New Jersey, Connecticut, Pennsylvania,
             Florida, Texas, California, Arizona, Colorado, and beyond.

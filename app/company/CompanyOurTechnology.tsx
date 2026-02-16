@@ -17,7 +17,7 @@ export default function CompanyOurTechnology() {
               for modern lending
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-16">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
             Our proprietary platform, IronLinc&trade;, delivers machine learning
             and technology-driven automation to power underwriting and
             investment operations&mdash;giving borrowers transparency and speed

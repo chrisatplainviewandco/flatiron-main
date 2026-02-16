@@ -6,7 +6,7 @@ export default function CompanyWhatWeDo() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left - Text Content */}
           <div>
             <AccentPill eyebrow="WHAT WE DO" />
@@ -32,7 +32,7 @@ export default function CompanyWhatWeDo() {
           </div>
 
           {/* Right - Office Photo */}
-          <div>
+          <div className="lg:pt-24">
             <img
               src="/images/company-office.png"
               alt="Flatiron Realty Capital office"
