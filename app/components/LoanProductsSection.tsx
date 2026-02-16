@@ -87,14 +87,14 @@ const loanProducts: LoanProduct[] = [
  */
 function LoanProductCard({ product }: { product: LoanProduct }) {
   return (
-    <Card padding="none" className="overflow-hidden">
+    <Card padding="none" className="overflow-hidden bg-card-bg border border-overlay-light border-t-0 rounded-2xl">
       {/* Product Image */}
       <div className="relative w-full h-70">
         <Image
           src={product.image}
           alt={product.title}
           fill
-          className="object-cover"
+          className="object-cover rounded-t-2xl"
         />
       </div>
 
@@ -106,12 +106,12 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
         </h3>
 
         {/* Description */}
-        <p className="text-body-md text-neutral-gray-600 leading-normal mb-6">
+        <p className="text-body-md text-neutral-gray-700 leading-normal mb-6">
           {product.description}
         </p>
 
         {/* Feature List: checkmark icon + text */}
-        <ul className="space-y-3 mb-6">
+        <ul className="flex flex-col gap-1 mb-6">
           {product.features.map((feature, index) => (
             <li key={index} className="flex items-start gap-2">
               <Check className="w-5 h-5 text-primary-blue shrink-0 mt-0.5" />
@@ -121,7 +121,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
         </ul>
 
         {/* CTA Link */}
-        <CTALink href={product.href}>Learn more</CTALink>
+        <CTALink href={product.href} className="font-semibold text-primary-dark-blue gap-1">Learn more</CTALink>
       </div>
     </Card>
   );
@@ -147,7 +147,7 @@ export default function LoanProductsSection() {
 
           {/* Description + CTA Button */}
           <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mt-6 gap-6">
-            <p className="text-body-md text-neutral-gray-600 leading-normal max-w-200">
+            <p className="text-body-md text-neutral-gray-700 leading-normal max-w-200">
               Whether you&apos;re flipping homes, building from the ground up, or
               bridging to your next opportunity, we provide flexible financing
               tailored to real estate investors and developers.

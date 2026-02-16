@@ -33,13 +33,15 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
   const videoRef = useVideoAutoplay();
 
   return (
-    <div>
-      <h3 className="text-heading-md font-medium text-neutral-black mb-2">
-        {prop.title}
-      </h3>
-      <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-6">
-        {prop.description}
-      </p>
+    <div className="flex flex-col gap-8">
+      <div>
+        <h3 className="text-heading-md font-medium text-neutral-black mb-2">
+          {prop.title}
+        </h3>
+        <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+          {prop.description}
+        </p>
+      </div>
       <div className="relative w-full aspect-[4/3] overflow-hidden rounded-xl">
         <video
           ref={videoRef}
@@ -61,14 +63,14 @@ export default function BrandStorySection() {
         {/* Section Header - 2 Column */}
         <div className="mb-8 lg:mb-16">
           <AccentPill eyebrow="OUR SOLUTIONS" />
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             <div>
               <h2 className="text-display-md">
                 Flatiron is the{" "}
                 <span className="text-primary-blue">future of lending.</span>
               </h2>
             </div>
-            <p className="text-body-md text-neutral-gray-600 leading-relaxed pt-0 lg:pt-14">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed pt-0 lg:pt-14">
               Real estate moves fast. Your lender should too. Our proprietary
               IronLinc platform streamlines underwriting, giving you
               transparency from application to draw management.

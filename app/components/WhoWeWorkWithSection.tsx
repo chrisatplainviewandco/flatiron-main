@@ -42,8 +42,8 @@ const clientTypes: ClientType[] = [
 
 function ClientCard({ client }: { client: ClientType }) {
   return (
-    <div>
-      <div className="relative w-full h-64 overflow-hidden rounded-xl mb-4">
+    <div className="flex flex-col">
+      <div className="relative w-full h-64 overflow-hidden rounded-2xl mb-8">
         <Image
           src={client.image}
           alt={client.title}
@@ -51,10 +51,10 @@ function ClientCard({ client }: { client: ClientType }) {
           className="object-cover"
         />
       </div>
-      <h3 className="text-heading-md font-medium text-neutral-black mb-3">
+      <h3 className="text-heading-md font-medium text-near-black mb-2">
         {client.title}
       </h3>
-      <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-4">
+      <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-4">
         {client.description}
       </p>
       <CTALink href={client.href}>Learn more</CTALink>
@@ -82,12 +82,14 @@ export default function WhoWeWorkWithSection() {
                 }
               />
             </div>
-            <p className="text-body-md text-neutral-gray-600 leading-relaxed pt-0 lg:pt-24">
-              Flatiron is the definitive choice for investors and brokers alike.
-              We drive your real estate success through specialized capital,
-              expert guidance, and unmatched service. No excuses, just
-              results—no matter the challenge.
-            </p>
+            <div className="flex flex-col items-end pt-0 lg:pt-24">
+              <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+                Flatiron is the definitive choice for investors and brokers alike.
+                We drive your real estate success through specialized capital,
+                expert guidance, and unmatched service. No excuses, just
+                results—no matter the challenge.
+              </p>
+            </div>
           </div>
         </div>
 

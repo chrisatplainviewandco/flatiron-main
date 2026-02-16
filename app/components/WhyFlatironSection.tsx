@@ -36,8 +36,8 @@ const valueProps: ValueProp[] = [
 function ValuePropCard({ prop }: { prop: ValueProp }) {
   return (
     <div className="border-l-4 border-primary-blue pl-6">
-      <h3 className="text-heading-sm font-semibold text-neutral-black mb-2">{prop.title}</h3>
-      <p className="text-body-md text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
+      <h3 className="text-heading-sm font-normal text-neutral-black mb-2">{prop.title}</h3>
+      <p className="text-body-md text-neutral-gray-700 leading-[1.5] tracking-[-0.02em]">
         {prop.description}
       </p>
     </div>
@@ -58,7 +58,7 @@ export default function WhyFlatironSection() {
         </div>
 
         {/* 2x2 Value Props Grid */}
-        <Grid columns={2} gap="lg" className="gap-x-16 gap-y-10">
+        <Grid columns={2} gap="lg" className="gap-x-16 gap-y-8">
           {valueProps.map((prop, index) => (
             <ValuePropCard key={index} prop={prop} />
           ))}

@@ -18,18 +18,18 @@ function TestimonialCard({
   testimonial: Testimonial;
   index: number;
 }) {
-  const bgColor = index % 2 === 0 ? "bg-white" : "bg-accent-lighter-blue";
+  const bgColor = index % 2 === 0 ? "bg-card-bg" : "bg-accent-lighter-blue";
 
   return (
     <div
-      className={`shrink-0 w-80 md:w-95 rounded-2xl shadow-sm p-6 md:p-8 border border-neutral-gray-200 ${bgColor} flex flex-col`}
+      className={`shrink-0 w-[400px] rounded-2xl shadow-sm p-8 border border-overlay-light ${bgColor} flex flex-col`}
     >
       {/* 5 Blue Stars */}
       <div className="flex gap-1 mb-4">
         {[...Array(5)].map((_, i) => (
           <Star
             key={i}
-            className="w-5 h-5 text-primary-blue fill-primary-blue"
+            className="w-4 h-4 text-star-blue fill-star-blue"
           />
         ))}
       </div>
@@ -44,7 +44,7 @@ function TestimonialCard({
         <img
           src={testimonial.avatar}
           alt={testimonial.name}
-          className="w-14 h-14 rounded-full object-cover"
+          className="w-20 h-20 rounded-full object-cover"
         />
         <span className="font-semibold text-black">{testimonial.name}</span>
       </div>
@@ -131,13 +131,13 @@ export default function TestimonialsSection() {
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
-        <h2 className="text-display-lg text-neutral-black mb-6">
+        <h2 className="text-display-md text-neutral-black mb-6">
           What our{" "}
           <span className="text-primary-blue">clients are saying.</span>
         </h2>
 
         {/* Subtitle */}
-        <p className="text-body-lg text-neutral-gray-600 max-w-2xl">
+        <p className="text-body-lg text-neutral-gray-700 max-w-2xl">
           Trusted by companies around the world. See what our clients have to
           say about working with Flatiron Real Estate.
         </p>
