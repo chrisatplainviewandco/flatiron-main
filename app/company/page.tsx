@@ -5,6 +5,10 @@ import CompanyStats from "./CompanyStats";
 import CEOQuoteSection from "@/app/components/CEOQuoteSection";
 import CompanyWhatWeDo from "./CompanyWhatWeDo";
 import CompanyByTheNumbers from "./CompanyByTheNumbers";
+import CompanyOurApproach from "./CompanyOurApproach";
+import CompanyOurTechnology from "./CompanyOurTechnology";
+import CompanyOurReach from "./CompanyOurReach";
+import CompanyOurLeadership from "./CompanyOurLeadership";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
 import GradientSection from "../components/GradientSection";
@@ -26,6 +30,16 @@ export default function CompanyPage() {
 
       <GradientSection>
         <CompanyByTheNumbers />
+      </GradientSection>
+
+      <GradientSection>
+        <CompanyOurApproach />
+        <CompanyOurTechnology />
+        <CompanyOurReach />
+      </GradientSection>
+
+      <GradientSection>
+        <CompanyOurLeadership />
       </GradientSection>
 
       <HeroFooterSection
