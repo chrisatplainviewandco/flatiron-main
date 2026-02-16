@@ -10,7 +10,7 @@ export default function PrivacyPolicyContent() {
           <p className="text-heading-lg text-neutral-black">
             Flatiron Realty Capital LLC is located at:
           </p>
-          <ul className="text-body-md text-neutral-gray-700 mb-2 list-disc pl-5 space-y-1">
+          <ul className="text-body-md text-neutral-gray-700 mb-6 list-disc pl-5 space-y-1">
             <li>150 Great Neck Rd, Great Neck, New York</li>
             <li>60 Madison Avenue, New York, New York</li>
             <li>(516) 412-6774</li>
