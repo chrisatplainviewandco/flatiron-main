@@ -6,7 +6,7 @@ import AccentPill from "./AccentPill";
 
 export default function CEOQuoteSection() {
   return (
-    <Section paddingY="lg" background="off-white">
+    <Section paddingY="lg">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left - CEO Photo */}
@@ -23,18 +23,22 @@ export default function CEOQuoteSection() {
             <AccentPill eyebrow="FROM OUR FOUNDER" />
 
             <blockquote className="text-heading-lg mb-8">
-              &quot;Our mission has always been simple: give investors and builders
-              the <span className="text-primary-blue">speed and certainty</span>{" "}
+              &quot;Our mission has always been simple: give investors and
+              builders the{" "}
+              <span className="text-primary-blue">speed and certainty</span>{" "}
               they need to capitalize on every opportunity. When you move fast,
               you win more.{" "}
-              <span className="text-primary-blue">We make fast possible</span>.&quot;
+              <span className="text-primary-blue">We make fast possible</span>
+              .&quot;
             </blockquote>
 
             <div>
               <p className="text-body-lg tracking-[-0.02em] text-neutral-black">
                 Robert J. Talas
               </p>
-              <p className="text-eyebrow text-neutral-gray-600">Co-founder & CEO</p>
+              <p className="text-eyebrow text-neutral-gray-600">
+                Co-founder & CEO
+              </p>
             </div>
           </div>
         </div>

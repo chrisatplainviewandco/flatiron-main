@@ -2,16 +2,26 @@ import Nav from "@/app/components/Nav";
 import CompanyHero from "./CompanyHero";
 import CompanyAboutIntro from "./CompanyAboutIntro";
 import CompanyStats from "./CompanyStats";
+import CEOQuoteSection from "@/app/components/CEOQuoteSection";
+import CompanyWhatWeDo from "./CompanyWhatWeDo";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
+import GradientSection from "../components/GradientSection";
 
 export default function CompanyPage() {
   return (
     <>
       <Nav variant="light" />
       <CompanyHero />
-      <CompanyAboutIntro />
-      <CompanyStats />
+      <GradientSection>
+        <CompanyAboutIntro />
+        <CompanyStats />
+        <CEOQuoteSection />
+      </GradientSection>
+
+      <GradientSection>
+        <CompanyWhatWeDo />
+      </GradientSection>
 
       <HeroFooterSection
         title="Ready to work?"

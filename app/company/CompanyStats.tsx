@@ -9,7 +9,7 @@ const stats = [
 
 export default function CompanyStats() {
   return (
-    <Section paddingY="lg" background="white">
+    <Section paddingY="lg">
       <Container>
         <StatsGrid stats={stats} columns={2} alignment="left" valueSize="xl" />
       </Container>
