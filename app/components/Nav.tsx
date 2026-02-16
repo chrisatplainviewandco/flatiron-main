@@ -141,7 +141,7 @@ export default function Nav({ variant = 'default' }: NavProps) {
                       />
                     </button>
                   ) : (
-                    <a
+                    <Link
                       href={item.href || "#"}
                       className={`
                         text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
@@ -150,7 +150,7 @@ export default function Nav({ variant = 'default' }: NavProps) {
                       `}
                     >
                       {item.label}
-                    </a>
+                    </Link>
                   )}
 
                   {/* Desktop Dropdown Panel */}
@@ -316,14 +316,14 @@ export default function Nav({ variant = 'default' }: NavProps) {
                       </div>
                     </>
                   ) : (
-                    <a
+                    <Link
                       href={item.href || "#"}
                       onClick={closeMobileMenu}
                       className="group flex items-center justify-between rounded-xl px-3 py-3 text-body-lg font-medium tracking-[-0.01em] text-neutral-white transition-all duration-300 hover:bg-neutral-white/[0.07] active:bg-neutral-white/[0.12]"
                     >
                       <span>{item.label}</span>
                       <ChevronRight className="h-4 w-4 text-neutral-white/35 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-neutral-white/70" />
-                    </a>
+                    </Link>
                   )}
                 </div>
               ))}

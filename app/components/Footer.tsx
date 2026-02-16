@@ -138,12 +138,12 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 lg:space-y-4">
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/company"
                   className="text-white text-body-md hover:opacity-80 py-1 inline-block"
                 >
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
                 <a
@@ -162,12 +162,12 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="#"
+                <Link
+                  href="/privacy-policy"
                   className="text-white text-body-md hover:opacity-80 py-1 inline-block"
                 >
                   Privacy Policy
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

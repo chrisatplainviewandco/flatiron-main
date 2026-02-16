@@ -34,7 +34,7 @@ export default function Logo({ className = "", variant = 'white' }: LogoProps) {
         alt="FLATIRON"
         width={120}
         height={17}
-        className="h-[17px] w-auto transition-opacity duration-300"
+        className="hidden lg:block h-[17px] w-auto transition-opacity duration-300"
       />
     </Link>
   );
