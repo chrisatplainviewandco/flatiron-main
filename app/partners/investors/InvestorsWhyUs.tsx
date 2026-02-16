@@ -37,7 +37,7 @@ export default function InvestorsWhyUs() {
               <span className="text-primary-blue">We fuel businesses.</span>
             </h2>
 
-            <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               Amateur lenders slow you down with paperwork and committees. Flatiron
               Realty Capital is built for speed and scale.
             </p>
@@ -46,7 +46,7 @@ export default function InvestorsWhyUs() {
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
-                  <p className="text-base text-neutral-gray-600 leading-normal tracking-[-0.02em]">
+                  <p className="text-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                     {benefit.title} {benefit.description}
                   </p>
                 </li>

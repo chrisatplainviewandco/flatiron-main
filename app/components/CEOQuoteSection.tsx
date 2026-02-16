@@ -12,7 +12,7 @@ export default function CEOQuoteSection() {
           {/* Left - CEO Photo */}
           <div>
             <img
-              src="/images/ceo-robert-talas.png"
+              src="/images/home-robert.png"
               alt="Robert J. Talas, Co-founder & CEO"
               className="w-full rounded-xl object-cover"
             />

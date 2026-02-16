@@ -36,7 +36,7 @@ export default function FixFlipsProcessSteps() {
               How fast can we close?
             </h2>
 
-            <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
               Here&apos;s how we turn capital raised into real returns.
             </p>
 
@@ -59,7 +59,7 @@ export default function FixFlipsProcessSteps() {
                     <h3 className="text-xl font-medium text-neutral-black leading-tight mb-1">
                       {step.title}
                     </h3>
-                    <p className="text-base text-neutral-gray-600 leading-relaxed">
+                    <p className="text-body-md text-neutral-gray-700 leading-relaxed">
                       {step.description}
                     </p>
                   </div>

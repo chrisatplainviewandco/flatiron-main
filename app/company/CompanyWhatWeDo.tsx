@@ -16,7 +16,7 @@ export default function CompanyWhatWeDo() {
               <span className="text-primary-blue">certainty of capital.</span>
             </h2>
 
-            <p className="text-body-lg text-neutral-gray-600 leading-relaxed mb-6">
+            <p className="text-body-lg text-neutral-gray-700 leading-relaxed mb-6">
               We specialize in bridge loans, construction and rehabilitation
               financing, and 30-year rental investment products—providing
               holistic solutions for both short-term and long-term financing
@@ -24,7 +24,7 @@ export default function CompanyWhatWeDo() {
               particular expertise in financing luxury residential projects.
             </p>
 
-            <p className="text-body-lg text-neutral-gray-600 leading-relaxed">
+            <p className="text-body-lg text-neutral-gray-700 leading-relaxed">
               As a direct lender, we make decisions in-house and fast. We
               deliver same-day loan commitments and can close within five
               business days of receiving a clean appraisal and title.

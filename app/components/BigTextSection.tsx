@@ -21,7 +21,7 @@ export default function BigTextSection() {
           </h2>
 
           {/* Right Column - Body Copy: Supporting narrative and context */}
-          <p className="text-body-lg leading-[1.5] tracking-[-0.02em] text-neutral-gray-600">
+          <p className="text-body-xl text-neutral-gray-900">
             Traditional lenders and banks are slow and inefficient. Flatiron was
             built for serious operators and investors who need access to capital
             fast. With billions deployed at light speed, we deliver when timing

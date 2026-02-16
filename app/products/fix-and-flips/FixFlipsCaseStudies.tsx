@@ -50,7 +50,7 @@ export default function FixFlipsCaseStudies() {
 
               {/* Content */}
               <div className="p-4 lg:p-8">
-                <h3 className="text-heading-sm font-medium text-neutral-black mb-6">
+                <h3 className="text-display-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
@@ -60,7 +60,7 @@ export default function FixFlipsCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Challenge
                     </p>
-                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.challenge}
                     </p>
                   </div>
@@ -68,7 +68,7 @@ export default function FixFlipsCaseStudies() {
                     <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
-                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>
@@ -77,7 +77,7 @@ export default function FixFlipsCaseStudies() {
                 {/* Learn More Link */}
                 <a
                   href="#"
-                  className="inline-flex items-center gap-1 text-primary-blue text-base font-medium hover:underline"
+                  className="inline-flex items-center gap-1 text-primary-blue text-body-md font-medium hover:underline"
                 >
                   Learn more
                   <ChevronRight className="w-4 h-4" />

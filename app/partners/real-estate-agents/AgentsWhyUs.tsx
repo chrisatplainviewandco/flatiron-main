@@ -36,7 +36,7 @@ export default function AgentsWhyUs() {
               &quot;Cash&quot; buyers.
             </h2>
 
-            <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               You&apos;ve done the work. You found the property. You found the
               buyer. Don&apos;t let a slow bank kill your commission.
             </p>
@@ -45,7 +45,7 @@ export default function AgentsWhyUs() {
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
-                  <p className="text-base text-neutral-gray-600 leading-normal tracking-[-0.02em]">
+                  <p className="text-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                     <span className="text-neutral-black">
                       {benefit.title}
                     </span>{" "}

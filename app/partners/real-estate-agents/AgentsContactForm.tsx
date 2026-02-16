@@ -16,13 +16,13 @@ export default function AgentsContactForm() {
               Let&apos;s <span className="text-primary-blue">make it happen</span>.
             </h2>
 
-            <p className="text-base text-neutral-gray-600 leading-relaxed">
+            <p className="text-base text-neutral-gray-700 leading-relaxed">
               Discover how we turn capital raised into real returns.
             </p>
           </div>
 
           {/* Right - Form Card */}
-          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-neutral-gray-200">
+          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-overlay-light">
             <form className="space-y-4">
               {/* Name */}
               <input
@@ -53,7 +53,7 @@ export default function AgentsContactForm() {
               />
 
               {/* Submit Button */}
-              <Button variant="primary" fullWidth className="uppercase font-bold">
+              <Button variant="primary" fullWidth className="uppercase font-semibold">
                 BOOK A CALL
               </Button>
             </form>

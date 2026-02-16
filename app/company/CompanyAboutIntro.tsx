@@ -10,7 +10,7 @@ export default function CompanyAboutIntro() {
             <span className="text-primary-blue">Your partner</span> in private
             lending.
           </h2>
-          <p className="text-body-lg text-neutral-gray-600 leading-relaxed">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed">
             Flatiron Realty Capital is a private lending firm dedicated to
             providing fast, flexible financing for real estate investors. We
             specialize in fix-and-flip loans, rental property financing, and

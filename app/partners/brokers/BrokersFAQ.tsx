@@ -41,7 +41,7 @@ export default function BrokersFAQ() {
             </h2>
 
             {/* Description */}
-            <p className="text-base text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               Read about some of our most frequent questions. If you can&apos;t find the
               answer you&apos;re looking for here, feel free to send us a message or a mail.
             </p>
@@ -57,18 +57,18 @@ export default function BrokersFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-sm border border-neutral-gray-200"
+                className="bg-white rounded-xl p-6 shadow-sm border border-overlay-light"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
-                    <h3 className="text-lg font-medium text-neutral-black mb-3 leading-tight">
+                    <h3 className="text-body-lg font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
-                    <p className="text-neutral-gray-600 leading-normal tracking-[-0.02em]">
+                    <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                       {item.answer}
                     </p>
                   </div>
-                  <Minus className="w-5 h-5 text-neutral-gray-600 shrink-0 mt-1" />
+                  <Minus className="w-5 h-5 text-neutral-gray-700 shrink-0 mt-1" />
                 </div>
               </div>
             ))}

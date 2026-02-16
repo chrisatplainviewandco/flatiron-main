@@ -31,14 +31,14 @@ export default function BrokersHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-white mb-6">
+          <h1 className="text-display-xl text-white mb-6">
             Your client. Your commission.
             <br />
             Our capital.
           </h1>
 
           {/* Subtext */}
-          <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
             Partner with the lender that closes in 5 days. We protect
             your fees and your relationships.
           </p>

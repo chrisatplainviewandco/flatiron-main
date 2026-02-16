@@ -54,7 +54,7 @@ export default function RentalLoansLoanStrategy() {
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "buying"
                 ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I&apos;M BUYING A NEW RENTAL
@@ -64,7 +64,7 @@ export default function RentalLoansLoanStrategy() {
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "refinancing"
                 ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I&apos;M REFINANCING FOR CASH OUT
@@ -80,7 +80,7 @@ export default function RentalLoansLoanStrategy() {
                 <h3 className="text-2xl font-medium text-neutral-black mb-3">
                   {item.title}
                 </h3>
-                <p className="text-base text-neutral-gray-900 leading-relaxed">
+                <p className="text-body-md text-neutral-gray-700 leading-relaxed">
                   {item.description}
                 </p>
               </div>

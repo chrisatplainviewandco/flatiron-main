@@ -31,12 +31,12 @@ export default function FixFlipsHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-white mb-6">
+          <h1 className="text-display-xl text-white mb-6">
             Don&apos;t let slow capital kill your deal.
           </h1>
 
           {/* Subtext */}
-          <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
             Direct lending with in-house decisions. We provide term sheets in hours and funding in as little as 5 days.
           </p>
 

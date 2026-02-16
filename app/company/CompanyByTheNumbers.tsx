@@ -29,7 +29,7 @@ export default function CompanyByTheNumbers() {
               <span className="text-primary-blue">built with trust.</span>
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-600 leading-relaxed lg:pt-16">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-16">
             Since inception, Flatiron has maintained a strong commitment to
             disciplined underwriting and capital preservation, with zero
             principal losses to date. Our founders have collectively conducted
@@ -53,10 +53,10 @@ export default function CompanyByTheNumbers() {
                 key={stat.value}
                 className="border-l-4 border-primary-blue pl-6"
               >
-                <div className="text-heading-xl text-neutral-black font-semibold">
+                <div className="text-display-md text-neutral-black">
                   {stat.value}
                 </div>
-                <div className="text-body-md text-neutral-gray-600">
+                <div className="text-body-md text-neutral-gray-700">
                   {stat.label}
                 </div>
               </div>

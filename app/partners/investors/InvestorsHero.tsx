@@ -31,12 +31,12 @@ export default function InvestorsHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-white mb-6">
+          <h1 className="text-display-xl text-white mb-6">
             Scale your portfolio. Fast.
           </h1>
 
           {/* Subtext */}
-          <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
             The direct lender for professional real estate investors. We combine the speed of
             hard money with the reliability of institutional capital.
           </p>

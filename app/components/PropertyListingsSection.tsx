@@ -68,35 +68,35 @@ function PropertyCard({ property }: { property: Property }) {
           src={property.image}
           alt={property.location}
           fill
-          className="object-cover"
+          className="object-cover rounded-lg"
         />
       </div>
 
       {/* Content */}
       <div className="mt-8">
         {/* Tags Pills*/}
-        <div className="flex gap-2 mb-3">
+        <div className="flex gap-1 mb-3">
           {property.tags.map((tag) => (
             <span
               key={tag}
-              className="px-3 py-1 text-eyebrow text-neutral-black border border-neutral-black rounded-full"
+              className="px-3 py-1 text-eyebrow text-neutral-black border border-neutral-gray-900 rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
-        <p className="text-eyebrow text-neutral-gray-600 mb-2">
+        <p className="text-body-sm font-medium text-neutral-gray-900 mb-2">
           {property.location}
         </p>
-        <p className="text-heading-md font-bold text-neutral-black mb-2">{property.price}</p>
+        <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
         <p className="text-body-md font-medium text-neutral-black mb-1">
           {property.address}
         </p>
         <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
-        <p className="text-body-sm text-neutral-gray-600 mb-4">{property.details}</p>
+        <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
         <a
           href="#"
-          className="inline-flex items-center justify-center gap-1 h-6 text-body-md font-semibold text-primary-blue rounded-full"
+          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-primary-dark-blue rounded-full"
         >
           VIEW DETAILS
           <ChevronRight className="w-4 h-4" />
@@ -130,7 +130,7 @@ export default function PropertyListingsSection() {
               Proven successes,{" "}
               <span className="text-primary-blue">time and time again.</span>
             </h2>
-            <p className="text-body-md text-neutral-gray-600 leading-relaxed max-w-2xl">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed max-w-2xl">
               We apply a structured, high-volume investor outreach process
               designed for best results. Here&apos;s how we turn investor
               interest into capital raised.

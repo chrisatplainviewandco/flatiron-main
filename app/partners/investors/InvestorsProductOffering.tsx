@@ -33,8 +33,8 @@ export default function InvestorsProductOffering() {
               onClick={() => setActiveTab(tab.key)}
               className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
                 activeTab === tab.key
-                  ? "bg-primary-blue text-white"
-                  : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                  ? "bg-primary-dark-blue text-white"
+                  : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
               }`}
             >
               {tab.label}

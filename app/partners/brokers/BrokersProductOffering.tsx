@@ -128,8 +128,8 @@ export default function BrokersProductOffering() {
             onClick={() => setActiveTab("fix-flip")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "fix-flip"
-                ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                ? "bg-primary-dark-blue text-white"
+                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             FIX & FLIP
@@ -138,8 +138,8 @@ export default function BrokersProductOffering() {
             onClick={() => setActiveTab("rental")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "rental"
-                ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                ? "bg-primary-dark-blue text-white"
+                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             RENTAL (DSCR)
@@ -148,8 +148,8 @@ export default function BrokersProductOffering() {
             onClick={() => setActiveTab("stabilized")}
             className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
               activeTab === "stabilized"
-                ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-300 text-neutral-black hover:bg-neutral-gray-100"
+                ? "bg-primary-dark-blue text-white"
+                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             STABILIZED BRIDGE

@@ -41,7 +41,7 @@ export default function FixFlipsFAQ() {
             </h2>
 
             {/* Description */}
-            <p className="text-body-md text-neutral-gray-600 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
               Have questions about our Fix & Flip loans? We&apos;re here to help you
               understand the process and get you started quickly.
             </p>
@@ -57,14 +57,14 @@ export default function FixFlipsFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-sm border border-neutral-gray-200"
+                className="bg-white rounded-xl p-6 shadow-sm border border-overlay-light"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
                     <h3 className="text-body-lg font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
-                    <p className="text-neutral-gray-600 leading-normal tracking-[-0.02em]">
+                    <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                       {item.answer}
                     </p>
                   </div>

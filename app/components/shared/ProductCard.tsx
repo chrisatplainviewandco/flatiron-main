@@ -43,7 +43,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
         </h3>
 
         {/* Description */}
-        <p className="text-body-md text-neutral-gray-600 leading-normal mb-6">
+        <p className="text-body-md text-neutral-gray-700 leading-normal mb-6">
           {description}
         </p>
 

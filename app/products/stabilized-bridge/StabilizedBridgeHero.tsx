@@ -31,12 +31,12 @@ export default function StabilizedBridgeHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-white mb-6">
+          <h1 className="text-display-xl text-white mb-6">
             Secure the asset. Stabilize. Exit.
           </h1>
 
           {/* Subtext */}
-          <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
             Flexible 12-24 month financing for &quot;in-between&quot; deals. Close in 5 days. No heavy rehab required. No long-term lock-in.
           </p>
 

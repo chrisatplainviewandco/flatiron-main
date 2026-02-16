@@ -31,14 +31,14 @@ export default function RealEstateAgentsHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-xl font-light text-white mb-6">
+          <h1 className="text-display-xl text-white mb-6">
             Make your buyer&apos;s offer
             <br />
             indestructible.
           </h1>
 
           {/* Subtext */}
-          <p className="text-xl text-white max-w-3xl mx-auto mb-10 leading-relaxed">
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
             Turn financing contingencies into cash-like closings. We fund the investors that
             traditional banks reject—in as little as 5 days.
           </p>

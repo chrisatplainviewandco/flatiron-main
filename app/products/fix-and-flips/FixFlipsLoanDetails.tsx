@@ -66,7 +66,7 @@ export default function FixFlipsLoanDetails() {
                     {stat.value}
                   </p>
                   {stat.subtext && (
-                    <p className="text-sm text-neutral-gray-600 mt-1">
+                    <p className="text-sm text-neutral-gray-700 mt-1">
                       {stat.subtext}
                     </p>
                   )}

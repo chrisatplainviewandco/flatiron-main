@@ -40,7 +40,7 @@ export default function StabilizedBridgeWhyUs() {
             </h2>
 
             {/* Body */}
-            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
               Sometimes a 30-year loan takes too long, and a Fix & Flip loan is
               too expensive. The Stabilized Bridge is the perfect middle ground.
             </p>
@@ -50,7 +50,7 @@ export default function StabilizedBridgeWhyUs() {
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
-                  <p className="text-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
+                  <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                     {benefit.title} {benefit.description}
                   </p>
                 </li>
