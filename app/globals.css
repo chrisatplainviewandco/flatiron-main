@@ -2,7 +2,7 @@
 
 :root {
   /* Design System Colors */
-  --primary-blue: #0066ff;
+  --primary-blue: #0050e6;
   --primary-dark-blue: #0050e6;
   --navy-900: #0a1628;
   --navy-800: #1a2b42;
@@ -22,7 +22,7 @@
 
 @theme inline {
   /* Color System */
-  --color-primary-blue: #0066ff;
+  --color-primary-blue: #0050e6;
   --color-primary-dark-blue: #0050e6;
   --color-primary-darker-blue: #0045cc;
 
@@ -41,25 +41,34 @@
 
   --color-accent-light-blue: #e8f2ff;
   --color-accent-lighter-blue: #e9ecf2;
-  --color-footer-link: #6b9fff;
+  --color-footer-link: #4589ff;
   --color-off-white: #fbfbfc;
+  --color-star-blue: #2e90fa;
+  --color-near-black: #1e1e1e;
+  --color-card-bg: #fafafa;
+  --color-overlay-light: rgba(0, 0, 0, 0.1);
+  --color-overlay-medium: rgba(0, 0, 0, 0.2);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
   /* Typography Scale */
-  --font-size-display-xl: 4.5rem;
-  --font-size-display-lg: 3.75rem;
+  --font-size-display-xl: 6rem;
+  --font-size-display-lg: 5rem;
   --font-size-display-md: 3rem;
-  --font-size-heading-xl: 2.25rem;
+  --font-size-heading-xl: 3rem;
   --font-size-heading-lg: 2rem;
   --font-size-heading-md: 1.5rem;
   --font-size-heading-sm: 1.25rem;
+  --font-size-body-xl: 1.25rem;
   --font-size-body-lg: 1.125rem;
-  --font-size-body-md: 1rem;
+  --font-size-body-md: 1.125rem;
   --font-size-body-sm: 0.875rem;
+  --font-size-body-xs: 0.75rem;
   --font-size-caption: 0.75rem;
-  --font-size-eyebrow: 0.75rem;
+  --font-size-eyebrow: 0.875rem;
+  --font-size-display-sm: 1.5rem;
+  --font-size-display-xs: 1rem;
 
   /* Line Heights */
   --line-height-tight: 1.2;
@@ -70,14 +79,14 @@
 
   /* Letter Spacing */
   --letter-spacing-tight: -0.02em;
-  --letter-spacing-headings: -0.01em;
-  --letter-spacing-eyebrow: 0.1em;
+  --letter-spacing-headings: -0.02em;
+  --letter-spacing-eyebrow: 0; /* Figma eyebrow = 0% */
 
   /* Spacing Scale */
   --spacing-section-y: 5rem;
   --spacing-section-x: 5rem;
   --spacing-container-max: 90rem;
-  --spacing-container-mobile: 1rem; /* 16px - mobile horizontal padding */
+  --spacing-container-mobile: 1rem;
 
   /* Shadows */
   --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04);
@@ -92,129 +101,211 @@
     Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Typography Utilities - Semantic Classes with Fluid Scaling */
+/* ============================================
+   Typography Utilities — Semantic Classes
+   Display = Manrope, Body = Inter, Hero subtitle = Geist
+   ============================================ */
+
+/* Display scale: ALL Manrope */
 @utility text-display-xl {
-  font-size: clamp(2.5rem, 2rem + 3vw, 4.5rem); /* 40px → 72px */
-  font-weight: 700;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 2rem + 4vw, 6rem); /* 48px → 96px */
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
 @utility text-display-lg {
-  font-size: clamp(2.25rem, 1.75rem + 2.5vw, 3.75rem); /* 36px → 60px */
-  font-weight: 700;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 1.75rem + 3.5vw, 5rem); /* 40px → 80px */
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-display-md {
+  font-family: var(--font-display);
   font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); /* 32px → 48px */
   font-weight: 500;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
-@utility text-heading-xl {
-  font-size: clamp(1.75rem, 1.5rem + 1.5vw, 2.25rem); /* 28px → 36px */
+@utility text-display-sm {
+  font-family: var(--font-display);
+  font-size: 1.5rem; /* 24px */
   font-weight: 500;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-headings);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Heading scale: Manrope for xl/lg/md, Inter for sm */
+@utility text-heading-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); /* 32px → 48px */
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-heading-lg {
+  font-family: var(--font-display);
   font-size: clamp(1.5rem, 1.25rem + 1.25vw, 2rem); /* 24px → 32px */
   font-weight: 500;
-  line-height: var(--line-height-headings);
-  letter-spacing: var(--letter-spacing-headings);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-heading-md {
+  font-family: var(--font-display);
   font-size: clamp(1.25rem, 1.125rem + 0.75vw, 1.5rem); /* 20px → 24px */
   font-weight: 500;
-  line-height: var(--line-height-medium);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-heading-sm {
-  font-size: var(--font-size-heading-sm); /* Keep fixed at 20px */
-  font-weight: 500;
-  line-height: var(--line-height-medium);
+  font-family: var(--font-body);
+  font-size: 1.25rem; /* 20px — Body xl = Inter */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
+/* Body scale: ALL Inter */
+@utility text-body-xl {
+  font-family: var(--font-body);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
 }
 
 @utility text-body-lg {
-  font-size: var(--font-size-body-lg);
+  font-family: var(--font-body);
+  font-size: 1.125rem; /* 18px */
   font-weight: 400;
-  line-height: var(--line-height-normal);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
 }
 
 @utility text-body-md {
-  font-size: var(--font-size-body-md);
+  font-family: var(--font-body);
+  font-size: 1.125rem; /* 18px — Figma Body md = 18px */
   font-weight: 400;
-  line-height: var(--line-height-normal);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
 }
 
 @utility text-body-sm {
-  font-size: var(--font-size-body-sm);
+  font-family: var(--font-body);
+  font-size: 0.875rem; /* 14px */
   font-weight: 400;
-  line-height: var(--line-height-normal);
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+@utility text-body-xs {
+  font-family: var(--font-body);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
 }
 
 @utility text-eyebrow {
-  font-size: var(--font-size-eyebrow);
+  font-family: var(--font-body);
+  font-size: 0.875rem; /* 14px — Figma eyebrow = 14px */
   font-weight: 500;
-  line-height: var(--line-height-medium);
+  line-height: 1.5;
   letter-spacing: var(--letter-spacing-eyebrow);
   text-transform: uppercase;
 }
 
-/* Typography Utilities - Size-based Aliases (Responsive) */
-@utility text-72 {
-  font-size: clamp(2.5rem, 2rem + 3vw, 4.5rem); /* 40px → 72px */
-  font-weight: 700;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
+@utility text-hero-subtitle {
+  font-family: var(--font-hero-subtitle);
+  font-size: 1.25rem; /* 20px — Geist for hero subtitles */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
+/* ============================================
+   Size-based Aliases (kept for backward compat)
+   ============================================ */
+@utility text-96 {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 2rem + 4vw, 6rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+@utility text-80 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 1.75rem + 3.5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+@utility text-64 {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.5rem + 3.25vw, 4rem); /* 36px → 64px */
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-48 {
-  font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem); /* 32px → 48px */
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 3rem);
   font-weight: 500;
-  line-height: var(--line-height-tight);
-  letter-spacing: var(--letter-spacing-tight);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-32 {
-  font-size: clamp(1.5rem, 1.25rem + 1.25vw, 2rem); /* 24px → 32px */
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.25rem + 1.25vw, 2rem);
   font-weight: 500;
-  line-height: var(--line-height-headings);
-  letter-spacing: var(--letter-spacing-headings);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-24 {
-  font-size: clamp(1.25rem, 1.125rem + 0.75vw, 1.5rem); /* 20px → 24px */
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.125rem + 0.75vw, 1.5rem);
   font-weight: 500;
-  line-height: var(--line-height-medium);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @utility text-18 {
-  font-size: var(--font-size-body-lg); /* Keep body text fixed at 18px */
+  font-family: var(--font-body);
+  font-size: 1.125rem;
   font-weight: 400;
-  line-height: var(--line-height-normal);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
 }
 
 @utility text-16 {
-  font-size: var(--font-size-body-md);
+  font-family: var(--font-body);
+  font-size: 1rem;
   font-weight: 400;
-  line-height: var(--line-height-normal);
+  line-height: 1.5;
+  letter-spacing: 0;
 }
 
 body {
+  /* Composed font stacks — must be on body where next/font CSS vars are available */
+  --font-display: var(--font-manrope), var(--font-sans);
+  --font-body: var(--font-inter), var(--font-sans);
+  --font-hero-subtitle: var(--font-geist), var(--font-sans);
+
   background: var(--background);
   color: var(--foreground);
-  font-family:
-    Inter,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
+  font-family: var(--font-body);
   margin: 0;
   padding: 0;
 }
@@ -245,4 +336,3 @@ body {
 .animate-scroll-right {
   animation: scroll-right 40s linear infinite;
 }
-

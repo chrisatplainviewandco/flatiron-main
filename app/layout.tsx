@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Manrope, Geist } from "next/font/google";
 import "./globals.css";
 
-// Load Inter font from Google Fonts and expose as CSS variable for Tailwind
 const inter = Inter({
   variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+});
+
+const geist = Geist({
+  variable: "--font-geist",
   subsets: ["latin"],
 });
 
@@ -14,12 +23,6 @@ export const metadata: Metadata = {
   description: "Real estate at speed: the fastest private lender in luxury home building in the world",
 };
 
-/**
- * Root layout wrapper for all pages
- * - Applies Inter font globally via CSS variable
- * - Sets antialiased rendering for text quality
- * - All page content renders as {children}
- */
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -27,7 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} antialiased`}>
+      <body className={`${inter.variable} ${manrope.variable} ${geist.variable} antialiased`}>
         {children}
       </body>
     </html>
