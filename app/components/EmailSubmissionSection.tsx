@@ -19,7 +19,7 @@ export default function EmailSubmissionSection() {
           </div>
 
           {/* Right - Form Card */}
-          <div className="bg-neutral-white rounded-2xl p-8 shadow-sm border border-neutral-gray-200 mt-0 lg:mt-22">
+          <div className="bg-neutral-white rounded-2xl p-8 border border-overlay-light mt-0 lg:mt-22">
             <form className="space-y-4">
               {/* Name */}
               <input

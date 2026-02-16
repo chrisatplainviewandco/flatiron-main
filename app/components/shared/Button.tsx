@@ -25,7 +25,7 @@ const Button: React.FC<ButtonProps> = ({
   type = 'button',
   onClick,
 }) => {
-  const baseStyles = 'inline-flex items-center justify-center font-medium transition-colors rounded-full';
+  const baseStyles = 'inline-flex items-center justify-center font-semibold transition-colors rounded-full';
 
   const variantStyles: Record<ButtonVariant, string> = {
     primary: 'bg-primary-dark-blue text-neutral-white hover:bg-primary-darker-blue',

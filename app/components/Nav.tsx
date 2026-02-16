@@ -130,7 +130,7 @@ export default function Nav({ variant = 'default' }: NavProps) {
                       className={`
                         text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
                         flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
-                        ${useLightAppearance ? "text-neutral-black" : "text-neutral-white"}
+                        ${useLightAppearance ? "text-neutral-gray-900" : "text-neutral-white"}
                       `}
                     >
                       {item.label}
@@ -146,7 +146,7 @@ export default function Nav({ variant = 'default' }: NavProps) {
                       className={`
                         text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
                         flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
-                        ${useLightAppearance ? "text-neutral-black" : "text-neutral-white"}
+                        ${useLightAppearance ? "text-neutral-gray-900" : "text-neutral-white"}
                       `}
                     >
                       {item.label}
@@ -198,22 +198,21 @@ export default function Nav({ variant = 'default' }: NavProps) {
             <div className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-4">
               <Button
                 variant="primary"
-                size="sm"
+                size="md"
                 href="#login"
-                className="px-3 xl:px-4 font-bold tracking-wide"
+                className="px-6 py-3 font-semibold tracking-wide"
               >
                 LOGIN
               </Button>
               <a
                 href="#get-rate"
                 className={`
-                px-4 xl:px-6 py-2.5 border-2 text-body-sm font-bold rounded-full whitespace-nowrap
-                backdrop-blur-xl backdrop-saturate-150 backdrop-brightness-110
-                shadow-[inset_0_1px_0_rgba(255,255,255,0.35)] transition-all duration-300 tracking-wide
+                px-6 py-3 border text-body-sm font-semibold rounded-full whitespace-nowrap
+                transition-all duration-300 tracking-wide
                 ${
                   useLightAppearance
-                    ? "border-black/20 text-neutral-black bg-white/20 hover:bg-white/30"
-                    : "border-white/60 text-neutral-white bg-white/10 hover:bg-white/20"
+                    ? "border-neutral-gray-900 text-neutral-gray-900 hover:bg-neutral-gray-100"
+                    : "border-white text-neutral-white bg-overlay-light hover:bg-overlay-medium"
                 }
               `}
               >

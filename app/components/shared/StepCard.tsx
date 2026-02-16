@@ -26,7 +26,7 @@ const StepCard: React.FC<StepCardProps> = ({
           <h3 className="text-heading-md font-medium text-neutral-black leading-[1.2] tracking-[-0.02em] mb-2">
             {title}
           </h3>
-          <p className="text-body-md text-neutral-gray-600 leading-[1.5] tracking-[-0.02em]">
+          <p className="text-body-md text-neutral-gray-700 leading-[1.5] tracking-[-0.02em]">
             {description}
           </p>
         </div>

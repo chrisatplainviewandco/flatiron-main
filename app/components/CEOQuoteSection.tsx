@@ -14,7 +14,7 @@ export default function CEOQuoteSection() {
             <img
               src="/images/ceo-robert-talas.png"
               alt="Robert J. Talas, Co-founder & CEO"
-              className="w-full rounded-2xl object-cover"
+              className="w-full rounded-xl object-cover"
             />
           </div>
 
@@ -33,10 +33,10 @@ export default function CEOQuoteSection() {
             </blockquote>
 
             <div>
-              <p className="text-body-lg tracking-[-0.02em] text-neutral-black">
+              <p className="text-body-lg tracking-[-0.02em] text-neutral-gray-900">
                 Robert J. Talas
               </p>
-              <p className="text-eyebrow text-neutral-gray-600">
+              <p className="text-body-xs text-neutral-gray-700">
                 Co-founder & CEO
               </p>
             </div>
