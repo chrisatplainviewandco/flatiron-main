@@ -105,18 +105,19 @@ export default function Nav({ variant = 'default' }: NavProps) {
           fixed top-0 left-0 right-0 z-50 transition-all duration-300
           ${
             isScrolled
-              ? "bg-white/90 backdrop-blur-xl shadow-md border-b border-gray-200 py-3"
-              : "bg-transparent py-4"
+              ? "bg-white/90 backdrop-blur-xl shadow-md border-b border-gray-200 py-4 px-4 lg:px-8 xl:px-16"
+              : "bg-transparent py-4 px-4 lg:py-8 lg:px-8 xl:px-16"
           }
         `}
         style={{ willChange: "background-color, backdrop-filter, box-shadow" }}
       >
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-6 xl:px-10 2xl:px-20">
-          <div className="flex items-center justify-between">
+        <div className="max-w-container-nav mx-auto">
+          <div className="flex items-center justify-between lg:justify-start gap-6">
             <Logo className="shrink-0" variant={useLightAppearance ? "black" : "white"} />
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex shrink-0 items-center gap-3 xl:gap-5 2xl:gap-8">
+            <div className="hidden lg:flex flex-1 min-w-0 items-center justify-center">
+              <div className="flex items-center gap-0.5 xl:gap-2 h-10 rounded-full">
               {menuItems.map((item) => (
                 <div
                   key={item.label}
@@ -128,14 +129,15 @@ export default function Nav({ variant = 'default' }: NavProps) {
                     <button
                       type="button"
                       className={`
-                        text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
-                        flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
+                        text-sm xl:text-base font-normal leading-normal tracking-tight
+                        flex items-center justify-center gap-0.5 xl:gap-1 px-2 xl:px-4 py-2 rounded-lg h-10
+                        whitespace-nowrap hover:opacity-80 transition-all duration-300
                         ${useLightAppearance ? "text-neutral-gray-900" : "text-neutral-white"}
                       `}
                     >
                       {item.label}
                       <ChevronDown
-                        className={`h-3.5 w-3.5 xl:h-4 xl:w-4 transition-transform duration-200 ${
+                        className={`h-4 w-4 transition-transform duration-200 ${
                           activeDropdown === item.label ? "rotate-180" : ""
                         }`}
                       />
@@ -144,8 +146,9 @@ export default function Nav({ variant = 'default' }: NavProps) {
                     <Link
                       href={item.href || "#"}
                       className={`
-                        text-body-sm xl:text-body-md font-normal leading-normal tracking-[-0.02em]
-                        flex items-center gap-0.5 xl:gap-1 whitespace-nowrap hover:opacity-80 transition-all duration-300
+                        text-sm xl:text-base font-normal leading-normal tracking-tight
+                        flex items-center justify-center px-2 xl:px-4 py-2 rounded-lg h-10
+                        whitespace-nowrap hover:opacity-80 transition-all duration-300
                         ${useLightAppearance ? "text-neutral-gray-900" : "text-neutral-white"}
                       `}
                     >
@@ -192,23 +195,24 @@ export default function Nav({ variant = 'default' }: NavProps) {
                   )}
                 </div>
               ))}
+              </div>
             </div>
 
             {/* Desktop CTAs */}
-            <div className="hidden lg:flex shrink-0 items-center gap-2 xl:gap-4">
+            <div className="hidden lg:flex shrink-0 items-center gap-2">
               <Button
                 variant="primary"
                 size="md"
                 href="#login"
-                className="px-6 py-3 font-semibold tracking-wide"
+                className="h-12 px-6 text-base font-semibold uppercase"
               >
                 LOGIN
               </Button>
               <a
                 href="#get-rate"
                 className={`
-                px-6 py-3 border text-body-sm font-semibold rounded-full whitespace-nowrap
-                transition-all duration-300 tracking-wide
+                h-12 px-6 flex items-center justify-center border text-base font-semibold uppercase
+                rounded-full whitespace-nowrap transition-all duration-300
                 ${
                   useLightAppearance
                     ? "border-neutral-gray-900 text-neutral-gray-900 hover:bg-neutral-gray-100"
