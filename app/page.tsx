@@ -23,7 +23,7 @@ export default function Home() {
       <Nav />
       <Hero />
       {/* Spacer between hero and content */}
-      <div className="h-[100px]" />
+      <div className="h-25" />
       {/* Hero follow-up content grouped on gradient panel */}
       <GradientSection>
         <BigTextSection />
