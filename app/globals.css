@@ -320,3 +320,18 @@ body {
 .animate-scroll-right {
   animation: scroll-right 40s linear infinite;
 }
+
+/* Page loader progress bar */
+@keyframes loader-slide {
+  0% {
+    width: 0%;
+    transform: translateX(0);
+  }
+  50% {
+    width: 60%;
+  }
+  100% {
+    width: 0%;
+    transform: translateX(128px);
+  }
+}
