@@ -17,14 +17,9 @@ export default function StatsSection() {
   ];
 
   return (
-    <Section paddingY="none" className="py-14">
+    <Section paddingY="none">
       <Container>
-        <StatsGrid
-          stats={stats}
-          columns={4}
-          alignment="left"
-          valueSize="xl"
-        />
+        <StatsGrid stats={stats} columns={4} alignment="left" valueSize="xl" />
       </Container>
     </Section>
   );

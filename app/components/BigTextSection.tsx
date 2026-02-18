@@ -8,7 +8,7 @@ import Container from "./shared/Container";
  */
 export default function BigTextSection() {
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="h-[372px] flex items-center">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column - Headline: Large, bold statement with blue accent */}

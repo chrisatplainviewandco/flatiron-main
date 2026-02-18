@@ -22,6 +22,8 @@ export default function Home() {
       {/* Global navigation + primary hero */}
       <Nav />
       <Hero />
+      {/* Spacer between hero and content */}
+      <div className="h-[100px]" />
       {/* Hero follow-up content grouped on gradient panel */}
       <GradientSection>
         <BigTextSection />

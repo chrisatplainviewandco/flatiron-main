@@ -17,7 +17,7 @@ const Section: React.FC<SectionProps> = ({
     none: '',
     sm: 'py-6 lg:py-10',
     md: 'py-10 lg:py-16',
-    lg: 'py-12 lg:py-20',
+    lg: 'py-12 lg:py-24',
   };
 
   const backgroundStyles = {
