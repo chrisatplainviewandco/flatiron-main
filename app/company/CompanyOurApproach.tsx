@@ -35,18 +35,16 @@ export default function CompanyOurApproach() {
     <Section paddingY="lg">
       <Container>
         {/* Top: Eyebrow + Headline + Description */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 mb-12 lg:mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-4 mb-12 lg:mb-8">
           <div>
             <AccentPill eyebrow="OUR APPROACH" />
             <h2 className="text-display-md text-neutral-black">
               A{" "}
-              <span className="text-primary-blue">
-                disciplined, risk-first
-              </span>{" "}
+              <span className="text-primary-blue">disciplined, risk-first</span>{" "}
               investment framework.
             </h2>
           </div>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
+          <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24 lg:w-162">
             We employ a &quot;belt and suspenders&quot; philosophy to
             underwriting, simultaneously evaluating loan collateral, borrower
             profiles, and business plans.

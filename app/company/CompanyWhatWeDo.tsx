@@ -32,11 +32,11 @@ export default function CompanyWhatWeDo() {
           </div>
 
           {/* Right - Office Photo */}
-          <div className="lg:pt-24">
+          <div>
             <img
               src="/images/company-office.png"
               alt="Flatiron Realty Capital office"
-              className="w-full rounded-2xl object-cover"
+              className="w-full h-[589px] rounded-2xl object-cover"
             />
           </div>
         </div>
