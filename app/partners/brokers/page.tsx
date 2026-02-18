@@ -6,7 +6,7 @@ import BrokersWhyUs from "./BrokersWhyUs";
 import BrokersProductOffering from "./BrokersProductOffering";
 import BrokersProcessSteps from "./BrokersProcessSteps";
 import BrokersFAQ from "./BrokersFAQ";
-import BrokersContactForm from "./BrokersContactForm";
+import ContactFormSection from "@/app/components/shared/ContactFormSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import GradientSection from "@/app/components/GradientSection";
 
@@ -34,7 +34,7 @@ export default function BrokersPage() {
       </GradientSection>
 
       <GradientSection>
-        <BrokersContactForm />
+        <ContactFormSection />
       </GradientSection>
 
       <HeroFooterSection

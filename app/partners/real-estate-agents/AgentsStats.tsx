@@ -11,13 +11,14 @@ export default function AgentsStats() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="lg:pt-24 lg:pb-8">
       <Container>
         <StatsGrid
           stats={stats}
           columns={4}
           alignment="center"
           valueSize="md"
+          labelStyle="body"
         />
       </Container>
     </Section>

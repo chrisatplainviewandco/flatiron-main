@@ -8,7 +8,7 @@ import InvestorsWhyUs from "./InvestorsWhyUs";
 import InvestorsProductOffering from "./InvestorsProductOffering";
 import InvestorsProcessSteps from "./InvestorsProcessSteps";
 import InvestorsFAQ from "./InvestorsFAQ";
-import InvestorsContactForm from "./InvestorsContactForm";
+import ContactFormSection from "@/app/components/shared/ContactFormSection";
 
 export default function InvestorsPage() {
   return (
@@ -34,7 +34,7 @@ export default function InvestorsPage() {
       </GradientSection>
 
       <GradientSection>
-        <InvestorsContactForm />
+        <ContactFormSection />
       </GradientSection>
 
       <HeroFooterSection

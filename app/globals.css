@@ -18,6 +18,15 @@
   /* Theme colors */
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Layout */
+  --nav-height: 59px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --nav-height: 112px;
+  }
 }
 
 @theme inline {
@@ -87,6 +96,9 @@
   --spacing-section-x: 5rem;
   --spacing-container-max: 90rem;
   --spacing-container-mobile: 1rem;
+
+  /* Max-width scale */
+  --max-width-container-nav: 80rem; /* 1280px — nav/hero/footer content width */
 
   /* Shadows */
   --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04);
@@ -173,6 +185,14 @@
 }
 
 /* Body scale: ALL Inter */
+@utility text-body-2xl {
+  font-family: var(--font-body);
+  font-size: 1.5rem; /* 24px — Figma Body 2xl */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
 @utility text-body-xl {
   font-family: var(--font-body);
   font-size: 1.25rem; /* 20px */
@@ -192,6 +212,14 @@
 @utility text-body-md {
   font-family: var(--font-body);
   font-size: 1.125rem; /* 18px — Figma Body md = 18px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
+@utility text-body-base {
+  font-family: var(--font-body);
+  font-size: 1rem; /* 16px — Figma Body base = 16px */
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: -0.02em;
@@ -228,6 +256,15 @@
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: -0.02em;
+}
+
+@utility text-footer-heading {
+  font-family: var(--font-body);
+  font-size: 1.125rem; /* 18px */
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--color-footer-link);
 }
 
 /* ============================================
@@ -295,6 +332,15 @@
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: 0;
+}
+
+@utility text-faq-answer {
+  font-family: var(--font-hero-subtitle);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--color-neutral-gray-700);
 }
 
 body {

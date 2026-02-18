@@ -8,7 +8,7 @@ import AgentsWhyUs from "./AgentsWhyUs";
 import AgentsProductOffering from "./AgentsProductOffering";
 import AgentsProcessSteps from "./AgentsProcessSteps";
 import AgentsFAQ from "./AgentsFAQ";
-import AgentsContactForm from "./AgentsContactForm";
+import ContactFormSection from "@/app/components/shared/ContactFormSection";
 
 export default function RealEstateAgentsPage() {
   return (
@@ -34,7 +34,7 @@ export default function RealEstateAgentsPage() {
       </GradientSection>
 
       <GradientSection>
-        <AgentsContactForm />
+        <ContactFormSection />
       </GradientSection>
 
       <HeroFooterSection

@@ -23,33 +23,29 @@ export default function RealEstateAgentsHero() {
       <GradientOverlay />
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
-          {/* Eyebrow */}
-          <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            FOR AGENTS
-          </p>
-
-          {/* Headline */}
-          <h1 className="text-display-lg text-white mb-6">
-            Make your buyer&apos;s offer
-            <br />
-            indestructible.
-          </h1>
-
-          {/* Subtext */}
-          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Turn financing contingencies into cash-like closings. We fund the investors that
-            traditional banks reject—in as little as 5 days.
-          </p>
+      <div className="relative z-10 h-full flex flex-col justify-center items-center px-4 md:px-8 lg:px-16">
+        <div className="max-w-container-nav w-full flex flex-col items-center gap-8">
+          {/* Heading group */}
+          <div className="flex flex-col items-center gap-4">
+            <p className="text-body-lg font-medium text-white">FOR AGENTS</p>
+            <h1 className="text-display-lg text-white max-w-[1080px] text-center">
+              Make your buyer&apos;s offer
+              <br />
+              indestructible.
+            </h1>
+            <p className="text-body-xl text-white max-w-[768px] text-center">
+              Turn financing contingencies into cash-like closings. We fund the
+              investors that traditional banks reject—in as little as 5 days.
+            </p>
+          </div>
 
           {/* CTA Button */}
-          <Button variant="secondary" size="md">
+          <Button variant="ghost" size="md" className="h-12 px-6 uppercase whitespace-nowrap">
             GET VERIFIED PROOF OF FUNDS
           </Button>
 
           {/* Sub-CTA Text */}
-          <p className="text-sm italic text-white/80 mt-6">
+          <p className="text-body-xs italic text-white text-center">
             Instant generation. No cost. No credit pull.
           </p>
         </div>

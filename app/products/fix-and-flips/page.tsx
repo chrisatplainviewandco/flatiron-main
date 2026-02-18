@@ -8,7 +8,7 @@ import FixFlipsLoanStrategy from "./FixFlipsLoanStrategy";
 import FixFlipsCaseStudies from "./FixFlipsCaseStudies";
 import FixFlipsFAQ from "./FixFlipsFAQ";
 import GradientSection from "@/app/components/GradientSection";
-import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
+import ContactFormSection from "@/app/components/shared/ContactFormSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
 
@@ -43,7 +43,7 @@ export default function FixFlipsPage() {
       </GradientSection>
 
       <GradientSection>
-        <EmailSubmissionSection />
+        <ContactFormSection />
       </GradientSection>
 
       <HeroFooterSection
