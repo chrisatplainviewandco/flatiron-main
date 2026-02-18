@@ -19,7 +19,7 @@ export default function HeroFooterSection({
   const videoRef = useVideoAutoplay();
 
   return (
-    <section className="relative w-full h-128 overflow-hidden">
+    <section className="relative w-full h-[512px] overflow-hidden">
       {/* Video Background */}
       <video
         ref={videoRef}
@@ -35,17 +35,15 @@ export default function HeroFooterSection({
       <div className="absolute top-0 left-0 w-full h-full bg-black/40" />
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center px-20 text-center">
-        <h2 className="text-64 text-white mb-6">{title}</h2>
-        <p className="text-body-md font-normal text-white leading-normal tracking-[-0.02em] max-w-4xl">
-          {subtitle}
-        </p>
+      <div className="relative z-10 h-full flex flex-col justify-center items-center px-8 text-center gap-8">
+        <div className="flex flex-col items-center gap-4 max-w-[1200px]">
+          <h2 className="text-64 text-white">{title}</h2>
+          <p className="text-body-base text-white">{subtitle}</p>
+        </div>
         {ctaText && (
-          <div className="mt-8">
-            <Button variant="primary" size="lg" href={ctaHref}>
-              {ctaText}
-            </Button>
-          </div>
+          <Button variant="primary" size="md" href={ctaHref} className="h-12 px-6 uppercase font-semibold whitespace-nowrap">
+            {ctaText}
+          </Button>
         )}
       </div>
     </section>
