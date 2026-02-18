@@ -42,7 +42,9 @@ export default function StabilizedBridgePage() {
       <HeroFooterSection
         title="Don't let your equity sit idle."
         subtitle="Unlock your capital today with a fast Bridge Loan."
+        subtitleSize="text-base"
         ctaText="GET A QUOTE IN MINUTES"
+        ctaClassName="text-base"
       />
       <Footer />
     </>

@@ -24,7 +24,7 @@ export default function StabilizedBridgeWhyUs() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="pt-8 pb-12 lg:pt-8 lg:pb-24">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left Column - Text */}
@@ -49,8 +49,8 @@ export default function StabilizedBridgeWhyUs() {
             <ul className="space-y-4">
               {benefits.map((benefit, index) => (
                 <li key={index} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-primary-blue mt-0.5 shrink-0" />
-                  <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
+                  <Check className="w-6 h-6 text-primary-blue mt-0.5 shrink-0" />
+                  <p className="text-base font-normal leading-normal tracking-[-0.02em] text-neutral-gray-700">
                     {benefit.title} {benefit.description}
                   </p>
                 </li>
@@ -59,7 +59,7 @@ export default function StabilizedBridgeWhyUs() {
           </div>
 
           {/* Right Column - Image */}
-          <div className="lg:pt-[86px]">
+          <div>
             <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
               <Image
                 src="/images/loan-construction.jpg"
