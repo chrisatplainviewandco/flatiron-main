@@ -54,19 +54,17 @@ export default function InvestorsFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-sm border border-overlay-light"
+                className="bg-white rounded-2xl p-6 border border-black/10 flex flex-col gap-2"
               >
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1">
-                    <h3 className="text-heading-sm text-neutral-black mb-3 leading-tight">
-                      {item.question}
-                    </h3>
-                    <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
-                      {item.answer}
-                    </p>
-                  </div>
-                  <Minus className="w-5 h-5 text-neutral-gray-700 shrink-0 mt-1" />
+                <div className="flex items-center gap-2">
+                  <h3 className="text-body-md font-medium text-neutral-black flex-1">
+                    {item.question}
+                  </h3>
+                  <Minus className="w-6 h-6 text-neutral-gray-700 shrink-0" strokeWidth={1} />
                 </div>
+                <p className="text-faq-answer">
+                  {item.answer}
+                </p>
               </div>
             ))}
           </div>

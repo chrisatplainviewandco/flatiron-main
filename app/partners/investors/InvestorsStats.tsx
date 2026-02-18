@@ -11,7 +11,7 @@ export default function InvestorsStats() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="lg:pt-24 lg:pb-8">
       <Container>
         <StatsGrid
           stats={stats}
