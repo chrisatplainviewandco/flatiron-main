@@ -119,14 +119,15 @@ export default function BrokersProductOffering() {
         <AccentPill eyebrow="BY THE NUMBERS" />
 
         <h2 className="text-display-md text-neutral-black mb-8">
-          <span className="text-primary-blue">Expand</span> your product offering.
+          <span className="text-primary-blue">Expand</span> your product
+          offering.
         </h2>
 
         {/* Tab Buttons */}
         <div className="flex flex-wrap gap-3 mb-12">
           <button
             onClick={() => setActiveTab("fix-flip")}
-            className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+            className={`h-12 px-6 rounded-full text-base font-semibold uppercase transition-colors ${
               activeTab === "fix-flip"
                 ? "bg-primary-dark-blue text-white"
                 : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
@@ -136,7 +137,7 @@ export default function BrokersProductOffering() {
           </button>
           <button
             onClick={() => setActiveTab("rental")}
-            className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+            className={`h-12 px-6 rounded-full text-base font-semibold uppercase transition-colors ${
               activeTab === "rental"
                 ? "bg-primary-dark-blue text-white"
                 : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
@@ -146,7 +147,7 @@ export default function BrokersProductOffering() {
           </button>
           <button
             onClick={() => setActiveTab("stabilized")}
-            className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+            className={`h-12 px-6 rounded-full text-base font-semibold uppercase transition-colors ${
               activeTab === "stabilized"
                 ? "bg-primary-dark-blue text-white"
                 : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
@@ -161,24 +162,27 @@ export default function BrokersProductOffering() {
           {products[activeTab].map((product, index) => (
             <div
               key={index}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start"
+              className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center"
             >
               {/* Left - Loan Specifications */}
-              <div className="space-y-4">
+              <div className="flex flex-col gap-6">
                 {product.specs.map((spec, specIndex) => (
-                  <div key={specIndex} className="border-l-4 border-primary-blue pl-6">
-                    <p className="text-xs font-semibold text-primary-blue uppercase tracking-wider mb-1">
-                      {spec.label}
-                    </p>
-                    <p className="text-heading-lg font-medium text-neutral-black">
-                      {spec.value}
-                    </p>
+                  <div key={specIndex} className="flex gap-4">
+                    <div className="w-1 self-stretch bg-primary-blue" />
+                    <div className="flex flex-col gap-1">
+                      <p className="text-sm font-medium text-primary-blue">
+                        {spec.label}
+                      </p>
+                      <p className="text-display-md text-neutral-black">
+                        {spec.value}
+                      </p>
+                    </div>
                   </div>
                 ))}
               </div>
 
               {/* Right - Property Image */}
-              <div className="relative w-full aspect-[21/9] rounded-xl overflow-hidden shadow-md">
+              <div className="relative w-full h-90 rounded-xl overflow-hidden shadow-md">
                 <Image
                   src={product.image}
                   alt={product.imageAlt}
