@@ -11,7 +11,7 @@ export default function CompanyStats() {
   return (
     <Section paddingY="none" className="pb-12 lg:pb-24">
       <Container>
-        <StatsGrid stats={stats} columns={2} alignment="left" valueSize="xl" />
+        <StatsGrid stats={stats} columns={2} alignment="left" valueSize="xl" labelClassName="text-display-sm font-medium leading-[120%] tracking-[-0.02em]" />
       </Container>
     </Section>
   );

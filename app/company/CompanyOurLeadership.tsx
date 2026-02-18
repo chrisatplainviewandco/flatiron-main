@@ -35,22 +35,17 @@ export default function CompanyOurLeadership() {
     <Section paddingY="lg">
       <Container>
         {/* Top: Eyebrow + Headline + Description */}
-        <div className="flex flex-col gap-8 mb-12 lg:mb-8">
+        <div className="mb-12 lg:mb-8">
           <AccentPill eyebrow="OUR LEADERSHIP" />
-          <h2 className="text-display-lg text-neutral-black">
-            Experience that{" "}
-            <span className="text-primary-blue">executes</span>.
-          </h2>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <p className="text-body-2xl text-neutral-gray-700">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-end">
+            <h2 className="text-display-lg text-neutral-black">
+              Experience that{" "}
+              <span className="text-primary-blue">executes</span>.
+            </h2>
+            <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
               Our founders and executive team combine institutional expertise
               with real-world operating experience to deliver consistent results
               for clients.
-            </p>
-            <p className="text-body-2xl text-neutral-gray-700">
-              Together, they bring decades of leadership across asset
-              management, finance, technology, and law—ensuring every deal is
-              backed by deep domain knowledge.
             </p>
           </div>
         </div>

@@ -62,7 +62,7 @@ export default function CompanyByTheNumbers() {
                 >
                   {stat.value}
                 </div>
-                <div className="text-body-md text-neutral-gray-700">
+                <div className="text-body-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                   {stat.label}
                 </div>
               </div>
