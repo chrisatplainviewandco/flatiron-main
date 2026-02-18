@@ -23,14 +23,14 @@ const caseStudies = [
 
 export default function RentalLoansCaseStudies() {
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
-          Recently{" "}
-          <span className="font-medium text-primary-blue">stabilized</span>.
+        <h2 className="text-display-md mb-8">
+          <span className="text-neutral-gray-900">Recently </span>
+          <span className="text-primary-blue">stabilized.</span>
         </h2>
 
         {/* Cards Grid */}
@@ -38,7 +38,7 @@ export default function RentalLoansCaseStudies() {
           {caseStudies.map((study, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+              className="rounded-xl overflow-hidden hover:shadow-md transition-shadow"
             >
               {/* Image */}
               <div className="relative w-full aspect-[16/9]">
@@ -51,7 +51,7 @@ export default function RentalLoansCaseStudies() {
               </div>
 
               {/* Content */}
-              <div className="p-4 lg:p-8">
+              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-xl">
                 <h3 className="text-display-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
@@ -59,18 +59,18 @@ export default function RentalLoansCaseStudies() {
                 {/* Scenario/Result Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8 mb-6">
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-mediumtext-neutral-gray-700 tracking-normal leading-[150%]mb-2">
                       Scenario
                     </p>
-                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.scenario}
                     </p>
                   </div>
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-mediumtext-neutral-gray-700 tracking-normal leading-[150%]mb-2">
                       Result
                     </p>
-                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>
@@ -79,7 +79,7 @@ export default function RentalLoansCaseStudies() {
                 {/* Learn More Link */}
                 <a
                   href="#"
-                  className="inline-flex items-center gap-1 text-primary-blue text-body-md font-medium hover:underline"
+                  className="inline-flex items-center gap-1 text-primary-blue text-base font-semibold hover:underline"
                 >
                   Learn more
                   <ChevronRight className="w-4 h-4" />

@@ -2,8 +2,6 @@
 
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
 import Button from "@/app/components/shared/Button";
-import GradientOverlay from "@/app/components/shared/GradientOverlay";
-
 export default function RentalLoansHero() {
   const videoRef = useVideoAutoplay();
   return (
@@ -20,14 +18,20 @@ export default function RentalLoansHero() {
       </video>
 
       {/* Gradient Overlay */}
-      <GradientOverlay />
+      <div
+        className="absolute top-0 left-0 w-full h-full"
+        style={{
+          background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, #000000 100%)",
+        }}
+        aria-hidden="true"
+      />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
-          <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            RENTAL LOANS
+          <p className="text-lg font-medium text-white leading-normal tracking-[-0.02em] mb-6">
+            Rental Loans
           </p>
 
           {/* Headline */}
@@ -36,8 +40,9 @@ export default function RentalLoansHero() {
           </h1>
 
           {/* Subtext */}
-          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Qualify based on the property&apos;s cash flow, not your personal income. 30-Year Fixed Rates. Closes in as little as 10 days.
+          <p className="text-body-xl text-white max-w-3xl mx-auto mb-12 leading-relaxed">
+            Qualify based on the property&apos;s cash flow, not your personal
+            income. 30-Year Fixed Rates. Closes in as little as 10 days.
           </p>
 
           {/* CTA Button */}
@@ -46,7 +51,7 @@ export default function RentalLoansHero() {
           </Button>
 
           {/* Sub-CTA Text */}
-          <p className="text-sm text-white/80 italic mt-4">
+          <p className="text-body-xs text-white/80 italic mt-4">
             No W-2s or Personal DTI required.
           </p>
         </div>
