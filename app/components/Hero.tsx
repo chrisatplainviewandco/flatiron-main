@@ -22,28 +22,31 @@ export default function Hero() {
       {/* Hero Content — viewport minus navbar */}
       <section className="relative z-10 h-[calc(100vh-var(--nav-height))] mt-[var(--nav-height)] flex flex-col justify-end lg:justify-center px-4 py-8 lg:py-0 lg:px-8 xl:px-16">
         <div className="max-w-container-nav mx-auto w-full">
-          <div className="max-w-4xl">
-            <h1 className="text-display-xl leading-tight lg:leading-none text-white mb-6">
-              Move Fast.
-              <br />
-              Build Faster.
-            </h1>
-            <p className="text-body-base lg:text-hero-subtitle text-white max-w-3xl mb-4 lg:mb-12">
-              We are real estate at speed: the fastest private lender in luxury
-              home building in the world; built for the builders, developers,
-              and investors who push the market forward.
-            </p>
+          <div className="flex flex-col gap-6 lg:gap-12">
+            {/* Heading group */}
+            <div className="flex flex-col gap-4 lg:gap-6">
+              <h1 className="text-display-xl leading-tight lg:leading-none text-white max-w-[928px]">
+                Move Fast.
+                <br />
+                Build Faster.
+              </h1>
+              <p className="text-body-base lg:text-hero-subtitle text-white max-w-[768px]">
+                We are real estate at speed: the fastest private lender in luxury
+                home building in the world; built for the builders, developers,
+                and investors who push the market forward.
+              </p>
+            </div>
 
             {/* CTA Buttons */}
             <div className="flex flex-row items-center gap-4">
-              <Button variant="ghost" size="md" href="#get-quote" className="h-10 w-[135px] text-sm lg:h-12 lg:w-auto lg:px-6 lg:text-base whitespace-nowrap">
+              <Button variant="ghost" size="md" href="#get-quote" className="h-10 w-[135px] text-sm lg:h-12 lg:w-auto lg:px-6 lg:text-base uppercase whitespace-nowrap">
                 GET A QUOTE
               </Button>
               <Button
                 variant="frosted"
                 size="md"
                 href="#login-ironlinc"
-                className="h-10 w-[177px] text-sm lg:h-12 lg:w-auto lg:px-6 lg:text-base tracking-wider whitespace-nowrap"
+                className="h-10 w-[177px] text-sm lg:h-12 lg:w-auto lg:px-6 lg:text-base uppercase whitespace-nowrap"
               >
                 LOGIN TO IRONLINC
               </Button>

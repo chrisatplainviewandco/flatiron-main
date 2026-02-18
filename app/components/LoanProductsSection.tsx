@@ -102,7 +102,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
       </div>
 
       {/* Card Content */}
-      <div className="flex flex-col p-8 gap-2 h-[374px]">
+      <div className="flex flex-col p-8 gap-2 md:h-[374px]">
         {/* Product Title */}
         <h3 className="text-display-sm text-neutral-black">{product.title}</h3>
 

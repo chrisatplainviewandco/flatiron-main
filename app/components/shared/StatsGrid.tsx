@@ -33,7 +33,7 @@ const StatsGrid: React.FC<StatsGridProps> = ({
   }[columns];
 
   const alignmentClass = {
-    left: "text-left",
+    left: "text-center md:text-left",
     center: "text-center",
   }[alignment];
 
