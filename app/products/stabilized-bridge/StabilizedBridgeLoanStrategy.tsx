@@ -7,7 +7,9 @@ import Section from "@/app/components/shared/Section";
 import Container from "@/app/components/shared/Container";
 
 export default function StabilizedBridgeLoanStrategy() {
-  const [activeTab, setActiveTab] = useState<"flipping" | "holding">("flipping");
+  const [activeTab, setActiveTab] = useState<"flipping" | "holding">(
+    "flipping",
+  );
 
   const content = {
     flipping: [
@@ -37,13 +39,14 @@ export default function StabilizedBridgeLoanStrategy() {
   };
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         {/* Header */}
         <AccentPill eyebrow="The Process" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
-          The <span className="font-medium text-primary-blue">right loan</span> for the{" "}
+        <h2 className="text-display-lg text-neutral-black mb-8">
+          The <span className="font-medium text-primary-blue">right loan</span>{" "}
+          for the{" "}
           <span className="font-medium text-primary-blue">right strategy</span>.
         </h2>
 
@@ -51,20 +54,20 @@ export default function StabilizedBridgeLoanStrategy() {
         <div className="flex flex-wrap gap-3 mb-8 lg:mb-16">
           <button
             onClick={() => setActiveTab("flipping")}
-            className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+            className={`px-6 py-3 rounded-full text-base font-semibold uppercase tracking-wide transition-colors ${
               activeTab === "flipping"
                 ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
+                : "bg-white border border-neutral-gray-900 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I&apos;M FLIPPING (LIGHT REHAB)
           </button>
           <button
             onClick={() => setActiveTab("holding")}
-            className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+            className={`px-6 py-3 rounded-full text-base font-semibold uppercase tracking-wide transition-colors ${
               activeTab === "holding"
                 ? "bg-primary-blue text-white"
-                : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"
+                : "bg-white border border-neutral-gray-900 text-neutral-black hover:bg-neutral-gray-100"
             }`}
           >
             I&apos;M HOLDING (WAITING TO REFI)
@@ -74,10 +77,13 @@ export default function StabilizedBridgeLoanStrategy() {
         {/* Two-Column Content - Row by Row */}
         <div className="flex flex-col gap-4">
           {content[activeTab].map((item, index) => (
-            <div key={index} className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+            <div
+              key={index}
+              className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16"
+            >
               {/* Left - Benefit Block */}
               <div className="flex flex-col justify-start">
-                <h3 className="text-display-sm text-neutral-black mb-3">
+                <h3 className="text-heading-lg text-neutral-black mb-3">
                   {item.title}
                 </h3>
                 <p className="text-body-md text-neutral-gray-700 leading-relaxed">
@@ -86,7 +92,7 @@ export default function StabilizedBridgeLoanStrategy() {
               </div>
 
               {/* Right - Image */}
-              <div className="relative w-full aspect-[608/263] rounded-xl overflow-hidden">
+              <div className="relative w-full aspect-[7/3] rounded-xl overflow-hidden">
                 <Image
                   src="/images/loan-construction.jpg"
                   alt="House under construction"

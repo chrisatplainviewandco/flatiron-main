@@ -11,9 +11,14 @@ export default function RentalLoansStats() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="pt-12 pb-8 lg:pt-24 lg:pb-8">
       <Container>
-        <StatsGrid stats={stats} columns={4} alignment="center" valueSize="xl" />
+        <StatsGrid
+          stats={stats}
+          columns={4}
+          alignment="center"
+          valueSize="md"
+        />
       </Container>
     </Section>
   );

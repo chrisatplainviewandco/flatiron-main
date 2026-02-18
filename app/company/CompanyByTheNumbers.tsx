@@ -21,10 +21,10 @@ export default function CompanyByTheNumbers() {
     <Section paddingY="lg">
       <Container>
         {/* Top: Eyebrow + Headline + Description */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 mb-12 lg:mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-4 mb-12 lg:mb-16">
           <div>
             <AccentPill eyebrow="BY THE NUMBERS" />
-            <h2 className="text-display-md text-neutral-black">
+            <h2 className="text-display-lg text-neutral-black">
               Precision execution,{" "}
               <span className="text-primary-blue">built with trust.</span>
             </h2>
@@ -53,10 +53,16 @@ export default function CompanyByTheNumbers() {
                 key={stat.value}
                 className="border-l-4 border-primary-blue pl-6"
               >
-                <div className={stat.value === "UBS O'Connor Capital Solutions" ? "text-display-sm text-neutral-black" : "text-display-md text-neutral-black"}>
+                <div
+                  className={
+                    stat.value === "UBS O'Connor Capital Solutions"
+                      ? "text-display-sm text-neutral-black"
+                      : "text-display-lg text-neutral-black"
+                  }
+                >
                   {stat.value}
                 </div>
-                <div className="text-body-md text-neutral-gray-700">
+                <div className="text-body-base text-neutral-gray-700 leading-normal tracking-[-0.02em]">
                   {stat.label}
                 </div>
               </div>

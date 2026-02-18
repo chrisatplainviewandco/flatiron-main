@@ -33,7 +33,7 @@ export default function FixFlipsLoanDetails() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         {/* Content Grid - Stats/Header and Image */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-end">
@@ -59,10 +59,10 @@ export default function FixFlipsLoanDetails() {
                   key={index}
                   className="border-l-4 border-primary-blue pl-4"
                 >
-                  <p className="text-xs font-semibold uppercase tracking-wide text-primary-blue mb-1">
+                  <p className="text-sm font-medium leading-normal text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-heading-lg font-medium text-neutral-black">
+                  <p className="text-display-lg font-medium text-neutral-black leading-[120%] tracking-[-0.02em]">
                     {stat.value}
                   </p>
                   {stat.subtext && (

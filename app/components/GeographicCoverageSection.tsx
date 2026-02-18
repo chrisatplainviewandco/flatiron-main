@@ -9,9 +9,9 @@ export default function GeographicCoverageSection() {
         {/* Section Header - 2 Column */}
         <div className="mb-8 lg:mb-16">
           <AccentPill eyebrow="OUR REACH" />
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0 items-start">
             <div>
-              <h2 className="text-display-md">
+              <h2 className="text-display-lg">
                 Nationwide <span className="text-primary-blue">reach.</span>
                 <br />
                 Local <span className="text-primary-blue">expertise.</span>

@@ -6,16 +6,17 @@ export default function CompanyAboutIntro() {
     <Section paddingY="lg">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
-          <h2 className="text-display-md text-neutral-black">
+          <h2 className="text-display-lg text-neutral-black">
             <span className="text-primary-blue">Your partner</span> in private
             lending.
           </h2>
-          <p className="text-body-lg text-neutral-gray-700 leading-relaxed">
-            Flatiron Realty Capital is a private lending firm dedicated to
-            providing fast, flexible financing for real estate investors. We
-            specialize in fix-and-flip loans, rental property financing, and
-            bridge lending — helping borrowers close deals quickly and grow
-            their portfolios with confidence.
+          <p className="text-body-xl text-neutral-gray-700 leading-normal tracking-[-0.02em]">
+            Flatiron Realty Capital is a privately funded real estate portfolio
+            lender founded in 2018, offering alternative financing solutions to
+            real estate developers, investors, brokers, and homebuilders
+            nationwide. Headquartered in Great Neck, New York, we combine the
+            personalized service of a local lender with institutional-grade
+            execution capabilities and technology-driven infrastructure.
           </p>
         </div>
       </Container>

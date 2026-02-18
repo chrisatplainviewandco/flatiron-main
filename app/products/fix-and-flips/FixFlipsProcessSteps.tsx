@@ -25,14 +25,14 @@ export default function FixFlipsProcessSteps() {
   ];
 
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         <AccentPill eyebrow="The Process" />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
-            <h2 className="text-display-md text-neutral-black mb-4">
+            <h2 className="text-display-lg text-neutral-black mb-4">
               How fast can we close?
             </h2>
 
@@ -51,15 +51,15 @@ export default function FixFlipsProcessSteps() {
               <Card key={step.number} padding="md">
                 <div className="flex items-start gap-4">
                   <div className="w-8 h-8 bg-primary-dark-blue rounded-full flex items-center justify-center shrink-0">
-                    <span className="text-neutral-white text-sm font-semibold">
+                    <span className="text-neutral-white text-lg font-medium leading-normal tracking-[-0.02em]">
                       {step.number}
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-heading-sm text-neutral-black leading-tight mb-1">
+                    <h3 className="text-display-sm font-medium text-neutral-black leading-[120%] tracking-[-0.02em] mb-1">
                       {step.title}
                     </h3>
-                    <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+                    <p className="text-base font-normal leading-normal tracking-[-0.02em] text-neutral-gray-700">
                       {step.description}
                     </p>
                   </div>

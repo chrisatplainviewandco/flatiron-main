@@ -61,47 +61,57 @@ const properties: Property[] = [
 
 function PropertyCard({ property }: { property: Property }) {
   return (
-    <div className="shrink-0 w-80 md:w-92.5 overflow-hidden">
-      {/* Image with Tags */}
-      <div className="relative h-52.5 rounded-lg overflow-hidden">
+    <div className="shrink-0 w-[400px] h-[535px] flex flex-col gap-8">
+      {/* Image */}
+      <div className="relative h-64 rounded-2xl overflow-hidden">
         <Image
           src={property.image}
           alt={property.location}
           fill
-          className="object-cover rounded-lg"
+          className="object-cover"
         />
       </div>
 
       {/* Content */}
-      <div className="mt-8">
-        {/* Tags Pills*/}
-        <div className="flex gap-1 mb-3">
+      <div className="flex flex-col gap-4">
+        {/* Tags */}
+        <div className="flex flex-wrap gap-1">
           {property.tags.map((tag) => (
             <span
               key={tag}
-              className="px-3 py-1 text-eyebrow text-neutral-black border border-neutral-gray-900 rounded-full"
+              className="px-3 py-1 text-[10px] font-semibold uppercase text-neutral-black border border-neutral-gray-900 rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
-        <p className="text-body-sm font-medium text-neutral-gray-900 mb-2">
-          {property.location}
-        </p>
-        <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
-        <p className="text-body-md font-medium text-neutral-black mb-1">
-          {property.address}
-        </p>
-        <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
-        <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
-        <a
-          href="#"
-          className="inline-flex items-center justify-center gap-1 h-6 text-base font-semibold text-primary-dark-blue rounded-full"
-        >
-          VIEW DETAILS
-          <ChevronRight className="w-4 h-4" />
-        </a>
+        {/* Text details */}
+        <div className="flex flex-col gap-2">
+          <p className="text-sm font-medium text-neutral-gray-900">
+            {property.location}
+          </p>
+          <p className="text-heading-lg text-neutral-black">{property.price}</p>
+          <div>
+            <p className="text-body-md text-neutral-gray-700">
+              {property.address}
+            </p>
+            <p className="text-body-base text-neutral-gray-700">
+              {property.cityState}
+            </p>
+          </div>
+          <p className="text-body-xs text-neutral-gray-700">
+            {property.details}
+          </p>
+        </div>
       </div>
+      {/* CTA */}
+      <a
+        href="#"
+        className="inline-flex items-center gap-1 text-base font-semibold tracking-[-0.02em] text-primary-blue"
+      >
+        VIEW DETAILS
+        <ChevronRight className="w-4 h-4" />
+      </a>
     </div>
   );
 }
@@ -120,13 +130,13 @@ export default function PropertyListingsSection() {
   };
 
   return (
-    <section className="w-full py-12 lg:py-20">
+    <section className="w-full py-12 lg:py-24">
       {/* Header - contained */}
-      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 mb-12">
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 mb-8">
         <AccentPill eyebrow="RECENTLY FUNDED" />
-        <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 lg:gap-8">
-          <div className="max-w-2xl">
-            <h2 className="text-display-md mb-4">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 lg:gap-8">
+          <div className="max-w-6xl">
+            <h2 className="text-display-lg mb-4">
               Proven successes,{" "}
               <span className="text-primary-blue">time and time again.</span>
             </h2>

@@ -26,18 +26,19 @@ export default function StabilizedBridgeHero() {
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
-          <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
+          <p className="text-body-lg font-medium text-white mb-6">
             STABILIZED BRIDGE
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-lg text-white mb-6">
+          <h1 className="text-display-2xl text-white mb-6">
             Secure the asset. Stabilize. Exit.
           </h1>
 
           {/* Subtext */}
-          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Flexible 12-24 month financing for &quot;in-between&quot; deals. Close in 5 days. No heavy rehab required. No long-term lock-in.
+          <p className="text-body-xl text-white max-w-3xl mx-auto mb-12 leading-relaxed">
+            Flexible 12-24 month financing for &quot;in-between&quot; deals.
+            Close in 5 days. No heavy rehab required. No long-term lock-in.
           </p>
 
           {/* CTA Button */}
@@ -46,7 +47,7 @@ export default function StabilizedBridgeHero() {
           </Button>
 
           {/* Sub-CTA Text */}
-          <p className="text-sm text-white/80 italic mt-4">
+          <p className="text-body-xs text-white/80 italic mt-4">
             Interest-Only Payments to maximize cash flow
           </p>
         </div>

@@ -23,31 +23,32 @@ export default function InvestorsHero() {
       <GradientOverlay />
 
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
-          {/* Eyebrow */}
-          <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            FOR INVESTORS
-          </p>
-
-          {/* Headline */}
-          <h1 className="text-display-lg text-white mb-6">
-            Scale your portfolio. Fast.
-          </h1>
-
-          {/* Subtext */}
-          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            The direct lender for professional real estate investors. We combine the speed of
-            hard money with the reliability of institutional capital.
-          </p>
+      <div className="relative z-10 h-full flex flex-col justify-center items-center px-4 md:px-8 lg:px-16">
+        <div className="max-w-container-nav w-full flex flex-col items-center gap-8">
+          {/* Heading group */}
+          <div className="flex flex-col items-center gap-4">
+            <p className="text-body-lg font-medium text-white">FOR INVESTORS</p>
+            <h1 className="text-display-2xl text-white max-w-270 text-center">
+              Scale your portfolio. Fast.
+            </h1>
+            <p className="text-body-xl text-white max-w-3xl text-center">
+              The direct lender for professional real estate investors. We
+              combine the speed of hard money with the reliability of
+              institutional capital.
+            </p>
+          </div>
 
           {/* CTA Button */}
-          <Button variant="secondary" size="md">
+          <Button
+            variant="ghost"
+            size="md"
+            className="h-12 px-6 uppercase whitespace-nowrap"
+          >
             APPLY FOR CAPITAL
           </Button>
 
           {/* Sub-CTA Text */}
-          <p className="text-sm italic text-white/80 mt-6">
+          <p className="text-body-xs italic text-white text-center">
             One application. Access to all loan programs.
           </p>
         </div>

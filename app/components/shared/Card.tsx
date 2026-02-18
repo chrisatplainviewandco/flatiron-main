@@ -18,8 +18,8 @@ const Card: React.FC<CardProps> = ({
   const baseStyles = 'bg-neutral-white rounded-xl';
 
   const variantStyles: Record<CardVariant, string> = {
-    default: 'border border-neutral-black/10 shadow-[0_1px_3px_rgba(0,0,0,0.04)]',
-    accent: 'border-l-4 border-l-primary-blue border-y border-r border-neutral-black/10 shadow-[0_1px_3px_rgba(0,0,0,0.04)]',
+    default: 'border border-overlay-light shadow-card',
+    accent: 'border-l-4 border-l-primary-blue border-y border-r border-overlay-light shadow-card',
     bordered: 'border-2 border-neutral-gray-200',
   };
 

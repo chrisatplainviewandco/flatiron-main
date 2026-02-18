@@ -21,8 +21,9 @@ export default function InvestorsProductOffering() {
       <Container>
         <AccentPill eyebrow="THE TOOLKIT" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
-          Your &quot;pocket&quot; <span className="text-primary-blue">financing options.</span>
+        <h2 className="text-display-lg text-neutral-black mb-8">
+          Your &quot;pocket&quot;{" "}
+          <span className="text-primary-blue">financing options.</span>
         </h2>
 
         {/* Tab Buttons */}
@@ -31,7 +32,7 @@ export default function InvestorsProductOffering() {
             <button
               key={tab.key}
               onClick={() => setActiveTab(tab.key)}
-              className={`px-5 py-2.5 rounded-full text-sm font-medium uppercase tracking-wide transition-colors ${
+              className={`h-12 px-6 rounded-full text-base font-semibold uppercase transition-colors ${
                 activeTab === tab.key
                   ? "bg-primary-dark-blue text-white"
                   : "bg-white border border-neutral-gray-700 text-neutral-black hover:bg-neutral-gray-100"

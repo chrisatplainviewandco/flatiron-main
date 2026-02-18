@@ -18,7 +18,7 @@ const faqItems = [
   {
     question: "What is the Loan Process?",
     answer:
-      "Submit all requested information and we can address appraisal and title concerns.t",
+      "Submit all requested information and we can address appraisal and title concerns.",
   },
   {
     question: "How soon can you fund the project?",
@@ -35,11 +35,11 @@ export default function AgentsFAQ() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           {/* Left Column - Header & CTA */}
           <div>
-            <h2 className="text-display-md text-neutral-black mb-6">
+            <h2 className="text-display-lg text-neutral-black mb-6">
               We&apos;ve <span className="text-primary-blue">got answers</span>.
             </h2>
 
-            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
               Read about some of our most frequent questions. If you can&apos;t find the
               answer you&apos;re looking for here, feel free to send us a message or a mail.
             </p>
@@ -54,19 +54,17 @@ export default function AgentsFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-sm border border-overlay-light"
+                className="bg-white rounded-2xl p-6 border border-overlay-light flex flex-col gap-2"
               >
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1">
-                    <h3 className="text-heading-sm text-neutral-black mb-3 leading-tight">
-                      {item.question}
-                    </h3>
-                    <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
-                      {item.answer}
-                    </p>
-                  </div>
-                  <Minus className="w-5 h-5 text-neutral-gray-700 shrink-0 mt-1" />
+                <div className="flex items-center gap-2">
+                  <h3 className="text-body-md font-medium text-neutral-black flex-1">
+                    {item.question}
+                  </h3>
+                  <Minus className="w-6 h-6 text-neutral-gray-700 shrink-0" strokeWidth={1} />
                 </div>
+                <p className="text-faq-answer">
+                  {item.answer}
+                </p>
               </div>
             ))}
           </div>

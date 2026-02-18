@@ -87,9 +87,12 @@ const loanProducts: LoanProduct[] = [
  */
 function LoanProductCard({ product }: { product: LoanProduct }) {
   return (
-    <Card padding="none" className="overflow-hidden bg-card-bg border border-overlay-light border-t-0 rounded-2xl">
+    <Card
+      padding="none"
+      className="overflow-hidden bg-card-bg border border-overlay-light border-t-0 rounded-2xl"
+    >
       {/* Product Image */}
-      <div className="relative w-full h-70">
+      <div className="relative w-full h-64">
         <Image
           src={product.image}
           alt={product.title}
@@ -99,29 +102,40 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
       </div>
 
       {/* Card Content */}
-      <div className="p-6">
+      <div className="flex flex-col p-8 gap-2 md:h-[374px]">
         {/* Product Title */}
-        <h3 className="text-heading-md font-medium text-neutral-black mb-3">
-          {product.title}
-        </h3>
+        <h3 className="text-display-sm text-neutral-black">{product.title}</h3>
 
         {/* Description */}
-        <p className="text-body-md text-neutral-gray-700 leading-normal mb-6">
+        <p className="text-body-base text-neutral-gray-700 mt-2">
           {product.description}
         </p>
 
         {/* Feature List: checkmark icon + text */}
-        <ul className="flex flex-col gap-1 mb-6">
+        <ul className="flex flex-col gap-1 mt-2">
           {product.features.map((feature, index) => (
-            <li key={index} className="flex items-start gap-2">
-              <Check className="w-5 h-5 text-primary-blue shrink-0 mt-0.5" />
-              <span className="text-body-md text-neutral-black">{feature}</span>
+            <li key={index} className="flex items-center gap-2">
+              <Check
+                className="w-6 h-6 text-primary-blue shrink-0"
+                strokeWidth={2}
+              />
+              <span className="text-body-base text-neutral-gray-700">
+                {feature}
+              </span>
             </li>
           ))}
         </ul>
 
+        {/* Spacer */}
+        <div className="flex-1" />
+
         {/* CTA Link */}
-        <CTALink href={product.href} className="font-semibold text-primary-dark-blue gap-1">Learn more</CTALink>
+        <CTALink
+          href={product.href}
+          className="gap-1"
+        >
+          Learn more
+        </CTALink>
       </div>
     </Card>
   );
@@ -138,21 +152,27 @@ export default function LoanProductsSection() {
     <Section paddingY="lg">
       <Container>
         {/* Section Header */}
-        <div className="mb-8 lg:mb-16">
+        <div className="mb-8">
           <SectionHeader
             eyebrow="OUR SOLUTIONS"
             heading="The right loan for the right strategy."
-            highlightWords={['right loan', 'right strategy']}
+            highlightWords={["right loan", "right strategy"]}
           />
 
           {/* Description + CTA Button */}
-          <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mt-6 gap-6">
-            <p className="text-body-md text-neutral-gray-700 leading-normal max-w-200">
-              Whether you&apos;re flipping homes, building from the ground up, or
-              bridging to your next opportunity, we provide flexible financing
-              tailored to real estate investors and developers.
+          <div className="flex flex-col lg:flex-row lg:justify-between lg:items-end mt-6 gap-6">
+            <p className="text-body-md text-neutral-gray-700 leading-normal max-w-3xl">
+              Whether you are executing multiple fix-and-flip projects, managing
+              infill developments, or growing a rental portfolio for long-term
+              wealth, Flatiron has the answer. We provide specialized loan
+              programs designed specifically to help you achieve your investment
+              targets.
             </p>
-            <Button variant="primary" size="md" className="uppercase whitespace-nowrap">
+            <Button
+              variant="primary"
+              size="md"
+              className="uppercase whitespace-nowrap"
+            >
               BOOK A CALL
             </Button>
           </div>
