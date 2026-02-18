@@ -107,7 +107,7 @@ function PropertyCard({ property }: { property: Property }) {
       {/* CTA */}
       <a
         href="#"
-        className="inline-flex items-center gap-1 text-base font-semibold tracking-[-0.02em] text-primary-dark-blue"
+        className="inline-flex items-center gap-1 text-base font-semibold tracking-[-0.02em] text-primary-blue"
       >
         VIEW DETAILS
         <ChevronRight className="w-4 h-4" />

@@ -132,7 +132,7 @@ function LoanProductCard({ product }: { product: LoanProduct }) {
         {/* CTA Link */}
         <CTALink
           href={product.href}
-          className="font-semibold text-primary-dark-blue gap-1"
+          className="gap-1"
         >
           Learn more
         </CTALink>

@@ -11,6 +11,7 @@ interface StatsGridProps {
   alignment?: "left" | "center";
   valueSize?: "xl" | "md";
   labelStyle?: "display" | "body";
+  labelClassName?: string;
   className?: string;
 }
 
@@ -26,6 +27,7 @@ const StatsGrid: React.FC<StatsGridProps> = ({
   alignment = "left",
   valueSize = "xl",
   labelStyle = "display",
+  labelClassName = "",
   className = "",
 }) => {
   const gridColsClass = {
@@ -59,7 +61,7 @@ const StatsGrid: React.FC<StatsGridProps> = ({
           </div>
           {/* Supporting label in black */}
           <div
-            className={`${labelStyle === "body" ? "text-body-lg" : labelSizeClass} text-neutral-gray-900 mt-2`}
+            className={`${labelClassName || (labelStyle === "body" ? "text-body-lg" : labelSizeClass)} text-neutral-gray-900 mt-2`}
           >
             {stat.label}
           </div>

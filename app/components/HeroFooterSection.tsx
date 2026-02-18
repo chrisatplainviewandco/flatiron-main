@@ -15,7 +15,7 @@ interface HeroFooterSectionProps {
 export default function HeroFooterSection({
   title = "We are the fastest lender in real estate.",
   subtitle = "With 25 years in the industry, we will grow your real estate business. Get an immediate response today.",
-  subtitleSize = "text-body-md",
+  subtitleSize = "text-body-base",
   ctaText,
   ctaHref = "/contact",
   ctaClassName = "",

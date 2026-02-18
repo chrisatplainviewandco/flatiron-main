@@ -1,7 +1,7 @@
 /**
  * Decorative accent element with optional eyebrow text
  * - Small blue pill used for visual separation and emphasis
- * - Primary brand color (#0066FF)
+ * - Primary brand color (#0050e6 via bg-primary-blue)
  * - Dimensions: 48px wide × 8px tall
  * - Optional eyebrow text (12px, semibold, uppercase, tracking-wide)
  */
