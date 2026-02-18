@@ -1,8 +1,8 @@
 import Image from "next/image";
-import { ChevronRight } from "lucide-react";
 import AccentPill from "@/app/components/AccentPill";
 import Section from "@/app/components/shared/Section";
 import Container from "@/app/components/shared/Container";
+import CTALink from "@/app/components/shared/CTALink";
 
 const caseStudies = [
   {
@@ -26,9 +26,10 @@ export default function FixFlipsCaseStudies() {
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-lg text-primary-blue mb-8">
-          <span className="font-medium">Real results</span> for the{" "}
-          <span className="font-medium">real world</span>.
+        <h2 className="text-display-lg mb-8">
+          <span className="font-medium  text-primary-blue">Real results</span>{" "}
+          for the{" "}
+          <span className="font-medium  text-primary-blue">real world</span>.
         </h2>
 
         {/* Cards Grid */}
@@ -36,10 +37,10 @@ export default function FixFlipsCaseStudies() {
           {caseStudies.map((study, index) => (
             <div
               key={index}
-              className="rounded-xl overflow-hidden hover:shadow-md transition-shadow"
+              className="rounded-xl overflow-hidden hover:shadow-md transition-shadow flex flex-col"
             >
               {/* Image */}
-              <div className="relative w-full aspect-[16/9]">
+              <div className="relative w-full aspect-[12/5]">
                 <Image
                   src={study.image}
                   alt={study.title}
@@ -49,39 +50,35 @@ export default function FixFlipsCaseStudies() {
               </div>
 
               {/* Content */}
-              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-2xl">
-                <h3 className="text-heading-lg font-medium text-neutral-black mb-6">
+              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-xl flex-1 flex flex-col">
+                <h3 className="text-display-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
                 {/* Challenge/Result Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-4 mb-6">
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
                       Challenge
                     </p>
-                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.challenge}
                     </p>
                   </div>
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
-                    <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
+                    <p className="text-base font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
                       {study.result}
                     </p>
                   </div>
                 </div>
 
                 {/* Learn More Link */}
-                <a
-                  href="#"
-                  className="inline-flex items-center gap-1 text-primary-blue text-body-md font-semibold hover:underline"
-                >
-                  Learn more
-                  <ChevronRight className="w-4 h-4" />
-                </a>
+                <div className="mt-auto">
+                  <CTALink href="#">Learn more</CTALink>
+                </div>
               </div>
             </div>
           ))}

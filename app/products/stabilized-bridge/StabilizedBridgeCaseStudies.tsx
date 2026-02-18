@@ -1,15 +1,15 @@
 import Image from "next/image";
-import { ChevronRight } from "lucide-react";
 import AccentPill from "@/app/components/AccentPill";
 import Section from "@/app/components/shared/Section";
 import Container from "@/app/components/shared/Container";
+import CTALink from "@/app/components/shared/CTALink";
 
 const caseStudies = [
   {
     image: "/images/case-study-brooklyn-rowhome.jpg",
     title: 'Atlanta, GA (The "Seasoning" Cash-Out)',
     scenario:
-      "Investor bought a foreclosure for cash. Needed liquidity immediately.",
+      "Investor bought a foreclosure for cash. Needed liquidity immediately. Investor bought a foreclosure for cash. Needed liquidity immediately.",
     result: "75% LTV Cash-Out funded in 10 days. No seasoning period required.",
   },
   {
@@ -37,10 +37,10 @@ export default function StabilizedBridgeCaseStudies() {
           {caseStudies.map((study, index) => (
             <div
               key={index}
-              className="rounded-2xl overflow-hidden hover:shadow-md transition-shadow"
+              className="rounded-xl overflow-hidden hover:shadow-md transition-shadow flex flex-col"
             >
               {/* Image */}
-              <div className="relative w-full aspect-[16/9]">
+              <div className="relative w-full aspect-[12/5]">
                 <Image
                   src={study.image}
                   alt={study.title}
@@ -50,13 +50,13 @@ export default function StabilizedBridgeCaseStudies() {
               </div>
 
               {/* Content */}
-              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-2xl">
+              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-xl flex-1 flex flex-col">
                 <h3 className="text-display-sm font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
                 {/* Scenario/Result Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-4 mb-6">
                   <div>
                     <p className="text-sm font-medium text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
                       Scenario
@@ -76,13 +76,9 @@ export default function StabilizedBridgeCaseStudies() {
                 </div>
 
                 {/* Learn More Link */}
-                <a
-                  href="#"
-                  className="inline-flex items-center gap-1 text-primary-blue text-base font-semibold hover:underline"
-                >
-                  Learn more
-                  <ChevronRight className="w-4 h-4" />
-                </a>
+                <div className="mt-auto">
+                  <CTALink href="#">Learn more</CTALink>
+                </div>
               </div>
             </div>
           ))}

@@ -2,6 +2,7 @@
 
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
 import Button from "@/app/components/shared/Button";
+import GradientOverlay from "@/app/components/shared/GradientOverlay";
 
 export default function FixFlipsHero() {
   const videoRef = useVideoAutoplay();
@@ -19,19 +20,13 @@ export default function FixFlipsHero() {
       </video>
 
       {/* Gradient Overlay */}
-      <div
-        className="absolute top-0 left-0 w-full h-full"
-        style={{
-          background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, #000000 100%)",
-        }}
-        aria-hidden="true"
-      />
+      <GradientOverlay />
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
-          <p className="text-lg font-medium text-white leading-normal tracking-[-0.02em] mb-6">
+          <p className="text-body-lg font-medium text-white mb-6">
             Fix & Flips
           </p>
 

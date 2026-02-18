@@ -58,7 +58,7 @@ export default function StabilizedBridgeProcessSteps() {
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-heading-md text-neutral-black leading-tight mb-1">
+                    <h3 className="text-display-sm font-medium text-neutral-black leading-[120%] tracking-[-0.02em] mb-1">
                       {step.title}
                     </h3>
                     <p className="text-base font-normal leading-normal tracking-[-0.02em] text-neutral-gray-700">

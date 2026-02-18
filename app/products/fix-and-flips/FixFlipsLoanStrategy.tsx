@@ -90,7 +90,7 @@ export default function FixFlipsLoanStrategy() {
               </div>
 
               {/* Right - Image */}
-              <div className="relative w-full aspect-[608/263] rounded-xl overflow-hidden">
+              <div className="relative w-full aspect-[7/3] rounded-xl overflow-hidden">
                 <Image
                   src="/images/fix-flips-construction.jpg"
                   alt="House under construction"

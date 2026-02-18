@@ -49,7 +49,6 @@ export default function FixFlipsPage() {
       <HeroFooterSection
         title="Ready to work?"
         subtitle="Upload your deal details now. You'll have an answer by end-of-day."
-        subtitleSize="text-base"
         ctaText="BOOK A CALL"
       />
       <Footer />

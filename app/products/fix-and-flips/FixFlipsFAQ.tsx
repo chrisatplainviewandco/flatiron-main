@@ -64,7 +64,7 @@ export default function FixFlipsFAQ() {
                     <h3 className="text-body-md font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
-                    <p className="text-xs font-normal leading-normal text-neutral-gray-700 [font-family:var(--font-hero-subtitle)]">
+                    <p className="text-faq-answer">
                       {item.answer}
                     </p>
                   </div>

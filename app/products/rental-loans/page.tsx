@@ -49,9 +49,7 @@ export default function RentalLoansPage() {
       <HeroFooterSection
         title="How much equity can you pull out today?"
         subtitle="Get a free rental analysis in minutes."
-        subtitleSize="text-base"
         ctaText="BOOK A CALL"
-        ctaClassName="text-base"
       />
       <Footer />
     </>

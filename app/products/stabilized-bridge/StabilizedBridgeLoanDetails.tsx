@@ -59,10 +59,10 @@ export default function StabilizedBridgeLoanDetails() {
                   key={index}
                   className="border-l-4 border-primary-blue pl-4"
                 >
-                  <p className="text-sm font-medium leading-normal uppercase tracking-wide text-primary-blue mb-1">
+                  <p className="text-sm font-medium leading-normal text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-display-lg font-medium text-neutral-black">
+                  <p className="text-display-lg font-medium text-neutral-black leading-[120%] tracking-[-0.02em]">
                     {stat.value}
                   </p>
                   {stat.subtext && (

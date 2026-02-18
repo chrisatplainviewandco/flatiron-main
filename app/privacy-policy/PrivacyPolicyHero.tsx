@@ -1,6 +1,7 @@
 "use client";
 
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
+import GradientOverlay from "@/app/components/shared/GradientOverlay";
 
 export default function PrivacyPolicyHero() {
   const videoRef = useVideoAutoplay();
@@ -19,13 +20,7 @@ export default function PrivacyPolicyHero() {
       </video>
 
       {/* Dark Overlay */}
-      <div
-        className="absolute inset-0"
-        style={{
-          background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, #000000 100%)",
-        }}
-        aria-hidden="true"
-      />
+      <GradientOverlay />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col justify-center items-center py-28 md:py-36 lg:py-44">

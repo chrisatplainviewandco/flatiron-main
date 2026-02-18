@@ -92,7 +92,7 @@ export default function RentalLoansLoanStrategy() {
               </div>
 
               {/* Right - Image */}
-              <div className="relative w-full aspect-[608/263] rounded-xl overflow-hidden">
+              <div className="relative w-full aspect-[7/3] rounded-xl overflow-hidden">
                 <Image
                   src="/images/loan-construction.jpg"
                   alt="House under construction"

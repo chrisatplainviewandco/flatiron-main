@@ -65,11 +65,11 @@ export default function StabilizedBridgeFAQ() {
                     <h3 className="text-body-md font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
-                    <p className="text-xs font-normal leading-normal text-neutral-gray-700 [font-family:var(--font-hero-subtitle)]">
+                    <p className="text-faq-answer">
                       {item.answer}
                     </p>
                   </div>
-                  <Minus className="w-6 h-6 text-neutral-gray-600 shrink-0 mt-1" />
+                  <Minus className="w-6 h-6 text-neutral-gray-700 shrink-0 mt-1" />
                 </div>
               </div>
             ))}

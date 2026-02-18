@@ -62,7 +62,7 @@ export default function RentalLoansLoanDetails() {
                   <p className="text-sm font-medium leading-normal text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-display-lg font-medium text-neutral-black">
+                  <p className="text-display-lg font-medium text-neutral-black leading-[120%] tracking-[-0.02em]">
                     {stat.value}
                   </p>
                   {stat.subtext && (
