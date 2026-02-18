@@ -35,7 +35,7 @@ export default function InvestorsFAQ() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
           {/* Left Column - Header & CTA */}
           <div>
-            <h2 className="text-display-md text-neutral-black mb-6">
+            <h2 className="text-display-lg text-neutral-black mb-6">
               We&apos;ve <span className="text-primary-blue">got answers</span>.
             </h2>
 

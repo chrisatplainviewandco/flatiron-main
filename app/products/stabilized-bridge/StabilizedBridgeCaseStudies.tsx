@@ -28,7 +28,7 @@ export default function StabilizedBridgeCaseStudies() {
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-md text-neutral-gray-900 mb-8">
+        <h2 className="text-display-lg text-neutral-gray-900 mb-8">
           Deals we&apos;ve bridged.
         </h2>
 

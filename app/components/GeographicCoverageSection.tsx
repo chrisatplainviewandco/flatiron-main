@@ -11,7 +11,7 @@ export default function GeographicCoverageSection() {
           <AccentPill eyebrow="OUR REACH" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-0 items-start">
             <div>
-              <h2 className="text-display-md">
+              <h2 className="text-display-lg">
                 Nationwide <span className="text-primary-blue">reach.</span>
                 <br />
                 Local <span className="text-primary-blue">expertise.</span>

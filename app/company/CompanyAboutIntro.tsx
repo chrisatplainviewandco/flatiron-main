@@ -6,7 +6,7 @@ export default function CompanyAboutIntro() {
     <Section paddingY="lg">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
-          <h2 className="text-display-md text-neutral-black">
+          <h2 className="text-display-lg text-neutral-black">
             <span className="text-primary-blue">Your partner</span> in private
             lending.
           </h2>

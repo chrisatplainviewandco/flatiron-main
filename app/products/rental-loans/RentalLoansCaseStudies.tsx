@@ -28,7 +28,7 @@ export default function RentalLoansCaseStudies() {
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-md mb-8">
+        <h2 className="text-display-lg mb-8">
           <span className="text-neutral-gray-900">Recently </span>
           <span className="text-primary-blue">stabilized.</span>
         </h2>

@@ -63,7 +63,7 @@ export default function BrandStorySection() {
           <AccentPill eyebrow="OUR SOLUTIONS" />
           <div className="grid grid-cols-1 lg:grid-cols-2 items-end">
             <div>
-              <h2 className="text-display-md">
+              <h2 className="text-display-lg">
                 Flatiron is the{" "}
                 <span className="text-primary-blue">future of lending.</span>
               </h2>

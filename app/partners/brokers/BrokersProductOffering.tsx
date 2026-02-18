@@ -118,7 +118,7 @@ export default function BrokersProductOffering() {
         {/* Header */}
         <AccentPill eyebrow="BY THE NUMBERS" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
+        <h2 className="text-display-lg text-neutral-black mb-8">
           <span className="text-primary-blue">Expand</span> your product
           offering.
         </h2>
@@ -173,7 +173,7 @@ export default function BrokersProductOffering() {
                       <p className="text-sm font-medium text-primary-blue">
                         {spec.label}
                       </p>
-                      <p className="text-display-md text-neutral-black">
+                      <p className="text-display-lg text-neutral-black">
                         {spec.value}
                       </p>
                     </div>

@@ -36,7 +36,7 @@ export default function StabilizedBridgeHero() {
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-lg text-white mb-6">
+          <h1 className="text-display-2xl text-white mb-6">
             Secure the asset. Stabilize. Exit.
           </h1>
 

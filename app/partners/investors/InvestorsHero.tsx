@@ -28,7 +28,7 @@ export default function InvestorsHero() {
           {/* Heading group */}
           <div className="flex flex-col items-center gap-4">
             <p className="text-body-lg font-medium text-white">FOR INVESTORS</p>
-            <h1 className="text-display-lg text-white max-w-270 text-center">
+            <h1 className="text-display-2xl text-white max-w-270 text-center">
               Scale your portfolio. Fast.
             </h1>
             <p className="text-body-xl text-white max-w-3xl text-center">

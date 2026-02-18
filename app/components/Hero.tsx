@@ -25,7 +25,7 @@ export default function Hero() {
           <div className="flex flex-col gap-6 lg:gap-12">
             {/* Heading group */}
             <div className="flex flex-col gap-4 lg:gap-6">
-              <h1 className="text-display-xl leading-tight lg:leading-none text-white max-w-[928px]">
+              <h1 className="text-display-3xl leading-tight lg:leading-none text-white max-w-[928px]">
                 Move Fast.
                 <br />
                 Build Faster.

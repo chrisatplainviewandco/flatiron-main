@@ -11,7 +11,7 @@ export default function CompanyWhatWeDo() {
           <div>
             <AccentPill eyebrow="WHAT WE DO" />
 
-            <h2 className="text-display-md text-neutral-black mb-6">
+            <h2 className="text-display-lg text-neutral-black mb-6">
               Speed, scale, and{" "}
               <span className="text-primary-blue">certainty of capital.</span>
             </h2>

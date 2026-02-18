@@ -40,7 +40,7 @@ export default function HeroFooterSection({
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center px-20 text-center">
-        <h2 className="text-64 text-white mb-6">{title}</h2>
+        <h2 className="text-display-xl text-white mb-6">{title}</h2>
         <p
           className={`${subtitleSize} font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl`}
         >

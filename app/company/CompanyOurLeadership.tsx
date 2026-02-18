@@ -37,7 +37,7 @@ export default function CompanyOurLeadership() {
         {/* Top: Eyebrow + Headline + Description */}
         <div className="flex flex-col gap-8 mb-12 lg:mb-8">
           <AccentPill eyebrow="OUR LEADERSHIP" />
-          <h2 className="text-display-md text-neutral-black">
+          <h2 className="text-display-lg text-neutral-black">
             Experience that{" "}
             <span className="text-primary-blue">executes</span>.
           </h2>

@@ -36,7 +36,7 @@ export default function FixFlipsFAQ() {
           {/* Left Column - Header & CTA */}
           <div>
             {/* Headline */}
-            <h2 className="text-display-md text-neutral-black mb-6">
+            <h2 className="text-display-lg text-neutral-black mb-6">
               We&apos;ve got answers.
             </h2>
 

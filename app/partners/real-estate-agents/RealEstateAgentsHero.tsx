@@ -28,7 +28,7 @@ export default function RealEstateAgentsHero() {
           {/* Heading group */}
           <div className="flex flex-col items-center gap-4">
             <p className="text-body-lg font-medium text-white">FOR AGENTS</p>
-            <h1 className="text-display-lg text-white max-w-[1080px] text-center">
+            <h1 className="text-display-2xl text-white max-w-[1080px] text-center">
               Make your buyer&apos;s offer
               <br />
               indestructible.

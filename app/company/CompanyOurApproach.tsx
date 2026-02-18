@@ -38,7 +38,7 @@ export default function CompanyOurApproach() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-4 mb-12 lg:mb-8">
           <div>
             <AccentPill eyebrow="OUR APPROACH" />
-            <h2 className="text-display-md text-neutral-black">
+            <h2 className="text-display-lg text-neutral-black">
               A{" "}
               <span className="text-primary-blue">disciplined, risk-first</span>{" "}
               investment framework.

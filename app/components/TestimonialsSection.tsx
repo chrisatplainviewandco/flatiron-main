@@ -128,7 +128,7 @@ export default function TestimonialsSection() {
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
-        <h2 className="text-display-md text-neutral-black mb-6">
+        <h2 className="text-display-lg text-neutral-black mb-6">
           What our{" "}
           <span className="text-primary-blue">clients are saying.</span>
         </h2>

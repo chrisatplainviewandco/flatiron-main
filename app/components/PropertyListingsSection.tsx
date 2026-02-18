@@ -136,7 +136,7 @@ export default function PropertyListingsSection() {
         <AccentPill eyebrow="RECENTLY FUNDED" />
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 lg:gap-8">
           <div className="max-w-6xl">
-            <h2 className="text-display-md mb-4">
+            <h2 className="text-display-lg mb-4">
               Proven successes,{" "}
               <span className="text-primary-blue">time and time again.</span>
             </h2>

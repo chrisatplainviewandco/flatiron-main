@@ -34,7 +34,7 @@ export default function BrokersProcessSteps() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
-            <h2 className="text-display-md text-neutral-black mb-4">
+            <h2 className="text-display-lg text-neutral-black mb-4">
               <span className="text-primary-blue">Speed</span> to commission.
             </h2>
 

@@ -26,7 +26,7 @@ export default function FixFlipsCaseStudies() {
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-md text-primary-blue mb-8">
+        <h2 className="text-display-lg text-primary-blue mb-8">
           <span className="font-medium">Real results</span> for the{" "}
           <span className="font-medium">real world</span>.
         </h2>

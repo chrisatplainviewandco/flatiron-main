@@ -10,7 +10,7 @@ export default function CompanyOurTechnology() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-4 mb-12 lg:mb-8">
           <div>
             <AccentPill eyebrow="OUR TECHNOLOGY" />
-            <h2 className="text-display-md text-neutral-black">
+            <h2 className="text-display-lg text-neutral-black">
               <span className="text-primary-blue">
                 Intelligent infrastructure
               </span>{" "}

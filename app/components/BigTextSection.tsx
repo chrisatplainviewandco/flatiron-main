@@ -12,7 +12,7 @@ export default function BigTextSection() {
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column - Headline: Large, bold statement with blue accent */}
-          <h2 className="text-display-md text-neutral-black">
+          <h2 className="text-display-lg text-neutral-black">
             Flatiron is the{" "}
             <span className="text-primary-blue">
               fastest, most active private lender

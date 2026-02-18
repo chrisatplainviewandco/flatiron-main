@@ -62,7 +62,7 @@ export default function StabilizedBridgeLoanDetails() {
                   <p className="text-sm font-medium leading-normal uppercase tracking-wide text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-display-md font-medium text-neutral-black">
+                  <p className="text-display-lg font-medium text-neutral-black">
                     {stat.value}
                   </p>
                   {stat.subtext && (

@@ -28,7 +28,7 @@ export default function BrokersHero() {
           {/* Heading group */}
           <div className="flex flex-col items-center gap-4">
             <p className="text-body-lg font-medium text-white">FOR BROKERS</p>
-            <h1 className="text-display-lg text-white max-w-[1080px] text-center">
+            <h1 className="text-display-2xl text-white max-w-[1080px] text-center">
               Your client. Your commission.
               <br />
               Our capital.

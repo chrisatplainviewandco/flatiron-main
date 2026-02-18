@@ -16,7 +16,7 @@ export default function BrokersWhyUs() {
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-stretch">
           {/* Left Column - Text */}
           <div className="flex-1 flex flex-col gap-4">
-            <h2 className="text-display-md text-neutral-black">
+            <h2 className="text-display-lg text-neutral-black">
               You find the deal.{" "}
               <span className="text-primary-blue">
                 We get it across the finish line.

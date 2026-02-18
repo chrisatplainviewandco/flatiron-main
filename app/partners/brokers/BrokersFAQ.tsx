@@ -36,7 +36,7 @@ export default function BrokersFAQ() {
           {/* Left Column - Header & CTA */}
           <div>
             {/* Headline */}
-            <h2 className="text-display-md text-neutral-black mb-6">
+            <h2 className="text-display-lg text-neutral-black mb-6">
               We&apos;ve <span className="text-primary-blue">got answers</span>.
             </h2>
 

@@ -44,7 +44,7 @@ export default function RentalLoansLoanStrategy() {
         {/* Header */}
         <AccentPill eyebrow="The Process" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
+        <h2 className="text-display-lg text-neutral-black mb-8">
           The <span className="font-medium text-primary-blue">right loan</span>{" "}
           for the{" "}
           <span className="font-medium text-primary-blue">right strategy</span>.

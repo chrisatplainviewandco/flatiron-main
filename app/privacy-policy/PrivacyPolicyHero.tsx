@@ -29,7 +29,7 @@ export default function PrivacyPolicyHero() {
 
       {/* Content */}
       <div className="relative z-10 flex flex-col justify-center items-center py-28 md:py-36 lg:py-44">
-        <h1 className="text-display-lg text-white">Privacy Policy</h1>
+        <h1 className="text-display-2xl text-white">Privacy Policy</h1>
       </div>
     </section>
   );

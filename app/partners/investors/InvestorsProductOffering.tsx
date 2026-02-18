@@ -21,7 +21,7 @@ export default function InvestorsProductOffering() {
       <Container>
         <AccentPill eyebrow="THE TOOLKIT" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
+        <h2 className="text-display-lg text-neutral-black mb-8">
           Your &quot;pocket&quot;{" "}
           <span className="text-primary-blue">financing options.</span>
         </h2>
