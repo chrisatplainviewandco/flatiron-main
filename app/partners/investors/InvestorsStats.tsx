@@ -18,6 +18,7 @@ export default function InvestorsStats() {
           columns={4}
           alignment="center"
           valueSize="md"
+          labelStyle="body"
         />
       </Container>
     </Section>
