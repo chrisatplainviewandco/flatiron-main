@@ -21,14 +21,14 @@ const caseStudies = [
 
 export default function FixFlipsCaseStudies() {
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         {/* Header */}
         <AccentPill eyebrow="Case Studies" />
 
-        <h2 className="text-display-md text-neutral-black mb-8">
-          <span className="font-medium text-primary-blue">Real results</span> for
-          the <span className="font-medium text-primary-blue">real world</span>.
+        <h2 className="text-display-md text-primary-blue mb-8">
+          <span className="font-medium">Real results</span> for the{" "}
+          <span className="font-medium">real world</span>.
         </h2>
 
         {/* Cards Grid */}
@@ -36,7 +36,7 @@ export default function FixFlipsCaseStudies() {
           {caseStudies.map((study, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+              className="rounded-xl overflow-hidden hover:shadow-md transition-shadow"
             >
               {/* Image */}
               <div className="relative w-full aspect-[16/9]">
@@ -49,15 +49,15 @@ export default function FixFlipsCaseStudies() {
               </div>
 
               {/* Content */}
-              <div className="p-4 lg:p-8">
-                <h3 className="text-display-sm font-medium text-neutral-black mb-6">
+              <div className="p-4 lg:p-8 bg-card-bg border-r border-b border-l border-overlay-light rounded-b-2xl">
+                <h3 className="text-heading-lg font-medium text-neutral-black mb-6">
                   {study.title}
                 </h3>
 
                 {/* Challenge/Result Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-8 mb-6">
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium uppercase text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
                       Challenge
                     </p>
                     <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
@@ -65,7 +65,7 @@ export default function FixFlipsCaseStudies() {
                     </p>
                   </div>
                   <div>
-                    <p className="text-sm font-medium uppercase text-neutral-gray-600 tracking-normal leading-[150%] mb-2">
+                    <p className="text-sm font-medium uppercase text-neutral-gray-700 tracking-normal leading-[150%] mb-2">
                       Result
                     </p>
                     <p className="text-body-md font-normal text-neutral-gray-700 leading-[150%] tracking-[-0.02em]">
@@ -77,7 +77,7 @@ export default function FixFlipsCaseStudies() {
                 {/* Learn More Link */}
                 <a
                   href="#"
-                  className="inline-flex items-center gap-1 text-primary-blue text-body-md font-medium hover:underline"
+                  className="inline-flex items-center gap-1 text-primary-blue text-body-md font-semibold hover:underline"
                 >
                   Learn more
                   <ChevronRight className="w-4 h-4" />

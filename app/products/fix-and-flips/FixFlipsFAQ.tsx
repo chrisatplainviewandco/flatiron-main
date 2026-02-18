@@ -29,7 +29,7 @@ const faqItems = [
 
 export default function FixFlipsFAQ() {
   return (
-    <Section paddingY="lg">
+    <Section paddingY="none" className="py-12 lg:py-24">
       <Container>
         <AccentPill eyebrow="FREQUENTLY ASKED QUESTIONS" />
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
@@ -42,8 +42,8 @@ export default function FixFlipsFAQ() {
 
             {/* Description */}
             <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
-              Have questions about our Fix & Flip loans? We&apos;re here to help you
-              understand the process and get you started quickly.
+              Have questions about our Fix & Flip loans? We&apos;re here to help
+              you understand the process and get you started quickly.
             </p>
 
             {/* CTA Button */}
@@ -57,18 +57,18 @@ export default function FixFlipsFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-sm border border-overlay-light"
+                className="bg-white rounded-2xl p-6 border border-overlay-light"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">
-                    <h3 className="text-heading-sm text-neutral-black mb-3 leading-tight">
+                    <h3 className="text-body-md font-medium text-neutral-black mb-3 leading-tight">
                       {item.question}
                     </h3>
-                    <p className="text-body-md text-neutral-gray-700 leading-normal tracking-[-0.02em]">
+                    <p className="text-xs font-normal leading-normal text-neutral-gray-700 [font-family:var(--font-hero-subtitle)]">
                       {item.answer}
                     </p>
                   </div>
-                  <Minus className="w-5 h-5 text-neutral-gray-600 shrink-0 mt-1" />
+                  <Minus className="w-6 h-6 text-neutral-gray-700 shrink-0 mt-1" />
                 </div>
               </div>
             ))}
