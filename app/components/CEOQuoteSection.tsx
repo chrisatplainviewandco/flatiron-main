@@ -8,9 +8,9 @@ export default function CEOQuoteSection() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-center">
           {/* Left - CEO Photo */}
-          <div>
+          <div className="flex-1">
             <img
               src="/images/home-robert.png"
               alt="Robert J. Talas, Co-founder & CEO"
@@ -19,7 +19,7 @@ export default function CEOQuoteSection() {
           </div>
 
           {/* Right - Quote Content */}
-          <div>
+          <div className="w-full lg:w-[575px] lg:shrink-0">
             <AccentPill eyebrow="FROM OUR FOUNDER" />
 
             <blockquote className="text-heading-lg mb-8">

@@ -3,7 +3,7 @@
 import AccentPill from "./AccentPill";
 import Section from "./shared/Section";
 import Container from "./shared/Container";
-import { useVideoAutoplay } from '../hooks/useVideoAutoplay';
+import { useVideoAutoplay } from "../hooks/useVideoAutoplay";
 
 interface ValueProp {
   title: string;
@@ -15,12 +15,12 @@ const valueProps: ValueProp[] = [
   {
     title: "Same-Day Term Sheets",
     description: "Submit a deal at 9 AM, get terms by 5 PM.",
-    video: "/videos/value-prop-1.mp4",
+    video: "/videos/value-prop-2.mp4",
   },
   {
     title: "Direct Access",
     description: "Speak directly to decision-makers, not a call center.",
-    video: "/videos/value-prop-2.mp4",
+    video: "/videos/value-prop-1.mp4",
   },
   {
     title: "Nationwide Reach",
@@ -33,16 +33,14 @@ function ValuePropCard({ prop }: { prop: ValueProp }) {
   const videoRef = useVideoAutoplay();
 
   return (
-    <div className="flex flex-col h-full gap-8">
-      <div className="flex-grow">
-        <h3 className="text-heading-md font-medium text-neutral-black mb-2">
-          {prop.title}
-        </h3>
-        <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+    <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-2">
+        <h3 className="text-display-sm text-neutral-black">{prop.title}</h3>
+        <p className="text-body-base text-neutral-gray-700">
           {prop.description}
         </p>
       </div>
-      <div className="relative w-full aspect-[4/3] overflow-hidden rounded-xl">
+      <div className="relative w-full h-64 overflow-hidden rounded-2xl">
         <video
           ref={videoRef}
           src={prop.video}
@@ -61,9 +59,9 @@ export default function BrandStorySection() {
     <Section paddingY="lg" background="gray">
       <Container>
         {/* Section Header - 2 Column */}
-        <div className="mb-8 lg:mb-16">
+        <div className="mb-8">
           <AccentPill eyebrow="OUR SOLUTIONS" />
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 items-end">
             <div>
               <h2 className="text-display-md">
                 Flatiron is the{" "}
