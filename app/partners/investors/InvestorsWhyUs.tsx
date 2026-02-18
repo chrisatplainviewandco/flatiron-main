@@ -5,9 +5,9 @@ import Container from "@/app/components/shared/Container";
 
 export default function InvestorsWhyUs() {
   const benefits = [
-    "Nothing kills a flip faster than waiting for construction funds. We process draws in 48 hours so your crews keep working.",
-    "We don\u2019t care about your W-2. We care about the property\u2019s value and your track record.",
-    "The more you do with us, the better your terms get. We reward loyalty and volume.",
+    "Reliable Draws: Nothing kills a flip faster than waiting for construction funds. We process draws in 48 hours so your crews keep working.",
+    "Asset-Based Underwriting: We don\u2019t care about your W-2. We care about the property\u2019s value and your track record.",
+    "Relationship Pricing: The more you do with us, the better your terms get. We reward loyalty and volume.",
   ];
 
   return (

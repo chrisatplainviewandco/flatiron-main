@@ -5,9 +5,18 @@ import Container from "@/app/components/shared/Container";
 
 export default function BrokersWhyUs() {
   const benefits = [
-    "With 5-day closings and 24-hour term sheets, your clients will wonder how you pulled it off.",
-    "You introduce the deal; our dedicated account managers handle the underwriting, title, and appraisal coordination.",
-    'When the bank says "No" to your client\'s credit score or timeline, we say "Yes" to the asset.',
+    {
+      label: "We Make You Look Good",
+      text: "With 5-day closings and 24-hour term sheets, your clients will wonder how you pulled it off.",
+    },
+    {
+      label: "We Do The Heavy Lifting",
+      text: "You introduce the deal; our dedicated account managers handle the underwriting, title, and appraisal coordination.",
+    },
+    {
+      label: "We Fund Tough Deals",
+      text: 'When the bank says "No" to your client\'s credit score or timeline, we say "Yes" to the asset.',
+    },
   ];
 
   return (
@@ -34,7 +43,7 @@ export default function BrokersWhyUs() {
                 <li key={index} className="flex items-start gap-2">
                   <Check className="w-6 h-6 text-primary-blue shrink-0" strokeWidth={2} />
                   <p className="text-body-base text-neutral-gray-700">
-                    {benefit}
+                    {benefit.label}: {benefit.text}
                   </p>
                 </li>
               ))}

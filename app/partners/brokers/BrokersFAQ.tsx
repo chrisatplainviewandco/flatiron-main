@@ -41,7 +41,7 @@ export default function BrokersFAQ() {
             </h2>
 
             {/* Description */}
-            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
+            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
               Read about some of our most frequent questions. If you can&apos;t find the
               answer you&apos;re looking for here, feel free to send us a message or a mail.
             </p>
@@ -57,7 +57,7 @@ export default function BrokersFAQ() {
             {faqItems.map((item, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl p-6 border border-black/10 flex flex-col gap-2"
+                className="bg-white rounded-2xl p-6 border border-overlay-light flex flex-col gap-2"
               >
                 <div className="flex items-center gap-2">
                   <h3 className="text-body-md font-medium text-neutral-black flex-1">
