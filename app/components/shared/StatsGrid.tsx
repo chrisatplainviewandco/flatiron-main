@@ -43,8 +43,8 @@ const StatsGrid: React.FC<StatsGridProps> = ({
   }[valueSize];
 
   const labelSizeClass = {
-    xl: 'text-display-sm',
-    md: 'text-display-sm',
+    xl: 'text-body-lg',
+    md: 'text-body-lg',
   }[valueSize];
 
   return (
@@ -52,7 +52,7 @@ const StatsGrid: React.FC<StatsGridProps> = ({
       {stats.map((stat, index) => (
         <div key={index} className={alignmentClass}>
           {/* Large value in brand blue */}
-          <div className={`${valueSizeClass} font-normal text-primary-blue`}>
+          <div className={`${valueSizeClass} text-primary-blue`}>
             {stat.value}
           </div>
           {/* Supporting label in black */}

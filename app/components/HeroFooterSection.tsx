@@ -6,15 +6,19 @@ import Button from "./shared/Button";
 interface HeroFooterSectionProps {
   title?: string;
   subtitle?: string;
+  subtitleSize?: string;
   ctaText?: string;
   ctaHref?: string;
+  ctaClassName?: string;
 }
 
 export default function HeroFooterSection({
   title = "We are the fastest lender in real estate.",
   subtitle = "With 25 years in the industry, we will grow your real estate business. Get an immediate response today.",
+  subtitleSize = "text-body-md",
   ctaText,
   ctaHref = "/contact",
+  ctaClassName = "",
 }: HeroFooterSectionProps) {
   const videoRef = useVideoAutoplay();
 
@@ -39,12 +43,12 @@ export default function HeroFooterSection({
         <h2 className="text-64 text-white mb-6">
           {title}
         </h2>
-        <p className="text-body-md font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl">
+        <p className={`${subtitleSize} font-normal text-white leading-normal tracking-[-0.02em] max-w-3xl`}>
           {subtitle}
         </p>
         {ctaText && (
           <div className="mt-8">
-            <Button variant="primary" size="lg" href={ctaHref}>
+            <Button variant="primary" size="lg" href={ctaHref} className={ctaClassName}>
               {ctaText}
             </Button>
           </div>

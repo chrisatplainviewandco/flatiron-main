@@ -20,15 +20,16 @@ export default function PrivacyPolicyHero() {
 
       {/* Dark Overlay */}
       <div
-        className="absolute inset-0 bg-black/50"
+        className="absolute inset-0"
+        style={{
+          background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, #000000 100%)",
+        }}
         aria-hidden="true"
       />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col justify-center items-center py-28 md:py-36 lg:py-44">
-        <h1 className="text-display-lg text-white">
-          Privacy Policy
-        </h1>
+        <h1 className="text-display-lg text-white">Privacy Policy</h1>
       </div>
     </section>
   );
