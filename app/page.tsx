@@ -12,7 +12,7 @@ import GradientSection from "./components/GradientSection";
 import TestimonialsSection from "./components/TestimonialsSection";
 import CEOQuoteSection from "./components/CEOQuoteSection";
 import WhyFlatironSection from "./components/WhyFlatironSection";
-import EmailSubmissionSection from "./components/EmailSubmissionSection";
+import ContactFormSection from "./components/shared/ContactFormSection";
 import HeroFooterSection from "./components/HeroFooterSection";
 import Footer from "./components/Footer";
 
@@ -60,7 +60,7 @@ export default function Home() {
       {/* Value props + email capture */}
       <GradientSection>
         <WhyFlatironSection />
-        <EmailSubmissionSection />
+        <ContactFormSection />
       </GradientSection>
 
       {/* Footer hero + global footer */}
