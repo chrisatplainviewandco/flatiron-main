@@ -185,6 +185,14 @@
 }
 
 /* Body scale: ALL Inter */
+@utility text-body-2xl {
+  font-family: var(--font-body);
+  font-size: 1.5rem; /* 24px — Figma Body 2xl */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
 @utility text-body-xl {
   font-family: var(--font-body);
   font-size: 1.25rem; /* 20px */
@@ -324,6 +332,15 @@
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: 0;
+}
+
+@utility text-faq-answer {
+  font-family: var(--font-hero-subtitle);
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--color-neutral-gray-700);
 }
 
 body {
