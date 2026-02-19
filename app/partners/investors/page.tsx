@@ -5,10 +5,9 @@ import HeroFooterSection from "@/app/components/HeroFooterSection";
 import InvestorsHero from "./InvestorsHero";
 import InvestorsStats from "./InvestorsStats";
 import InvestorsWhyUs from "./InvestorsWhyUs";
-import InvestorsProductOffering from "./InvestorsProductOffering";
 import InvestorsProcessSteps from "./InvestorsProcessSteps";
 import InvestorsFAQ from "./InvestorsFAQ";
-import ContactFormSection from "@/app/components/shared/ContactFormSection";
+import InvestorsContactForm from "./InvestorsContactForm";
 
 export default function InvestorsPage() {
   return (
@@ -22,10 +21,6 @@ export default function InvestorsPage() {
       </GradientSection>
 
       <GradientSection>
-        <InvestorsProductOffering />
-      </GradientSection>
-
-      <GradientSection>
         <InvestorsProcessSteps />
       </GradientSection>
 
@@ -34,7 +29,7 @@ export default function InvestorsPage() {
       </GradientSection>
 
       <GradientSection>
-        <ContactFormSection />
+        <InvestorsContactForm />
       </GradientSection>
 
       <HeroFooterSection
