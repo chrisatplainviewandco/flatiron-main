@@ -11,14 +11,13 @@ export default function InvestorsStats() {
   ];
 
   return (
-    <Section paddingY="none" className="lg:pt-24 lg:pb-8">
+    <Section paddingY="lg">
       <Container>
         <StatsGrid
           stats={stats}
           columns={4}
           alignment="center"
           valueSize="md"
-          labelStyle="body"
         />
       </Container>
     </Section>

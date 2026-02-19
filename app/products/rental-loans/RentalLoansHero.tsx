@@ -26,28 +26,27 @@ export default function RentalLoansHero() {
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
         <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
-          <p className="text-body-lg font-medium text-white mb-6">
-            Rental Loans
+          <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
+            RENTAL LOANS
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-2xl text-white mb-6">
+          <h1 className="text-display-lg text-white mb-6">
             Stop submitting tax returns.
           </h1>
 
           {/* Subtext */}
-          <p className="text-body-xl text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Qualify based on the property&apos;s cash flow, not your personal
-            income. 30-Year Fixed Rates. Closes in as little as 10 days.
+          <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
+            Qualify based on the property&apos;s cash flow, not your personal income. 30-Year Fixed Rates. Closes in as little as 10 days.
           </p>
 
           {/* CTA Button */}
-          <Button variant="ghost" size="md" href="#price-rental-loan">
+          <Button variant="ghost" size="md" href="#get-quote">
             PRICE MY RENTAL LOAN
           </Button>
 
           {/* Sub-CTA Text */}
-          <p className="text-body-xs text-white/80 italic mt-4">
+          <p className="text-sm text-white/80 italic mt-4">
             No W-2s or Personal DTI required.
           </p>
         </div>

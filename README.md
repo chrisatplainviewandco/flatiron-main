@@ -1,117 +1,103 @@
 # Flatiron Real Estate
 
-A modern real estate website built with Next.js, featuring a comprehensive design system and reusable component architecture.
+Next.js app for Flatiron Realty Capital.
 
-## Tech Stack
+## Requirements
 
-- **Next.js 16** - React framework with App Router
-- **React 19** - UI library
-- **TypeScript 5** - Type safety
-- **Tailwind CSS 4** - Utility-first styling with design tokens
-- **Lucide React** - Icon library
+- **Node.js** 18.17 or later (recommend 20.x LTS)
 
-## Getting Started
+## Install
 
 ```bash
-# Install dependencies
 npm install
+```
 
-# Start development server
+## Development
+
+Run the dev server (with hot reload):
+
+```bash
 npm run dev
+```
 
-# Build for production
+Then open [http://localhost:3000](http://localhost:3000).  
+To bind to localhost only (avoids network interface errors in some environments):
+
+```bash
+npx next dev --hostname 127.0.0.1
+```
+
+## Build
+
+Production build:
+
+```bash
 npm run build
-
-# Run linter
-npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the application.
+## Run production build
 
-## Available Routes
+After building:
 
-### Main Pages
-- `/` - Homepage
-- `/company` - Company/About page
-- `/privacy-policy` - Privacy Policy
-
-### Product Pages
-- `/products/fix-and-flips` - Fix & Flip loans
-- `/products/rental-loans` - Rental Loans
-- `/products/stabilized-bridge` - Stabilized Bridge loans
-
-### Partner Pages
-- `/partners/real-estate-agents` - Real Estate Agents
-- `/partners/brokers` - Brokers
-- `/partners/investors` - Investors
-
-### Utility Pages
-- `/typography-test` - Typography testing utility
-
-## Project Structure
-
-```
-/app
-  /components
-    /shared              # Reusable components
-    *.tsx                # Page sections
-  /products              # Product pages
-  page.tsx               # Home page
-  globals.css            # Design tokens and global styles
-/public                  # Static assets
+```bash
+npm start
 ```
 
-## Design System
+Serves on **port 3030** → [http://localhost:3030](http://localhost:3030).
 
-The project uses a semantic design token system for consistent styling across all components.
+## If you see a 404
 
-### Color Tokens
+1. **Use the URL from the terminal** – Dev may start on 3001 or 3002 if 3000 is in use. Open the **exact** URL shown (e.g. `http://127.0.0.1:3001`).
 
-- `text-primary-blue` / `bg-primary-blue` - Brand colors
-- `text-neutral-black` / `bg-neutral-black` - Text and backgrounds
-- `text-neutral-gray-{100-900}` / `bg-neutral-gray-{100-900}` - Gray scale
-- `bg-navy-{800-950}` - Navy backgrounds
-- `bg-off-white` - Subtle backgrounds
+2. **Run only one dev server** – Stop any other `next dev` processes, then:
+   ```bash
+   rm -rf .next
+   npm run dev
+   ```
+   Open the URL printed (e.g. `http://127.0.0.1:3000`).
 
-### Typography
+3. **Use Webpack instead of Turbopack** – `npm run dev` uses Webpack so the root route compiles reliably. If you prefer Turbopack: `npm run dev:turbo`.
 
-- `text-display-{xl|lg|md}` - Display headings (48px - 72px)
-- `text-heading-{xl|lg|md|sm}` - Section headings (20px - 36px)
-- `text-body-{lg|md}` - Body text (16px - 18px)
-- `text-eyebrow` - Labels and tags
+4. **File watcher limits (macOS)** – If you see "EMFILE: too many open files":
+   ```bash
+   ulimit -n 10240
+   npm run dev
+   ```
 
-## Components
+## Figma MCP (design → code)
 
-### Container
+Use your Figma designs in Cursor so the AI can match specs and generate components from your files.
 
-Provides consistent max-width and horizontal padding.
+### 1. One-time setup
 
-```tsx
-import Container from "@/app/components/shared/Container";
+- **Figma Desktop** – Install the [Figma Desktop app](https://www.figma.com/downloads/) and keep it updated.
+- **Cursor** – Figma MCP is already in your Cursor config (`~/.cursor/mcp.json`) at `http://127.0.0.1:3845/mcp`. No change needed unless you use a different URL.
 
-<Container>
-  {/* Your content */}
-</Container>
-```
+### 2. Each time you want to use Figma with this project
 
-### Section
+1. Open your **Figma Design file** in the **Figma Desktop app** (not the browser).
+2. Turn on **Dev Mode** – toolbar toggle (bottom right when nothing is selected).
+3. In the **right sidebar**, enable the **MCP server**.
+4. Copy the server URL if Figma shows it (usually `http://127.0.0.1:3845/mcp`).
+5. In Cursor, open this project and chat or use Composer; the Figma MCP tools will use your **current selection** in the Figma file.
 
-Provides consistent vertical spacing and optional backgrounds.
+### 3. Using it
 
-```tsx
-import Section from "@/app/components/shared/Section";
+- **Selection-based** – Select a frame or component in Figma, then in Cursor ask to “build this component” or “match this design.” The MCP server sends the selected layer so the AI can align code to your design.
+- If Cursor shows a Figma MCP error, check that Figma Desktop is open, Dev Mode is on, and MCP is enabled in the sidebar. Restart Cursor if you just enabled MCP.
 
-<Section paddingY="lg" background="off-white">
-  <Container>
-    {/* Your content */}
-  </Container>
-</Section>
-```
+### Alternative: Remote MCP (browser Figma)
 
-## Design Reference
+If you use Figma in the browser instead of the desktop app, you can use the [remote Figma MCP server](https://help.figma.com/hc/en-us/articles/35281350665623) (OAuth). Add that server in Cursor settings instead of or in addition to the desktop URL.
 
-**Figma**: [Flatiron Web Design](https://www.figma.com/design/ch5p2vDLgV4Ilz0JyLg1lF/Flatiron-Web?node-id=456-1239&m=dev)
+---
 
-## License
+## Scripts
 
-All rights reserved.
+| Script       | Description                              |
+|-------------|------------------------------------------|
+| `npm run dev` | Dev server (Webpack), port 3000 or next free |
+| `npm run dev:turbo` | Dev with Turbopack                    |
+| `npm run build` | Production build                      |
+| `npm start` | Production server on port 3030            |
+| `npm run lint` | ESLint                                |

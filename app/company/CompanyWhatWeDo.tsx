@@ -11,7 +11,7 @@ export default function CompanyWhatWeDo() {
           <div>
             <AccentPill eyebrow="WHAT WE DO" />
 
-            <h2 className="text-display-lg text-neutral-black mb-6">
+            <h2 className="text-display-md text-neutral-black mb-6">
               Speed, scale, and{" "}
               <span className="text-primary-blue">certainty of capital.</span>
             </h2>
@@ -32,11 +32,11 @@ export default function CompanyWhatWeDo() {
           </div>
 
           {/* Right - Office Photo */}
-          <div>
+          <div className="lg:pt-24">
             <img
               src="/images/company-office.png"
               alt="Flatiron Realty Capital office"
-              className="w-full h-[589px] rounded-2xl object-cover"
+              className="w-full rounded-2xl object-cover"
             />
           </div>
         </div>

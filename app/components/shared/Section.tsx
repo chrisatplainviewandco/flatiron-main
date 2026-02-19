@@ -5,6 +5,7 @@ interface SectionProps {
   className?: string;
   paddingY?: 'none' | 'sm' | 'md' | 'lg';
   background?: 'white' | 'gray' | 'navy' | 'transparent' | 'off-white';
+  id?: string;
 }
 
 const Section: React.FC<SectionProps> = ({
@@ -12,12 +13,13 @@ const Section: React.FC<SectionProps> = ({
   className = '',
   paddingY = 'lg',
   background = 'transparent',
+  id,
 }) => {
   const paddingStyles = {
     none: '',
     sm: 'py-6 lg:py-10',
     md: 'py-10 lg:py-16',
-    lg: 'py-12 lg:py-24',
+    lg: 'py-12 lg:py-20',
   };
 
   const backgroundStyles = {
@@ -29,7 +31,7 @@ const Section: React.FC<SectionProps> = ({
   };
 
   return (
-    <section className={`w-full ${paddingStyles[paddingY]} ${backgroundStyles[background]} ${className}`.trim()}>
+    <section id={id} className={`w-full ${paddingStyles[paddingY]} ${backgroundStyles[background]} ${className}`.trim()}>
       {children}
     </section>
   );

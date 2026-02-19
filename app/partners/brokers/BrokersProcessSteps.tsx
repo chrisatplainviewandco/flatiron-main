@@ -34,15 +34,15 @@ export default function BrokersProcessSteps() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
-            <h2 className="text-display-lg text-neutral-black mb-4">
+            <h2 className="text-display-md text-neutral-black mb-4">
               <span className="text-primary-blue">Speed</span> to commission.
             </h2>
 
-            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
+            <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
               Here&apos;s how we turn capital raised into real returns.
             </p>
 
-            <Button variant="primary" size="md" className="uppercase">
+            <Button variant="primary" size="md" href="#get-quote" className="uppercase">
               Book A Call
             </Button>
           </div>
@@ -58,7 +58,7 @@ export default function BrokersProcessSteps() {
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-display-sm font-medium text-neutral-black leading-[120%] tracking-[-0.02em] mb-1">
+                    <h3 className="text-heading-sm text-neutral-black leading-tight mb-1">
                       {step.title}
                     </h3>
                     <p className="text-base text-neutral-gray-700 leading-relaxed">

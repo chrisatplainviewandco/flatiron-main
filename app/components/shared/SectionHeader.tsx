@@ -54,7 +54,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
         </p>
       )}
 
-      <h2 className="text-display-lg text-neutral-black">
+      <h2 className="text-display-md text-neutral-black">
         {processHeading(heading)}
       </h2>
 

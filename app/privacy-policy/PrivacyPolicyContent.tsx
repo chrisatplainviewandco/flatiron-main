@@ -3,20 +3,20 @@ import Container from "@/app/components/shared/Container";
 
 export default function PrivacyPolicyContent() {
   return (
-    <Section paddingY="none" background="white" className="py-24">
+    <Section paddingY="lg" background="white">
       <Container>
         <div>
           {/* Company Info */}
           <p className="text-heading-lg text-neutral-black">
             Flatiron Realty Capital LLC is located at:
           </p>
-          <ul className="text-body-xl text-neutral-gray-900 mb-6 list-disc pl-5 space-y-1">
+          <ul className="text-body-md text-neutral-gray-700 mb-6 list-disc pl-5 space-y-1">
             <li>150 Great Neck Rd, Great Neck, New York</li>
             <li>60 Madison Avenue, New York, New York</li>
             <li>(516) 412-6774</li>
           </ul>
 
-          <p className="text-body-xl text-neutral-gray-900 mb-6">
+          <p className="text-body-md text-neutral-gray-700 mb-6">
             It is Flatiron Realty Capital LLC&apos;s (&ldquo;Flatiron&rdquo;)
             policy to respect your privacy regarding any information we may
             collect while operating our website (&ldquo;Website&rdquo;). This
@@ -33,7 +33,7 @@ export default function PrivacyPolicyContent() {
             collection of information from other sources.
           </p>
 
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             This Privacy Policy, together with the Terms and conditions posted
             on our Website, set forth the general rules and policies governing
             your use of our Website. Depending on your activities when visiting
@@ -45,7 +45,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Website Visitors
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             Like most website operators, Flatiron collects
             non-personally-identifying information of the sort that web browsers
             and servers typically make available, such as the browser type,
@@ -57,7 +57,7 @@ export default function PrivacyPolicyContent() {
             aggregate, e.g., by publishing a report on trends in the usage of
             its website.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Flatiron also collects potentially personally-identifying
             information like Internet Protocol (IP) addresses for logged in
             users and for users leaving comments on
@@ -71,7 +71,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Gathering of Personally-Identifying Information
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Certain visitors to Flatiron&apos;s websites choose to interact with
             Flatiron in ways that require Flatiron to gather
             personally-identifying information. The amount and type of
@@ -83,7 +83,7 @@ export default function PrivacyPolicyContent() {
 
           {/* Security */}
           <h2 className="text-heading-lg text-neutral-black">Security</h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             The security of your Personal Information is important to us, but
             remember that no method of transmission over the Internet, or method
             of electronic storage is 100% secure. While we strive to use
@@ -92,8 +92,10 @@ export default function PrivacyPolicyContent() {
           </p>
 
           {/* Advertisements */}
-          <h2 className="text-heading-lg text-neutral-black">Advertisements</h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <h2 className="text-heading-lg text-neutral-black">
+            Advertisements
+          </h2>
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Ads appearing on our website may be delivered to users by
             advertising partners, who may set cookies. These cookies allow the
             ad server to recognize your computer each time they send you an
@@ -109,23 +111,23 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Links To External Sites
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             Our Service may contain links to external sites that are not
             operated by us. If you click on a third party link, you will be
             directed to that third party&apos;s site. We strongly advise you to
             review the Privacy Policy and terms and conditions of every site you
             visit.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             We have no control over, and assume no responsibility for the
             content, privacy policies or practices of any third party sites,
             products or services.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             https://www.flatironrealtycapital.com/ may use Google AdWords for
             remarketing.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             https://www.flatironrealtycapital.com/ uses remarketing services to
             advertise on third party websites (including Google) to previous
             visitors to our site. It could mean that we advertise to previous
@@ -137,7 +139,7 @@ export default function PrivacyPolicyContent() {
             course, any data collected will be used in accordance with our own
             privacy policy and Google&apos;s privacy policy.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             You can set preferences for how Google advertises to you using the
             Google Ad Preferences page, and if you want to you can opt out of
             interest-based advertising entirely by cookie settings or
@@ -148,7 +150,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Third Party Services
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             Please be aware that third-party websites accessible or recommended
             through our services may have their own privacy and data collection
             policies and practices. These links and features are provided for
@@ -159,7 +161,7 @@ export default function PrivacyPolicyContent() {
             policies of such third parties. We urge you to read the privacy and
             security policies of these third parties.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Flatiron uses Plaid Inc. (&ldquo;Plaid&rdquo;) to gather your data
             from financial institutions. By using our services, you grant
             Flatiron and Plaid the right, power, and authority to act on your
@@ -167,23 +169,14 @@ export default function PrivacyPolicyContent() {
             information from your relevant financial institution. You agree to
             your personal and financial information being transferred, stored,
             and processed by Plaid in accordance with its privacy policy,
-            available at{" "}
-            <a
-              href="https://plaid.com/legal/#end-user-privacy-policy"
-              className="underline"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              https://plaid.com/legal/#end-user-privacy-policy
-            </a>
-            .
+            available at https://plaid.com/legal/#end-user-privacy-policy.
           </p>
 
           {/* Protection of Certain Personally-Identifying Information */}
           <h2 className="text-heading-lg text-neutral-black">
             Protection of Certain Personally-Identifying Information
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             Flatiron discloses potentially personally-identifying and
             personally-identifying information only to those of its employees,
             contractors and affiliated organizations that (i) need to know that
@@ -202,7 +195,7 @@ export default function PrivacyPolicyContent() {
             disclosure is reasonably necessary to protect the property or rights
             of Flatiron, third parties or the public at large.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             If you are a registered user of
             https://www.flatironrealtycapital.com/ and have supplied your email
             address, Flatiron may occasionally send you an email to tell you
@@ -223,7 +216,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Aggregated Statistics
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Flatiron may collect statistics about the behavior of visitors to
             its website. Flatiron may display this information publicly or
             provide it to others. However, Flatiron does not disclose your
@@ -234,7 +227,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Affiliate Disclosure
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             This site uses affiliate links and does earn a commission from
             certain links. This does not affect your purchases or the price you
             may pay.
@@ -242,13 +235,13 @@ export default function PrivacyPolicyContent() {
 
           {/* Cookies */}
           <h2 className="text-heading-lg text-neutral-black">Cookies</h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             To enrich and perfect your online experience, Flatiron uses
             &ldquo;Cookies&rdquo;, similar technologies and services provided by
             others to display personalized content, appropriate advertising and
             store your preferences on your computer.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-4">
+          <p className="text-body-md text-neutral-gray-700 mb-4">
             A cookie is a string of information that a website stores on a
             visitor&apos;s computer, and that the visitor&apos;s browser
             provides to the website each time the visitor returns. Flatiron uses
@@ -260,15 +253,17 @@ export default function PrivacyPolicyContent() {
             that certain features of Flatiron&apos;s websites may not function
             properly without the aid of cookies.
           </p>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             By continuing to navigate our website without changing your cookie
             settings, you hereby acknowledge and agree to Flatiron&apos;s use of
             cookies.
           </p>
 
           {/* E-commerce */}
-          <h2 className="text-heading-lg text-neutral-black">E-commerce</h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <h2 className="text-heading-lg text-neutral-black">
+            E-commerce
+          </h2>
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Those who engage in transactions with Flatiron, by purchasing
             Flatiron&apos;s services or products, are asked to provide
             additional information, including as necessary the personal and
@@ -286,7 +281,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Business Transfers
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             If Flatiron, or substantially all of its assets, were acquired, or
             in the unlikely event that Flatiron goes out of business or enters
             bankruptcy, user information would be one of the assets that is
@@ -299,7 +294,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Privacy Policy Changes
           </h2>
-          <p className="text-body-xl text-neutral-gray-900 mb-10">
+          <p className="text-body-md text-neutral-gray-700 mb-10">
             Although most changes are likely to be minor, Flatiron may change
             its Privacy Policy from time to time, and in Flatiron&apos;s sole
             discretion. Flatiron encourages visitors to frequently check this
@@ -312,7 +307,7 @@ export default function PrivacyPolicyContent() {
           <h2 className="text-heading-lg text-neutral-black">
             Contact Information
           </h2>
-          <p className="text-body-xl text-neutral-gray-900">
+          <p className="text-body-md text-neutral-gray-700">
             If you have any questions about this Privacy Policy, please contact
             us via email at contact@flatironrealtycapital.com or phone at (516)
             412-6774.

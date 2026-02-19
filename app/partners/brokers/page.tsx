@@ -6,7 +6,7 @@ import BrokersWhyUs from "./BrokersWhyUs";
 import BrokersProductOffering from "./BrokersProductOffering";
 import BrokersProcessSteps from "./BrokersProcessSteps";
 import BrokersFAQ from "./BrokersFAQ";
-import ContactFormSection from "@/app/components/shared/ContactFormSection";
+import BrokersContactForm from "./BrokersContactForm";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import GradientSection from "@/app/components/GradientSection";
 
@@ -34,13 +34,14 @@ export default function BrokersPage() {
       </GradientSection>
 
       <GradientSection>
-        <ContactFormSection />
+        <BrokersContactForm />
       </GradientSection>
 
       <HeroFooterSection
         title="Ready to work?"
         subtitle="Upload your deal details now. You'll have an answer by end-of-day."
         ctaText="BOOK A CALL"
+        ctaHref="#get-quote"
       />
 
       <Footer />

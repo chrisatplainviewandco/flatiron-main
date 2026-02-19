@@ -19,22 +19,22 @@ export default function Logo({ className = "", variant = 'white' }: LogoProps) {
   const textSrc = variant === 'black' ? '/logo-text-black.svg' : '/logo-text-white.svg';
 
   return (
-    <Link href="/" className={`flex items-center gap-2 h-[27px] ${className}`}>
+    <Link href="/" className={`flex items-center gap-2 ${className}`}>
       {/* Logo Icon: Symbol mark */}
       <Image
         src={iconSrc}
         alt="Flatiron icon"
-        width={29}
-        height={25}
-        className="h-[25px] w-auto transition-opacity duration-300"
+        width={24}
+        height={22}
+        className="h-[22px] w-auto transition-opacity duration-300"
       />
       {/* Logo Text: "FLATIRON" wordmark */}
       <Image
         src={textSrc}
         alt="FLATIRON"
-        width={155}
-        height={22}
-        className="hidden lg:block h-[22px] w-auto transition-opacity duration-300"
+        width={120}
+        height={17}
+        className="hidden lg:block h-[17px] w-auto transition-opacity duration-300"
       />
     </Link>
   );

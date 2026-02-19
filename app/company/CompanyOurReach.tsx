@@ -10,7 +10,7 @@ export default function CompanyOurReach() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 mb-12 lg:mb-16">
           <div>
             <AccentPill eyebrow="OUR REACH" />
-            <h2 className="text-display-lg text-neutral-black">
+            <h2 className="text-display-md text-neutral-black">
               Warp speed capital,{" "}
               <span className="text-primary-blue">coast-to-coast.</span>
             </h2>

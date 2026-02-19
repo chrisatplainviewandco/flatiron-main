@@ -44,7 +44,7 @@ export default function HowItWorksSection() {
               highlightWords={['under 5 days']}
               description="Here's how we turn capital raised into real returns."
             />
-            <Button variant="primary" size="md" className="mt-8 uppercase">
+            <Button variant="primary" size="md" href="#get-quote" className="mt-8 uppercase">
               BOOK A CALL
             </Button>
           </div>

@@ -23,19 +23,19 @@ export default function CompanyHero() {
 
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-container-nav mx-auto px-4 md:px-8 w-full text-center flex flex-col items-center gap-4">
+        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
-          <p className="text-body-lg font-medium text-neutral-white">
+          <p className="text-eyebrow text-neutral-white mb-6">
             OUR STORY
           </p>
 
           {/* Headline */}
-          <h1 className="text-display-2xl text-neutral-white">
+          <h1 className="text-display-lg text-neutral-white mb-6">
             Expertise. Execution. Excellence.
           </h1>
 
           {/* Subtext */}
-          <p className="text-body-xl text-neutral-white max-w-[600px]">
+          <p className="text-body-lg text-neutral-white max-w-2xl mx-auto leading-relaxed">
             We combine deep market expertise with disciplined processes to
             deliver consistent, reliable outcomes for our partners.
           </p>

@@ -22,12 +22,15 @@ function TestimonialCard({
 
   return (
     <div
-      className={`shrink-0 w-[400px] h-[344px] rounded-2xl shadow-sm p-8 border border-overlay-light ${bgColor} flex flex-col`}
+      className={`shrink-0 w-[400px] rounded-2xl shadow-sm p-8 border border-overlay-light ${bgColor} flex flex-col`}
     >
       {/* 5 Blue Stars */}
       <div className="flex gap-1 mb-4">
         {[...Array(5)].map((_, i) => (
-          <Star key={i} className="w-4 h-4 text-star-blue fill-star-blue" />
+          <Star
+            key={i}
+            className="w-4 h-4 text-star-blue fill-star-blue"
+          />
         ))}
       </div>
 
@@ -122,21 +125,21 @@ const row2Testimonials: Testimonial[] = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-12 lg:py-24">
+    <section className="py-12 lg:py-20">
       {/* Section Header - Contained */}
-      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 mb-10 lg:mb-0">
+      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 mb-10 lg:mb-12">
         <AccentPill eyebrow="OUR REVIEWS" />
 
         {/* Heading */}
-        <h2 className="text-display-lg text-neutral-black mb-6">
+        <h2 className="text-display-md text-neutral-black mb-6">
           What our{" "}
           <span className="text-primary-blue">clients are saying.</span>
         </h2>
 
         {/* Subtitle */}
-        <p className="text-body-lg text-neutral-gray-700 max-w-3xl">
-          Trusted by companies are the world. Explore the results and
-          experiences that set Flatiron apart.
+        <p className="text-body-lg text-neutral-gray-700 max-w-2xl">
+          Trusted by companies around the world. See what our clients have to
+          say about working with Flatiron Real Estate.
         </p>
       </div>
 
