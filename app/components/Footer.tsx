@@ -3,224 +3,218 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-white">
-      <div className="bg-navy-950 px-8">
-        <div className="max-w-container-nav mx-auto py-24 flex flex-col gap-8">
-          {/* Logo */}
-          <div className="flex items-center gap-2 h-[36px]">
-            <Image
-              src="/logo-icon-white.svg"
-              alt="Flatiron"
-              width={38}
-              height={33}
-              className="h-[33px] w-auto"
-            />
-            <Image
-              src="/logo-text-white.svg"
-              alt="Flatiron Realty Capital"
-              width={206}
-              height={29}
-              className="h-[29px] w-auto"
-            />
+    <footer className="w-full bg-navy-950 text-white">
+      {/* Main Footer Content */}
+      <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 pb-12 pt-20">
+        {/* Logo */}
+        <div className="flex items-center gap-3 mb-6">
+          <Image
+            src="/logo-icon-white.svg"
+            alt="Flatiron"
+            width={40}
+            height={36}
+          />
+          <Image
+            src="/logo-text-white.svg"
+            alt="Flatiron"
+            width={180}
+            height={26}
+          />
+        </div>
+
+        {/* 5 Column Links */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-4">
+          {/* Column 1: Loan Programs */}
+          <div>
+            <h3 className="text-footer-link text-heading-sm mb-6">
+              Loan Programs
+            </h3>
+            <ul className="space-y-2 lg:space-y-4">
+              <li>
+                <Link
+                  href="/products/fix-and-flips"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Renovate & Resell
+                </Link>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Vertical Construction
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Lot & Land Acquisition
+                </a>
+              </li>
+              <li>
+                <Link
+                  href="/products/stabilized-bridge"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Short-Term Liquidity
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/products/rental-loans"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Rental Loans
+                </Link>
+              </li>
+            </ul>
           </div>
 
-          {/* Link Columns */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between gap-8">
-            {/* Column 1: Loan Programs */}
-            <div className="flex flex-col gap-4">
-              <h3 className="text-footer-heading">
-                Loan Programs
-              </h3>
-              <ul className="flex flex-col gap-4">
-                <li>
-                  <Link
-                    href="/products/fix-and-flips"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Renovate & Resell
-                  </Link>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Vertical Construction
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Lot & Land Acquisition
-                  </a>
-                </li>
-                <li>
-                  <Link
-                    href="/products/stabilized-bridge"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Short-Term Liquidity
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/products/rental-loans"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Rental Loans
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 2: Our Partners */}
-            <div className="flex flex-col gap-4">
-              <h3 className="text-footer-heading">
-                Our Partners
-              </h3>
-              <ul className="flex flex-col gap-4">
-                <li>
-                  <Link
-                    href="/partners/brokers"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    For Brokers
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/partners/real-estate-agents"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    For Agents
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/partners/investors"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    For Borrowers
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 3: Quick Links */}
-            <div className="flex flex-col gap-4">
-              <h3 className="text-footer-heading">
-                Quick Links
-              </h3>
-              <ul className="flex flex-col gap-4">
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    IronLinc Login
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Submit a Scenario
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 4: Our Company */}
-            <div className="flex flex-col gap-4">
-              <h3 className="text-footer-heading">
-                Our Company
-              </h3>
-              <ul className="flex flex-col gap-4">
-                <li>
-                  <Link
-                    href="/company"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    LinkedIn
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="#"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Terms of Service
-                  </a>
-                </li>
-                <li>
-                  <Link
-                    href="/privacy-policy"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    Privacy Policy
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 5: Contact Us */}
-            <div className="flex flex-col gap-4">
-              <h3 className="text-footer-heading">
-                Contact Us
-              </h3>
-              <ul className="flex flex-col gap-4">
-                <li>
-                  <a
-                    href="tel:+19119119119"
-                    className="text-white text-body-xs hover:opacity-80"
-                  >
-                    +1 (911) 911-9119
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="mailto:loans@flatironrealtycapital.com"
-                    className="text-white text-body-xs hover:opacity-80 break-all"
-                  >
-                    loans@flatironrealtycapital.com
-                  </a>
-                </li>
-              </ul>
-            </div>
+          {/* Column 2: Our Partners */}
+          <div>
+            <h3 className="text-footer-link text-heading-sm mb-6">
+              Our Partners
+            </h3>
+            <ul className="space-y-2 lg:space-y-4">
+              <li>
+                <Link
+                  href="/partners/brokers"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  For Brokers
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/partners/real-estate-agents"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  For Agents
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/partners/investors"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  For Borrowers
+                </Link>
+              </li>
+            </ul>
           </div>
 
-          {/* Divider */}
-          <div className="w-full h-px bg-white" />
+          {/* Column 3: Quick Links */}
+          <div>
+            <h3 className="text-footer-link text-heading-sm mb-6">
+              Quick Links
+            </h3>
+            <ul className="space-y-2 lg:space-y-4">
+              <li>
+                <a
+                  href="#"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  IronLinc Login
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Submit a Scenario
+                </a>
+              </li>
+            </ul>
+          </div>
 
-          {/* Bottom Row */}
-          <div className="flex flex-col lg:flex-row items-center gap-8">
-            <p className="text-body-xs text-white flex-1">
-              © 2025 Flatiron Realty Capital
-            </p>
-            <div className="flex items-center gap-4">
-              <a href="#" className="text-body-xs text-white hover:opacity-80">
-                X
-              </a>
-              <div className="w-px h-4.5 bg-white" />
-              <a href="#" className="text-body-xs text-white hover:opacity-80">
-                LinkedIn
-              </a>
-              <div className="w-px h-4.5 bg-white" />
-              <a href="#" className="text-body-xs text-white hover:opacity-80">
-                Instagram
-              </a>
-            </div>
+          {/* Column 4: Our Company */}
+          <div>
+            <h3 className="text-footer-link text-heading-sm mb-6">
+              Our Company
+            </h3>
+            <ul className="space-y-2 lg:space-y-4">
+              <li>
+                <Link
+                  href="/company"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/company/flatiron-realty-capital/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Terms of Service
+                </a>
+              </li>
+              <li>
+                <Link
+                  href="/privacy-policy"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 5: Contact Us */}
+          <div>
+            <h3 className="text-footer-link text-heading-sm mb-6">
+              Contact Us
+            </h3>
+            <ul className="space-y-2 lg:space-y-4">
+              <li>
+                <a
+                  href="tel:+15164126774"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  1 (516) 412-6774
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:Contact@FlatironRealtyCapital.com"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block break-all"
+                >
+                  Contact@FlatironRealtyCapital.com
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Bar */}
+      <div className="max-w-360 mx-auto px-4 md:px-8 lg:px-20 pb-20">
+        <div className="border-t border-white py-8 flex flex-col lg:flex-row gap-4 lg:justify-between items-center">
+          <p className="text-white text-body-xs">
+            © {new Date().getFullYear()} Flatiron Realty Capital
+          </p>
+          <div className="flex items-center gap-2 text-white text-body-xs">
+            <a href="https://www.linkedin.com/company/flatiron-realty-capital/" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 py-2 px-1">
+              LinkedIn
+            </a>
+            <span className="text-white/40">|</span>
+            <a href="https://instagram.com/flatironrealtycapital" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 py-2 px-1">
+              Instagram
+            </a>
           </div>
         </div>
       </div>

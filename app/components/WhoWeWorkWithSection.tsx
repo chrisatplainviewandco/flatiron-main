@@ -42,8 +42,8 @@ const clientTypes: ClientType[] = [
 
 function ClientCard({ client }: { client: ClientType }) {
   return (
-    <div className="flex flex-col gap-8">
-      <div className="relative w-full aspect-square overflow-hidden rounded-2xl">
+    <div className="flex flex-col">
+      <div className="relative w-full h-64 overflow-hidden rounded-2xl mb-8">
         <Image
           src={client.image}
           alt={client.title}
@@ -51,15 +51,13 @@ function ClientCard({ client }: { client: ClientType }) {
           className="object-cover"
         />
       </div>
-      <div className="flex flex-col gap-4">
-        <div className="flex flex-col gap-2">
-          <h3 className="text-display-sm text-near-black">{client.title}</h3>
-          <p className="text-body-base text-neutral-gray-700">
-            {client.description}
-          </p>
-        </div>
-        <CTALink href={client.href}>Learn more</CTALink>
-      </div>
+      <h3 className="text-heading-md font-medium text-near-black mb-2">
+        {client.title}
+      </h3>
+      <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-4">
+        {client.description}
+      </p>
+      <CTALink href={client.href}>Learn more</CTALink>
     </div>
   );
 }
@@ -68,8 +66,8 @@ export default function WhoWeWorkWithSection() {
   return (
     <Section paddingY="lg">
       <Container>
-        <div className="mb-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 lg:gap-12 items-end">
+        <div className="mb-8 lg:mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
               <SectionHeader
                 eyebrow="OUR CLIENTS"
@@ -86,10 +84,10 @@ export default function WhoWeWorkWithSection() {
             </div>
             <div className="flex flex-col items-end pt-0 lg:pt-24">
               <p className="text-body-md text-neutral-gray-700 leading-relaxed">
-                Flatiron is the definitive choice for investors and brokers
-                alike. We drive your real estate success through specialized
-                capital, expert guidance, and unmatched service. No excuses,
-                just results—no matter the challenge.
+                Flatiron is the definitive choice for investors and brokers alike.
+                We drive your real estate success through specialized capital,
+                expert guidance, and unmatched service. No excuses, just
+                results—no matter the challenge.
               </p>
             </div>
           </div>

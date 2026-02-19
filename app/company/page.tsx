@@ -9,6 +9,7 @@ import CompanyOurApproach from "./CompanyOurApproach";
 import CompanyOurTechnology from "./CompanyOurTechnology";
 import CompanyOurReach from "./CompanyOurReach";
 import CompanyOurLeadership from "./CompanyOurLeadership";
+import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
 import GradientSection from "../components/GradientSection";
@@ -42,10 +43,15 @@ export default function CompanyPage() {
         <CompanyOurLeadership />
       </GradientSection>
 
+      <GradientSection>
+        <EmailSubmissionSection />
+      </GradientSection>
+
       <HeroFooterSection
         title="Ready to work?"
         subtitle="Upload your deal details now. You'll have an answer by end-of-day."
         ctaText="BOOK A CALL"
+        ctaHref="#get-quote"
       />
       <Footer />
     </>

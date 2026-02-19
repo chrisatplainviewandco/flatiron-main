@@ -8,7 +8,7 @@ import RentalLoansLoanStrategy from "./RentalLoansLoanStrategy";
 import RentalLoansCaseStudies from "./RentalLoansCaseStudies";
 import RentalLoansFAQ from "./RentalLoansFAQ";
 import GradientSection from "@/app/components/GradientSection";
-import ContactFormSection from "@/app/components/shared/ContactFormSection";
+import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
 
@@ -17,8 +17,9 @@ export default function RentalLoansPage() {
     <>
       <Nav />
       <RentalLoansHero />
+      <RentalLoansStats />
+
       <GradientSection>
-        <RentalLoansStats />
         <RentalLoansWhyUs />
       </GradientSection>
 
@@ -43,13 +44,14 @@ export default function RentalLoansPage() {
       </GradientSection>
 
       <GradientSection>
-        <ContactFormSection />
+        <EmailSubmissionSection />
       </GradientSection>
 
       <HeroFooterSection
         title="How much equity can you pull out today?"
         subtitle="Get a free rental analysis in minutes."
         ctaText="BOOK A CALL"
+        ctaHref="#get-quote"
       />
       <Footer />
     </>

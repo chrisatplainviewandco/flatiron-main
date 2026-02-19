@@ -8,7 +8,7 @@ import StabilizedBridgeProcessSteps from "./StabilizedBridgeProcessSteps";
 import StabilizedBridgeLoanStrategy from "./StabilizedBridgeLoanStrategy";
 import StabilizedBridgeCaseStudies from "./StabilizedBridgeCaseStudies";
 import StabilizedBridgeFAQ from "./StabilizedBridgeFAQ";
-import ContactFormSection from "@/app/components/shared/ContactFormSection";
+import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
 
@@ -37,12 +37,13 @@ export default function StabilizedBridgePage() {
         <StabilizedBridgeFAQ />
       </GradientSection>
       <GradientSection>
-        <ContactFormSection />
+        <EmailSubmissionSection />
       </GradientSection>
       <HeroFooterSection
         title="Don't let your equity sit idle."
         subtitle="Unlock your capital today with a fast Bridge Loan."
         ctaText="GET A QUOTE IN MINUTES"
+        ctaHref="#get-quote"
       />
       <Footer />
     </>

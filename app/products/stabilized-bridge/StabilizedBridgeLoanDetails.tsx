@@ -2,7 +2,6 @@ import Image from "next/image";
 import AccentPill from "@/app/components/AccentPill";
 import Section from "@/app/components/shared/Section";
 import Container from "@/app/components/shared/Container";
-import Button from "@/app/components/shared/Button";
 
 export default function StabilizedBridgeLoanDetails() {
   const loanStats = [
@@ -25,15 +24,8 @@ export default function StabilizedBridgeLoanDetails() {
     },
   ];
 
-  const idealFor = [
-    "Light Value-Add Projects",
-    "Rapid Acquisitions",
-    "Cash-Out Refinances (to buy more deals)",
-    "1-4 Unit Residential & Multi-Family",
-  ];
-
   return (
-    <Section paddingY="none" className="py-12 lg:py-24">
+    <Section paddingY="lg">
       <Container>
         {/* Content Grid - Stats/Header and Image */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-end">
@@ -59,10 +51,10 @@ export default function StabilizedBridgeLoanDetails() {
                   key={index}
                   className="border-l-4 border-primary-blue pl-4"
                 >
-                  <p className="text-sm font-medium leading-normal text-primary-blue mb-1">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-primary-blue mb-1">
                     {stat.label}
                   </p>
-                  <p className="text-display-lg font-medium text-neutral-black leading-[120%] tracking-[-0.02em]">
+                  <p className="text-heading-lg font-medium text-neutral-black">
                     {stat.value}
                   </p>
                   {stat.subtext && (
@@ -85,32 +77,6 @@ export default function StabilizedBridgeLoanDetails() {
             />
           </div>
         </div>
-
-        {/* Ideal For - Centered Full Width */}
-        <div className="mt-8 text-center">
-          <p className="text-lg font-normal text-neutral-black leading-[1.5] tracking-[-0.02em] mb-4">
-            Ideal for
-          </p>
-          <div className="flex flex-col lg:flex-row items-center justify-center gap-4 lg:gap-30 mt-6">
-            {idealFor.map((item, index) => (
-              <p
-                key={index}
-                className="text-lg font-normal text-neutral-black leading-[1.5] tracking-[-0.02em]"
-              >
-                {item}
-              </p>
-            ))}
-          </div>
-        </div>
-
-        {/* CTA Button */}
-        <Button
-          variant="ghost"
-          size="md"
-          className="mt-8 uppercase border border-neutral-black"
-        >
-          Check Rate Sheet
-        </Button>
       </Container>
     </Section>
   );
