@@ -1,0 +1,70 @@
+import React from 'react';
+import AccentPill from '../AccentPill';
+
+interface SectionHeaderProps {
+  eyebrow?: string;
+  heading: string | React.ReactNode;
+  highlightWords?: string[];
+  description?: string;
+  showAccentPill?: boolean;
+  align?: 'left' | 'center';
+  className?: string;
+}
+
+const SectionHeader: React.FC<SectionHeaderProps> = ({
+  eyebrow,
+  heading,
+  highlightWords = [],
+  description,
+  showAccentPill = true,
+  align = 'left',
+  className = '',
+}) => {
+  const alignmentStyles = align === 'center' ? 'text-center items-center' : 'text-left items-start';
+
+  const processHeading = (headingText: string | React.ReactNode): React.ReactNode => {
+    if (typeof headingText !== 'string' || highlightWords.length === 0) {
+      return headingText;
+    }
+
+    const parts = headingText.split(new RegExp(`(${highlightWords.join('|')})`, 'gi'));
+
+    return parts.map((part, index) => {
+      const isHighlighted = highlightWords.some(
+        word => word.toLowerCase() === part.toLowerCase()
+      );
+
+      return isHighlighted ? (
+        <span key={index} className="text-primary-blue">
+          {part}
+        </span>
+      ) : (
+        <React.Fragment key={index}>{part}</React.Fragment>
+      );
+    });
+  };
+
+  return (
+    <div className={`flex flex-col ${alignmentStyles} ${className}`.trim()}>
+      {showAccentPill && <AccentPill />}
+
+      {eyebrow && (
+        <p className="text-eyebrow text-neutral-black mb-8">
+          {eyebrow}
+        </p>
+      )}
+
+      <h2 className="text-display-md text-neutral-black">
+        {processHeading(heading)}
+      </h2>
+
+      {description && (
+        <p className="mt-4 text-body-md text-neutral-gray-700 leading-relaxed max-w-2xl">
+          {description}
+        </p>
+      )}
+    </div>
+  );
+};
+
+export default SectionHeader;
