@@ -23,5 +23,5 @@ jobs:
           script_stop: true
           script: |
             cd ~/flatiron
-            git pull origin main
+            sudo git pull origin main
             sudo bash -c 'export PATH=/root/.nvm/versions/node/v22.15.0/bin:$PATH && npm install && npm run build && pm2 restart flatiron'
