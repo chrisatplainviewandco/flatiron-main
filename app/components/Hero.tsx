@@ -6,7 +6,7 @@ import Button from "./shared/Button";
 export default function Hero() {
   const videoRef = useVideoAutoplay();
   return (
-    <section className="relative w-full overflow-hidden" style={{ height: "720px" }}>
+    <section className="relative w-full overflow-hidden" style={{ height: "800px" }}>
       {/* Video Background */}
       <video
         ref={videoRef}

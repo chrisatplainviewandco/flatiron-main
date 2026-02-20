@@ -1,7 +1,7 @@
 import Section from "./shared/Section";
 import Container from "./shared/Container";
 import SectionHeader from "./shared/SectionHeader";
-import Button from "./shared/Button";
+import ContactForm from "./shared/ContactForm";
 
 export default function EmailSubmissionSection() {
   return (
@@ -12,52 +12,14 @@ export default function EmailSubmissionSection() {
           <div>
             <SectionHeader
               eyebrow="CONTACT US"
-              heading="Let's make it happen."
-              highlightWords={["make it happen"]}
+              heading={<>Let&apos;s <span className="text-primary-blue">make it happen.</span></>}
               description="Discover how we turn capital raised into real returns."
             />
           </div>
 
           {/* Right - Form Card */}
           <div className="bg-neutral-white rounded-2xl p-8 border border-overlay-light mt-0 lg:mt-22">
-            <form className="space-y-4">
-              {/* Name */}
-              <input
-                type="text"
-                placeholder="Name"
-                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
-              />
-
-              {/* Email + Phone Row */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <input
-                  type="email"
-                  placeholder="Email"
-                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
-                />
-                <input
-                  type="tel"
-                  placeholder="Phone (optional)"
-                  className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400"
-                />
-              </div>
-
-              {/* Message */}
-              <textarea
-                placeholder="Enter a message"
-                rows={5}
-                className="w-full px-4 py-3 border border-neutral-gray-200 rounded-lg text-body-md placeholder:text-neutral-gray-400 resize-y"
-              />
-
-              {/* Submit Button */}
-              <Button
-                variant="primary"
-                fullWidth
-                className="uppercase font-bold"
-              >
-                BOOK A CALL
-              </Button>
-            </form>
+            <ContactForm buttonClassName="uppercase font-bold" />
           </div>
         </div>
       </Container>

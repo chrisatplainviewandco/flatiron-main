@@ -35,31 +35,7 @@ export default function Footer() {
                   href="/products/fix-and-flips"
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
-                  Renovate & Resell
-                </Link>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
-                >
-                  Vertical Construction
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
-                >
-                  Lot & Land Acquisition
-                </a>
-              </li>
-              <li>
-                <Link
-                  href="/products/stabilized-bridge"
-                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
-                >
-                  Short-Term Liquidity
+                  Fix & Flip
                 </Link>
               </li>
               <li>
@@ -68,6 +44,14 @@ export default function Footer() {
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
                   Rental Loans
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/products/stabilized-bridge"
+                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
+                >
+                  Stabilized Bridge
                 </Link>
               </li>
             </ul>
@@ -114,15 +98,7 @@ export default function Footer() {
             <ul className="space-y-2 lg:space-y-4">
               <li>
                 <a
-                  href="#"
-                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
-                >
-                  IronLinc Login
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
+                  href="/#get-quote"
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
                   Submit a Scenario
@@ -153,14 +129,6 @@ export default function Footer() {
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
                   LinkedIn
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
-                >
-                  Terms of Service
                 </a>
               </li>
               <li>
