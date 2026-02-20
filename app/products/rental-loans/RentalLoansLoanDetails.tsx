@@ -7,7 +7,7 @@ export default function RentalLoansLoanDetails() {
   const loanStats = [
     {
       label: "LOAN SIZE",
-      value: "$100k–$3M+",
+      value: "$500k–$10M+",
       subtext: "12 month-to 30 year fixed rates",
     },
     {
