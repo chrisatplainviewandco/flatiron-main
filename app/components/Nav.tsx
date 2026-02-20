@@ -199,8 +199,8 @@ export default function Nav({ variant = 'default' }: NavProps) {
                 transition-all duration-300 tracking-wide
                 ${
                   useLightAppearance
-                    ? "border-neutral-gray-900 text-neutral-gray-900 hover:bg-neutral-gray-100"
-                    : "border-white text-neutral-white bg-overlay-light hover:bg-overlay-medium"
+                    ? "border-red-500 text-red-500 hover:bg-red-50"
+                    : "border-red-500 text-red-500 bg-overlay-light hover:bg-overlay-medium"
                 }
               `}
               >
