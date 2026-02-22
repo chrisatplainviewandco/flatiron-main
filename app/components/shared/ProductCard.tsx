@@ -58,7 +58,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
         </ul>
 
         {/* CTA Link */}
-        <CTALink href={ctaHref}>{ctaText}</CTALink>
+        <CTALink href={ctaHref} className="font-semibold">{ctaText}</CTALink>
       </div>
     </Card>
   );

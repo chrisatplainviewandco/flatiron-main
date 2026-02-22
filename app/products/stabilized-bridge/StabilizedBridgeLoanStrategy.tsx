@@ -78,8 +78,8 @@ export default function StabilizedBridgeLoanStrategy() {
               {/* Right - Image */}
               <div className="relative w-full aspect-[608/263] rounded-xl overflow-hidden">
                 <Image
-                  src="/images/loan-construction.jpg"
-                  alt="House under construction"
+                  src={activeTab === "flipping" ? "/images/stabilized-bridge-flipping.png" : "/images/stabilized-bridge-holding.png"}
+                  alt={activeTab === "flipping" ? "Worker preparing wall with level and painter's tape" : "Professional reviewing documents at desk"}
                   fill
                   className="object-cover"
                 />

@@ -52,7 +52,7 @@ export default function WhyFlatironSection() {
         <div className="mb-6 lg:mb-12">
           <SectionHeader
             eyebrow="WHY FLATIRON"
-            heading="This is why investors choose Flatiron."
+            heading="Why investors choose Flatiron."
             highlightWords={['choose Flatiron']}
           />
         </div>

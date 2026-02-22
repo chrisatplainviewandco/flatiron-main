@@ -6,7 +6,7 @@ import GradientOverlay from "@/app/components/shared/GradientOverlay";
 export default function CompanyHero() {
   const videoRef = useVideoAutoplay();
   return (
-    <section className="relative h-screen w-full overflow-hidden">
+    <section className="relative w-full overflow-hidden" style={{ height: "800px" }}>
       {/* Video Background */}
       <video
         ref={videoRef}
@@ -21,9 +21,9 @@ export default function CompanyHero() {
       {/* Gradient Overlay */}
       <GradientOverlay />
 
-      {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center py-20">
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
+      {/* Content: vertically centered between bottom of nav and bottom of hero */}
+      <div className="relative z-10 h-full flex flex-col pt-20">
+        <div className="flex-1 flex flex-col justify-center items-center max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-eyebrow text-neutral-white mb-6">
             OUR STORY

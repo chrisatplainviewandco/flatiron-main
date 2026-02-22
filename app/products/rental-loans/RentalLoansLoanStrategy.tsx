@@ -78,8 +78,8 @@ export default function RentalLoansLoanStrategy() {
               {/* Right - Image */}
               <div className="relative w-full aspect-[608/263] rounded-xl overflow-hidden">
                 <Image
-                  src="/images/loan-construction.jpg"
-                  alt="House under construction"
+                  src={activeTab === "buying" ? "/images/rental-loans-buying-new.png" : "/images/rental-loans-refinancing.png"}
+                  alt={activeTab === "buying" ? "Modern white house with clean lines and landscaping" : "Financial district skyscrapers"}
                   fill
                   className="object-cover"
                 />

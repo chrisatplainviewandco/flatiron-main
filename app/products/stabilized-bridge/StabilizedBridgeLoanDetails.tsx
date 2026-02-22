@@ -70,8 +70,8 @@ export default function StabilizedBridgeLoanDetails() {
           {/* Right Column - Image */}
           <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
             <Image
-              src="/images/property-1.jpg"
-              alt="Luxury estate property"
+              src="/images/stabilized-bridge-by-the-numbers.png"
+              alt="Modern multi-story building with balconies"
               fill
               className="object-cover"
             />

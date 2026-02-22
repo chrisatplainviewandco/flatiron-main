@@ -51,8 +51,8 @@ export default function RentalLoansWhyUs() {
           <div className="lg:pt-[86px]">
             <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
               <Image
-                src="/images/fix-flips-construction.jpg"
-                alt="Aerial view of house under construction"
+                src="/images/rental-loans-why-us.png"
+                alt="Modern furnished living space with city skyline view"
                 fill
                 className="object-cover"
               />

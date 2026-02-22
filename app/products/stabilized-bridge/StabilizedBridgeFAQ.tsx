@@ -9,7 +9,7 @@ import { Minus, Plus } from "lucide-react";
 
 const faqItems = [
   {
-    question: "When Can I Get a Quote?",
+    question: "When can I get a quote?",
     answer:
       "Provide some basic information about your project, and we will contact you promptly.",
   },
@@ -19,7 +19,7 @@ const faqItems = [
       "For qualified applicants, we can issue pre-authorization and a rate lock on the same day.",
   },
   {
-    question: "What Is the Loan Process?",
+    question: "What is the loan process?",
     answer:
       "Submit all requested information and we can address appraisal and title concerns.",
   },
@@ -70,10 +70,10 @@ export default function StabilizedBridgeFAQ() {
                   <button
                     type="button"
                     onClick={() => setOpenIndex(isOpen ? null : index)}
-                    className="w-full flex items-start justify-between gap-4 text-left"
+                    className={`w-full flex justify-between gap-4 text-left ${isOpen ? "items-start" : "items-center"}`}
                   >
-                    <div className="flex-1">
-                      <h3 className="text-heading-sm text-neutral-black mb-3 leading-tight">
+                    <div className="flex-1 min-w-0">
+                      <h3 className={`text-heading-sm text-neutral-black leading-tight ${isOpen ? "mb-3" : ""}`}>
                         {item.question}
                       </h3>
                       {isOpen && (
@@ -85,7 +85,7 @@ export default function StabilizedBridgeFAQ() {
                     {isOpen ? (
                       <Minus className="w-5 h-5 text-neutral-gray-600 shrink-0 mt-1" />
                     ) : (
-                      <Plus className="w-5 h-5 text-neutral-gray-600 shrink-0 mt-1" />
+                      <Plus className="w-5 h-5 text-neutral-gray-600 shrink-0" />
                     )}
                   </button>
                 </div>
