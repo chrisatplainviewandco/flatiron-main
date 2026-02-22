@@ -15,12 +15,12 @@ const valueProps: ValueProp[] = [
   {
     title: "Same-Day Term Sheets",
     description: "Submit a deal at 9 AM, get terms by 5 PM.",
-    video: "/videos/value-prop-1.mp4",
+    video: "/videos/value-prop-2.mp4",
   },
   {
     title: "Direct Access",
     description: "Speak directly to decision-makers, not a call center.",
-    video: "/videos/value-prop-2.mp4",
+    video: "/videos/value-prop-1.mp4",
   },
   {
     title: "Nationwide Reach",
@@ -62,7 +62,7 @@ export default function BrandStorySection() {
       <Container>
         {/* Section Header - 2 Column */}
         <div className="mb-8 lg:mb-16">
-          <AccentPill eyebrow="OUR SOLUTIONS" />
+          <AccentPill eyebrow="OUR ADVANTAGE" />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             <div>
               <h2 className="text-display-md">

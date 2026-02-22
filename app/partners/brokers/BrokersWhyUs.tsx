@@ -61,8 +61,8 @@ export default function BrokersWhyUs() {
           <div className="lg:pt-[86px]">
             <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
               <Image
-                src="/images/fix-flips-construction.jpg"
-                alt="Construction framing aerial view"
+                src="/images/brokers-why-us.png"
+                alt="Two professionals collaborating over laptop in office"
                 fill
                 className="object-cover"
               />

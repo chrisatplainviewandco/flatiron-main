@@ -18,9 +18,9 @@ export default function Hero() {
         <source src="/Flatiron_1.mp4" type="video/mp4" />
       </video>
 
-      {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center py-20">
-        <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full">
+      {/* Content: vertically centered between bottom of nav and bottom of hero */}
+      <div className="relative z-10 h-full flex flex-col pt-20">
+        <div className="flex-1 flex flex-col justify-center max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full">
           <div className="max-w-4xl">
             <h1 className="text-display-xl text-white mb-6">
               Move Fast.

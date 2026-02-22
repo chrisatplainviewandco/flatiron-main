@@ -10,7 +10,6 @@ import HowItWorksSection from "./components/HowItWorksSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
 import TestimonialsSection from "./components/TestimonialsSection";
-import CEOQuoteSection from "./components/CEOQuoteSection";
 import WhyFlatironSection from "./components/WhyFlatironSection";
 import EmailSubmissionSection from "./components/EmailSubmissionSection";
 import HeroFooterSection from "./components/HeroFooterSection";
@@ -51,10 +50,6 @@ export default function Home() {
         <TestimonialsSection />
       </GradientSection>
 
-      {/* Executive quote spotlight */}
-      <GradientSection>
-        <CEOQuoteSection />
-      </GradientSection>
       {/* Value props + email capture */}
       <GradientSection>
         <WhyFlatironSection />

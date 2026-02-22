@@ -57,7 +57,7 @@ function ClientCard({ client }: { client: ClientType }) {
       <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-4">
         {client.description}
       </p>
-      <CTALink href={client.href}>Learn more</CTALink>
+      <CTALink href={client.href} className="font-semibold">Learn more</CTALink>
     </div>
   );
 }

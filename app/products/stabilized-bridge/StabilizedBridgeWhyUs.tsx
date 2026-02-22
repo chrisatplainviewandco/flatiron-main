@@ -62,8 +62,8 @@ export default function StabilizedBridgeWhyUs() {
           <div className="lg:pt-[86px]">
             <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-md">
               <Image
-                src="/images/loan-construction.jpg"
-                alt="Construction framing aerial view"
+                src="/images/stabilized-bridge-why-us.png"
+                alt="Professional filling out application form in meeting"
                 fill
                 className="object-cover"
               />

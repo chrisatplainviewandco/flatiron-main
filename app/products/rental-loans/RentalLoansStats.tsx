@@ -13,7 +13,7 @@ export default function RentalLoansStats() {
   return (
     <Section paddingY="lg">
       <Container>
-        <StatsGrid stats={stats} columns={4} alignment="center" valueSize="xl" />
+        <StatsGrid stats={stats} columns={4} alignment="center" valueSize="md" />
       </Container>
     </Section>
   );
