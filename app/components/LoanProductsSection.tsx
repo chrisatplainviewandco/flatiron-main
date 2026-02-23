@@ -31,7 +31,7 @@ const loanProducts: LoanProduct[] = [
     description:
       "Short-term financing for investors renovating and reselling residential properties. Loans move fast and can cover both acquisition and rehab costs, helping clients complete improvements quickly and maximize resale value.",
     features: [
-      "$500k–$10M+ loans",
+      "$1M–$10M+ loans",
       "1-4 unit properties",
       "Close within 5 days*",
     ],
@@ -44,7 +44,7 @@ const loanProducts: LoanProduct[] = [
     description:
       "Financing for new builds from land through vertical construction. Ideal for residential and small commercial developers who need structured draws, clear timelines, and reliable capital to take projects from concept to completion.",
     features: [
-      "$500k–$10M+ loans",
+      "$1M–$10M+ loans",
       "1-4 unit properties",
       "Land purchases or knockdowns",
     ],
@@ -57,7 +57,7 @@ const loanProducts: LoanProduct[] = [
     description:
       "Capital for acquiring undeveloped or lightly improved land. Useful for land banking, entitlement work, rezoning, or prepping a site for future development. Helps investors secure strategic parcels early in the process.",
     features: [
-      "$500k–$10M+ loans",
+      "$1M–$10M+ loans",
       "1-4 unit properties",
       "Close within 5 days*",
     ],
@@ -70,7 +70,7 @@ const loanProducts: LoanProduct[] = [
     description:
       "Short-term funding for income-producing properties that are already leased and generating cash flow. Provides quick liquidity for refinancing, improvements, or new opportunities without the delays of traditional bank loans.",
     features: [
-      "$500k–$10M+ loans",
+      "$1M–$10M+ loans",
       "Minimal documentation required",
       "Short term loans on cash flowing properties",
     ],

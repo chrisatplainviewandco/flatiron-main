@@ -13,11 +13,11 @@ export default function BigTextSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           {/* Left Column - Headline: Large, bold statement with blue accent */}
           <h2 className="text-display-md text-neutral-black">
-            Flatiron is the{" "}
+            Flatiron is the most{" "}
             <span className="text-primary-blue">
-              fastest, most active private lender
+              active and fastest private lender
             </span>{" "}
-            to luxury homes in the country.
+            to luxury home builders in the country.
           </h2>
 
           {/* Right Column - Body Copy: Supporting narrative and context */}
