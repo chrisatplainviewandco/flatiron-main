@@ -50,7 +50,7 @@ export default function RealEstateAgentsHero() {
 
           {/* Sub-CTA Text */}
           <p className="text-sm italic text-white/80 mt-6">
-            Instant generation. No cost. No credit pull.
+            Instant generation. No cost.
           </p>
         </div>
       </div>

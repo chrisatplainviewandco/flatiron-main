@@ -5,8 +5,6 @@ import StatsGrid from "@/app/components/shared/StatsGrid";
 export default function AgentsStats() {
   const stats = [
     { value: "Same-day", label: "Proof of funds" },
-    { value: "No", label: "Tax returns required" },
-    { value: "No", label: "DTI/Income Verification" },
     { value: "5-day", label: "Closing speed" },
   ];
 
@@ -15,7 +13,7 @@ export default function AgentsStats() {
       <Container>
         <StatsGrid
           stats={stats}
-          columns={4}
+          columns={2}
           alignment="center"
           valueSize="md"
         />

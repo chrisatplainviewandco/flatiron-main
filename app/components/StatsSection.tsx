@@ -8,10 +8,10 @@ import { useCountUp } from "../hooks/useCountUp";
 const easeOutQuart = (t: number) => 1 - Math.pow(1 - t, 4);
 
 const statConfigs = [
-  { end: 10, prefix: "", suffix: "K+", decimals: 0, label: "Transactions" },
-  { end: 1, prefix: "$", suffix: "B+", decimals: 0, label: "Capital Deployed" },
+  { end: 1000, prefix: "", suffix: "+", decimals: 0, label: "Transactions" },
+  { end: 1.5, prefix: "$", suffix: "B+", decimals: 1, label: "Capital Deployed" },
   { end: 96, prefix: "", suffix: "%", decimals: 0, label: "Satisfaction Rating" },
-  { end: 2.5, prefix: "", suffix: "k+", decimals: 1, label: "Investors Supported" },
+  { end: 1000, prefix: "", suffix: "+", decimals: 0, label: "Investors Supported" },
 ];
 
 /**
@@ -21,10 +21,10 @@ export default function StatsSection() {
   const [start, setStart] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
-  const value1 = useCountUp({ end: 10, duration: 2000, decimals: 0, start, easing: easeOutQuart });
-  const value2 = useCountUp({ end: 1, duration: 2000, decimals: 0, start, easing: easeOutQuart });
+  const value1 = useCountUp({ end: 1000, duration: 2000, decimals: 0, start, easing: easeOutQuart });
+  const value2 = useCountUp({ end: 1.5, duration: 2000, decimals: 1, start, easing: easeOutQuart });
   const value3 = useCountUp({ end: 96, duration: 2000, decimals: 0, start, easing: easeOutQuart });
-  const value4 = useCountUp({ end: 2.5, duration: 2000, decimals: 1, start, easing: easeOutQuart });
+  const value4 = useCountUp({ end: 1000, duration: 2000, decimals: 0, start, easing: easeOutQuart });
 
   const values = [value1, value2, value3, value4];
 
@@ -48,18 +48,22 @@ export default function StatsSection() {
       <Section paddingY="none" className="py-14">
         <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {statConfigs.map((stat, index) => (
-            <div key={index} className="text-left">
-              <div className="text-display-lg font-normal text-primary-blue">
-                {stat.prefix}
-                {values[index]}
-                {stat.suffix}
+          {statConfigs.map((stat, index) => {
+            const displayValue = values[index].toLocaleString();
+
+            return (
+              <div key={index} className="text-left">
+                <div className="text-display-lg font-normal text-primary-blue">
+                  {stat.prefix}
+                  {displayValue}
+                  {stat.suffix}
+                </div>
+                <div className="text-display-sm text-neutral-gray-900 mt-2">
+                  {stat.label}
+                </div>
               </div>
-              <div className="text-display-sm text-neutral-gray-900 mt-2">
-                {stat.label}
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
         </Container>
       </Section>

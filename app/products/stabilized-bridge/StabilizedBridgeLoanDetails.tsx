@@ -7,7 +7,7 @@ export default function StabilizedBridgeLoanDetails() {
   const loanStats = [
     {
       label: "LOAN AMOUNT",
-      value: "$1M–$10M+",
+      value: "$1M–$20M+",
       subtext: "12-24 month options",
     },
     {

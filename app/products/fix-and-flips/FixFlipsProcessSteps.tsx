@@ -18,7 +18,7 @@ export default function FixFlipsProcessSteps() {
     },
     {
       number: 3,
-      title: "Fund & fix (5 days)",
+      title: "Fund & fix (7 days)",
       description:
         "We handle title and appraisal fast so you can start renovations.",
     },
@@ -35,10 +35,6 @@ export default function FixFlipsProcessSteps() {
             <h2 className="text-display-md text-neutral-black mb-4">
               <span className="text-primary-blue">How fast</span> can we close?
             </h2>
-
-            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
-              Here&apos;s how we turn capital raised into real returns.
-            </p>
 
             <Button variant="primary" size="md" href="#get-quote" className="uppercase">
               Book A Call

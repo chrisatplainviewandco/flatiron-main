@@ -9,7 +9,7 @@ import InvestorsProcessSteps from "./InvestorsProcessSteps";
 import InvestorsFAQ from "./InvestorsFAQ";
 import InvestorsContactForm from "./InvestorsContactForm";
 
-export default function InvestorsPage() {
+export default function DirectClientsPage() {
   return (
     <>
       <Nav />

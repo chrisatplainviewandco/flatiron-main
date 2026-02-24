@@ -22,17 +22,17 @@ const menuItems: MenuItem[] = [
   {
     label: "Loan Programs",
     children: [
-      { label: "Fix & Flip", href: "/products/fix-and-flips" },
       { label: "Rental Loans", href: "/products/rental-loans" },
       { label: "Stabilized Bridge", href: "/products/stabilized-bridge" },
+      { label: "Fix & Flip", href: "/products/fix-and-flips" },
     ],
   },
   {
     label: "For Partners",
     children: [
+      { label: "For Direct Clients", href: "/partners/direct-clients" },
       { label: "For Brokers", href: "/partners/brokers" },
       { label: "For Agents", href: "/partners/real-estate-agents" },
-      { label: "For Investors", href: "/partners/investors" },
     ],
   },
   { label: "Company", href: "/company" },

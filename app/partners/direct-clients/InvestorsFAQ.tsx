@@ -16,7 +16,7 @@ const faqItems = [
   {
     question: "What is the pre-qualification process like?",
     answer:
-      "If your project meets our requirements, you will receive your pre-authorization with a rate lock on the same day.",
+      "If your project meets our requirements, you will receive your pre-authorization on the same day.",
   },
   {
     question: "How does the loan process work?",
@@ -26,7 +26,7 @@ const faqItems = [
   {
     question: "How soon will I be able to close?",
     answer:
-      "Once all of the specific requirements are met, we can close within *five business days of appraisal and clear title.",
+      "Once all of the specific requirements are met, we can close within *seven business days of appraisal and clear title.",
   },
 ];
 

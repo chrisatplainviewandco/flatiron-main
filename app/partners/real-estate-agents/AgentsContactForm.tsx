@@ -17,7 +17,8 @@ export default function AgentsContactForm() {
             </h2>
 
             <p className="text-base text-neutral-gray-700 leading-relaxed">
-              Discover how we turn capital raised into real returns.
+              Stop worrying about financing falling through. Have confidence in
+              your financing with Flatiron.
             </p>
           </div>
 

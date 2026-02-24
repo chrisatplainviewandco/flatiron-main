@@ -14,7 +14,7 @@ const valueProps: ValueProp[] = [
   {
     title: "Fast, dependable closings",
     description:
-      "Same-day commitments and closings in as little as five business days keep your projects moving without delay.",
+      "Same-day commitments and closings in as little as seven business days keep your projects moving without delay.",
   },
   {
     title: "Competitive, direct-lender rates",

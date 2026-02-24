@@ -37,7 +37,7 @@ export default function StabilizedBridgeHero() {
 
           {/* Subtext */}
           <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Flexible 12-24 month financing for &quot;in-between&quot; deals. Close in 5 days. No heavy rehab required. No long-term lock-in.
+            Flexible 12-24 month financing for &quot;in-between&quot; deals. Close in 7 business days. No heavy rehab required. No long-term lock-in.
           </p>
 
           {/* CTA Button */}

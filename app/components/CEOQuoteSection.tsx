@@ -13,14 +13,14 @@ export default function CEOQuoteSection() {
           <div>
             <img
               src="/images/home-robert.png"
-              alt="Robert J. Talas, Co-founder & CEO"
+              alt="Robert Talas, Founding Partner"
               className="w-full rounded-xl object-cover"
             />
           </div>
 
           {/* Right - Quote Content */}
           <div>
-            <AccentPill eyebrow="FROM OUR FOUNDER" />
+            <AccentPill eyebrow="FROM OUR FOUNDING PARTNER" />
 
             <blockquote className="text-heading-lg mb-8">
               &quot;Our mission has always been simple: give investors and
@@ -34,10 +34,10 @@ export default function CEOQuoteSection() {
 
             <div>
               <p className="text-body-lg tracking-[-0.02em] text-neutral-gray-900">
-                Robert J. Talas
+                Robert Talas
               </p>
               <p className="text-body-xs text-neutral-gray-700">
-                Co-founder & CEO
+                Founding Partner
               </p>
             </div>
           </div>

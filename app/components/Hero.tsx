@@ -28,9 +28,9 @@ export default function Hero() {
               Build Faster.
             </h1>
             <p className="text-hero-subtitle text-white max-w-3xl mb-12">
-              We are real estate at speed: the fastest private lender in luxury
-              home building in the world; built for the builders, developers,
-              and investors who push the market forward.
+              We are real estate at speed: the fastest private lender to luxury
+              home builders in the world. We support builders, developers, and
+              investors who push the market forward.
             </p>
 
             {/* CTA Buttons */}

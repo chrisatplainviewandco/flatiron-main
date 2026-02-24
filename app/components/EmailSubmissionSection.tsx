@@ -13,7 +13,7 @@ export default function EmailSubmissionSection() {
             <SectionHeader
               eyebrow="CONTACT US"
               heading={<>Let&apos;s <span className="text-primary-blue">make it happen.</span></>}
-              description="Discover how we turn capital raised into real returns."
+              description="Share your contact details and one of our loan experts will be in touch immediately."
             />
           </div>
 

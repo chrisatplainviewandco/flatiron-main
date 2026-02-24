@@ -20,7 +20,7 @@ export default function CompanyWhatWeDo() {
               We specialize in bridge loans, construction and rehabilitation
               financing, and 30-year rental investment products—providing
               holistic solutions for both short-term and long-term financing
-              needs. Our loan products range from $100K to $10M, with a
+              needs. Our loan products range from $1M to $20M, with a
               particular expertise in financing luxury residential projects.
             </p>
 

@@ -34,13 +34,10 @@ export default function StabilizedBridgeProcessSteps() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           {/* Left Column - Header + CTA */}
           <div>
-            <h2 className="text-display-md text-neutral-black mb-4">
-              Your roadmap to liquidity.
+            <h2 className="text-display-md text-neutral-black mb-8">
+              Your roadmap to{" "}
+              <span className="text-primary-blue">liquidity.</span>
             </h2>
-
-            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
-              Here&apos;s how we turn capital raised into real returns.
-            </p>
 
             <Button variant="primary" size="md" href="#get-quote" className="uppercase">
               Book A Call

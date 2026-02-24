@@ -27,7 +27,7 @@ export default function InvestorsHero() {
         <div className="flex-1 flex flex-col justify-center items-center max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            FOR INVESTORS
+            FOR DIRECT CLIENTS
           </p>
 
           {/* Headline */}

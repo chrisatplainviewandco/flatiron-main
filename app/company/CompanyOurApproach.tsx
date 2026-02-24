@@ -18,8 +18,8 @@ const approaches = [
   {
     image: "/images/approach-guarantees.png",
     alt: "Professional discussing loan terms",
-    title: "Personal guarantees",
-    description: "Additional downside protection from borrowers.",
+    title: "Machine learning",
+    description: "Improve strategic decision making.",
   },
   {
     image: "/images/approach-servicing.png",
@@ -39,17 +39,15 @@ export default function CompanyOurApproach() {
           <div>
             <AccentPill eyebrow="OUR APPROACH" />
             <h2 className="text-display-md text-neutral-black">
-              A{" "}
-              <span className="text-primary-blue">
-                disciplined, risk-first
-              </span>{" "}
+              A <span className="text-primary-blue">disciplined</span>{" "}
               investment framework.
             </h2>
           </div>
           <p className="text-body-lg text-neutral-gray-700 leading-relaxed lg:pt-24">
             We employ a &quot;belt and suspenders&quot; philosophy to
             underwriting, simultaneously evaluating loan collateral, borrower
-            profiles, and business plans.
+            profiles, and business plans. We focus on data analytics to make the
+            best decisions possible.
           </p>
         </div>
 

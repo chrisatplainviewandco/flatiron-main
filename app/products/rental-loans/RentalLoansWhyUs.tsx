@@ -23,7 +23,7 @@ export default function RentalLoansWhyUs() {
             <h2 className="text-heading-xl font-medium text-neutral-black mb-6">
               We lend on{" "}
               <span className="text-primary-blue">
-                the asset, not your paycheck.
+                the asset and rental income.
               </span>
             </h2>
 

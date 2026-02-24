@@ -4,7 +4,6 @@ import StatsGrid from "@/app/components/shared/StatsGrid";
 
 export default function RentalLoansStats() {
   const stats = [
-    { value: "No", label: "Tax returns required" },
     { value: "No", label: "Employment verification" },
     { value: "No", label: "DTI calculations" },
     { value: "30-year", label: "Fixed terms" },
@@ -13,7 +12,7 @@ export default function RentalLoansStats() {
   return (
     <Section paddingY="lg">
       <Container>
-        <StatsGrid stats={stats} columns={4} alignment="center" valueSize="md" />
+        <StatsGrid stats={stats} columns={3} alignment="center" valueSize="md" />
       </Container>
     </Section>
   );

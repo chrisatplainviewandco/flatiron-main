@@ -14,8 +14,8 @@ interface ValueProp {
 const valueProps: ValueProp[] = [
   {
     title: "Same-Day Term Sheets",
-    description: "Submit a deal at 9 AM, get terms by 5 PM.",
-    video: "/videos/value-prop-2.mp4",
+    description: "The fastest in the business.",
+    video: "/videos/same-day-term-sheets.mp4",
   },
   {
     title: "Direct Access",
@@ -24,8 +24,8 @@ const valueProps: ValueProp[] = [
   },
   {
     title: "Nationwide Reach",
-    description: "Lending in NY, FL, CA, TX, CO, AZ, and beyond.",
-    video: "/videos/value-prop-3.mp4",
+    description: "We are nationwide lenders.",
+    video: "/videos/nationwide-reach.mp4",
   },
 ];
 

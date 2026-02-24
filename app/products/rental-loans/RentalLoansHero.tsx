@@ -32,12 +32,12 @@ export default function RentalLoansHero() {
 
           {/* Headline */}
           <h1 className="text-display-lg text-white mb-6">
-            Stop submitting tax returns.
+            Qualify based on cash flow, not personal income.
           </h1>
 
           {/* Subtext */}
           <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Qualify based on the property&apos;s cash flow, not your personal income. 30-Year Fixed Rates. Closes in as little as 10 days.
+            10-year interest-only. 30-year fixed loans. Close in as little as 7 business days.
           </p>
 
           {/* CTA Button */}

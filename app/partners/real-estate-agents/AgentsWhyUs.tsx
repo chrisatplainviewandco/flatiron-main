@@ -32,13 +32,13 @@ export default function AgentsWhyUs() {
             <AccentPill eyebrow="WHY AGENTS LOVE US" />
 
             <h2 className="text-display-md text-neutral-black mb-4">
-              <span className="text-primary-blue">Stop losing deals</span> to
-              &quot;Cash&quot; buyers.
+              <span className="text-primary-blue">Stop losing deals</span> over
+              financing.
             </h2>
 
             <p className="text-base text-neutral-gray-700 leading-relaxed mb-8">
-              You&apos;ve done the work. You found the property. You found the
-              buyer. Don&apos;t let a slow bank kill your commission.
+              Flatiron provides instant financing for investors and closes as fast
+              as the file can be cleared.
             </p>
 
             <ul className="space-y-4">

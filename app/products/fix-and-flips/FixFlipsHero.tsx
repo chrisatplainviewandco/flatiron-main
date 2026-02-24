@@ -27,7 +27,7 @@ export default function FixFlipsHero() {
         <div className="flex-1 flex flex-col justify-center items-center max-w-container-max mx-auto px-4 md:px-8 lg:px-20 w-full text-center">
           {/* Eyebrow */}
           <p className="text-xs font-semibold text-white uppercase tracking-wider mb-6">
-            FIX & FLIPS
+            FIX & FLIP
           </p>
 
           {/* Headline */}
@@ -37,7 +37,7 @@ export default function FixFlipsHero() {
 
           {/* Subtext */}
           <p className="text-hero-subtitle text-white max-w-3xl mx-auto mb-12 leading-relaxed">
-            Direct lending with in-house decisions. We provide term sheets in hours and funding in as little as 5 days.
+            Direct lending with in-house decisions. We provide term sheets in hours and funding in as little as 7 business days.
           </p>
 
           {/* CTA Button */}

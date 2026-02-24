@@ -12,7 +12,7 @@ export default function FixFlipsStats() {
   const stats = [
     { value: "Same-day", label: "Commitments" },
     { value: "In-house", label: "Underwriting" },
-    { value: "5-day", label: "Closing capability" },
+    { value: "7-day", label: "Closing capability" },
     { value: "100%", label: "Rehab financing" },
   ];
 

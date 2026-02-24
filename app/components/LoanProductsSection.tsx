@@ -26,32 +26,6 @@ interface LoanProduct {
  */
 const loanProducts: LoanProduct[] = [
   {
-    id: "fix-and-flip",
-    title: "Fix & Flip",
-    description:
-      "Short-term financing for investors renovating and reselling residential properties. Loans move fast and can cover both acquisition and rehab costs, helping clients complete improvements quickly and maximize resale value.",
-    features: [
-      "$1M–$10M+ loans",
-      "1-4 unit properties",
-      "Close within 5 days*",
-    ],
-    image: "/images/loan-fix-flip.jpg",
-    href: "/products/fix-and-flips",
-  },
-  {
-    id: "ground-up-construction",
-    title: "Ground-Up Construction",
-    description:
-      "Financing for new builds from land through vertical construction. Ideal for residential and small commercial developers who need structured draws, clear timelines, and reliable capital to take projects from concept to completion.",
-    features: [
-      "$1M–$10M+ loans",
-      "1-4 unit properties",
-      "Land purchases or knockdowns",
-    ],
-    image: "/images/loan-construction.jpg",
-    href: "/products/rental-loans",
-  },
-  {
     id: "land-purchase",
     title: "Land Purchase",
     description:
@@ -59,9 +33,22 @@ const loanProducts: LoanProduct[] = [
     features: [
       "$1M–$10M+ loans",
       "1-4 unit properties",
-      "Close within 5 days*",
     ],
     image: "/images/loan-land.jpg",
+    href: "/products/rental-loans",
+  },
+  {
+    id: "ground-up-construction",
+    title: "Ground-Up Construction",
+    description:
+      "Financing for new builds from land through vertical construction. Ideal for residential and small commercial developers who need structured draws, clear timelines, and reliable capital to take projects from concept to completion.",
+    features: [
+      "$1M–$20M+ loans",
+      "1-4 unit properties",
+      "Condo, PUD, townhouse projects",
+      "Land purchases or knockdowns",
+    ],
+    image: "/images/loan-construction.jpg",
     href: "/products/rental-loans",
   },
   {
@@ -76,6 +63,18 @@ const loanProducts: LoanProduct[] = [
     ],
     image: "/images/loan-bridge.jpg",
     href: "/products/stabilized-bridge",
+  },
+  {
+    id: "fix-and-flip",
+    title: "Fix & Flip",
+    description:
+      "Short-term financing for investors renovating and reselling residential properties. Loans move fast and can cover both acquisition and rehab costs, helping clients complete improvements quickly and maximize resale value.",
+    features: [
+      "$1M–$10M+ loans",
+      "1-4 unit properties",
+    ],
+    image: "/images/loan-fix-flip.jpg",
+    href: "/products/fix-and-flips",
   },
 ];
 
@@ -147,11 +146,11 @@ export default function LoanProductsSection() {
 
           {/* Description + CTA Button */}
           <div className="flex flex-col lg:flex-row lg:justify-between lg:items-center mt-6 gap-6">
-            <p className="text-body-md text-neutral-gray-700 leading-normal max-w-200">
-              Whether you&apos;re flipping homes, building from the ground up, or
-              bridging to your next opportunity, we provide flexible financing
-              tailored to real estate investors and developers.
-            </p>
+          <p className="text-body-md text-neutral-gray-700 leading-normal max-w-200">
+              Whether you&apos;re buying land, building from the ground up, renovating,
+              or just need to recapitalize your assets, we provide flexible
+              financing tailored to real estate investors and developers.
+          </p>
             <Button variant="primary" size="md" href="#get-quote" className="uppercase whitespace-nowrap">
               BOOK A CALL
             </Button>

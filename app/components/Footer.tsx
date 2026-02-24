@@ -81,10 +81,10 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/partners/investors"
+                  href="/partners/direct-clients"
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
-                  For Borrowers
+                  For Direct Clients
                 </Link>
               </li>
             </ul>

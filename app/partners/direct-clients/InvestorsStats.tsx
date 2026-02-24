@@ -4,9 +4,9 @@ import StatsGrid from "@/app/components/shared/StatsGrid";
 
 export default function InvestorsStats() {
   const stats = [
-    { value: "$1 billion+", label: "Funded" },
+    { value: "$1.5+ billion", label: "Funded" },
     { value: "Direct", label: "Lending" },
-    { value: "50 day", label: "Closings" },
+    { value: "7-day", label: "Closings" },
     { value: "48 hour", label: "Draws" },
   ];
 

@@ -5,7 +5,6 @@ import HeroFooterSection from "@/app/components/HeroFooterSection";
 import RealEstateAgentsHero from "./RealEstateAgentsHero";
 import AgentsStats from "./AgentsStats";
 import AgentsWhyUs from "./AgentsWhyUs";
-import AgentsProductOffering from "./AgentsProductOffering";
 import AgentsProcessSteps from "./AgentsProcessSteps";
 import AgentsFAQ from "./AgentsFAQ";
 import AgentsContactForm from "./AgentsContactForm";
@@ -19,10 +18,6 @@ export default function RealEstateAgentsPage() {
       <GradientSection>
         <AgentsStats />
         <AgentsWhyUs />
-      </GradientSection>
-
-      <GradientSection>
-        <AgentsProductOffering />
       </GradientSection>
 
       <GradientSection>

@@ -15,6 +15,14 @@ interface ClientType {
 
 const clientTypes: ClientType[] = [
   {
+    id: "borrowers",
+    title: "For Direct Clients",
+    description:
+      "Access the liquidity you need to seize investment opportunities instantly. From fix-and-flip to ground-up construction, we offer flexible terms and rapid funding to fuel your portfolio growth.",
+    image: "/images/client-borrowers.png",
+    href: "/partners/direct-clients",
+  },
+  {
     id: "brokers",
     title: "For Brokers",
     description:
@@ -29,14 +37,6 @@ const clientTypes: ClientType[] = [
       "Help your clients win in competitive markets by removing financing hurdles. Our streamlined approval process turns contingencies into confidence, ensuring your deals close on time, every time.",
     image: "/images/client-agents.png",
     href: "/partners/real-estate-agents",
-  },
-  {
-    id: "borrowers",
-    title: "For Borrowers",
-    description:
-      "Access the liquidity you need to seize investment opportunities instantly. From fix-and-flip to ground-up construction, we offer flexible terms and rapid funding to fuel your portfolio growth.",
-    image: "/images/client-borrowers.png",
-    href: "/partners/investors",
   },
 ];
 

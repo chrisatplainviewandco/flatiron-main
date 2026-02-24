@@ -9,7 +9,6 @@ import PropertyListingsSection from "./components/PropertyListingsSection";
 import HowItWorksSection from "./components/HowItWorksSection";
 import WhoWeWorkWithSection from "./components/WhoWeWorkWithSection";
 import GradientSection from "./components/GradientSection";
-import TestimonialsSection from "./components/TestimonialsSection";
 import WhyFlatironSection from "./components/WhyFlatironSection";
 import EmailSubmissionSection from "./components/EmailSubmissionSection";
 import HeroFooterSection from "./components/HeroFooterSection";
@@ -43,11 +42,6 @@ export default function Home() {
       <GradientSection>
         <GeographicCoverageSection />
         <PropertyListingsSection />
-      </GradientSection>
-
-      {/* Social proof */}
-      <GradientSection>
-        <TestimonialsSection />
       </GradientSection>
 
       {/* Value props + email capture */}

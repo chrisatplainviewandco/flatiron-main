@@ -21,8 +21,8 @@ export default function GeographicCoverageSection() {
               Real estate is local, but your access to capital shouldn&apos;t be
               limited by zip code. We combine the strength of a national balance
               sheet with deep, market-specific underwriting knowledge. Whether
-              it&apos;s a fix-and-flip in Florida or a multi-family in Montana,
-              we understand the asset and the area.
+              it&apos;s a fix-and-flip in Florida or a multi-family ground-up in
+              Colorado, we understand the asset and the area.
             </p>
           </div>
         </div>

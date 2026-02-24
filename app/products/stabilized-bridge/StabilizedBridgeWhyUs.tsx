@@ -39,12 +39,6 @@ export default function StabilizedBridgeWhyUs() {
               </span>
             </h2>
 
-            {/* Body */}
-            <p className="text-body-md text-neutral-gray-700 leading-relaxed mb-8">
-              Sometimes a 30-year loan takes too long, and a Fix & Flip loan is
-              too expensive. The Stabilized Bridge is the perfect middle ground.
-            </p>
-
             {/* Checklist */}
             <ul className="space-y-4">
               {benefits.map((benefit, index) => (

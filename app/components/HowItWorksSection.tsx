@@ -27,7 +27,7 @@ const steps: Step[] = [
     number: 3,
     title: "Fund your project.",
     description:
-      "Close deal within 5 business days of clear title and appraisal.",
+      "Close deal immediately with clear title and appraisal.",
   },
 ];
 
@@ -40,9 +40,8 @@ export default function HowItWorksSection() {
           <div>
             <SectionHeader
               eyebrow="HOW IT WORKS"
-              heading="Get funded in under 5 days."
-              highlightWords={['under 5 days']}
-              description="Here's how we turn capital raised into real returns."
+              heading="Get funded in under 7 business days."
+              highlightWords={['under 7 business days']}
             />
             <Button variant="primary" size="md" href="#get-quote" className="mt-8 uppercase">
               BOOK A CALL

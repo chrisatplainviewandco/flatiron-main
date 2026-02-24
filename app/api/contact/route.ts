@@ -3,7 +3,7 @@ import { Resend } from "resend";
 
 // Set RESEND_API_KEY in .env.local (get a key at resend.com).
 // Optional: CONTACT_FROM_EMAIL for a custom "from" address (e.g. noreply@yourdomain.com).
-const TO_EMAIL = "st@flatironrealtycapital.com";
+const TO_EMAIL = "bb@flatironrealtycapital.com";
 const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL ?? "Flatiron Website <onboarding@resend.dev>";
 
 export async function POST(request: Request) {

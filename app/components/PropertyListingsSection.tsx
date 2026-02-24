@@ -89,9 +89,6 @@ function PropertyCard({ property }: { property: Property }) {
           {property.location}
         </p>
         <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
-        <p className="text-body-md font-medium text-neutral-black mb-1">
-          {property.address}
-        </p>
         <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
         <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
       </div>

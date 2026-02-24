@@ -3,7 +3,7 @@ import Container from "@/app/components/shared/Container";
 import StatsGrid from "@/app/components/shared/StatsGrid";
 
 const stats = [
-  { value: "$2B+", label: "Assets under management" },
+  { value: "$1B+", label: "Assets under management" },
   { value: "8 years", label: "Of history delivery for our clients" },
 ];
 

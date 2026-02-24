@@ -7,13 +7,9 @@ const stats = [
     value: "$1+ billion",
     label: "Total credit facilities secured (as of Q2 2026)",
   },
-  {
-    value: "UBS O'Connor Capital Solutions",
-    label: "Strategic co-investment partnership",
-  },
   { value: "$435 million", label: "Lifetime bridge loan originations" },
-  { value: "800+ mortgages", label: "Mortgage loans funded" },
-  { value: "$2+ billion", label: "In assets under management" },
+  { value: "1,000+", label: "Transactions" },
+  { value: "$1.2B+", label: "In assets under management" },
 ];
 
 export default function CompanyByTheNumbers() {
@@ -53,7 +49,7 @@ export default function CompanyByTheNumbers() {
                 key={stat.value}
                 className="border-l-4 border-primary-blue pl-6"
               >
-                <div className={stat.value === "UBS O'Connor Capital Solutions" ? "text-display-sm text-neutral-black" : "text-display-md text-neutral-black"}>
+                <div className="text-display-md text-neutral-black">
                   {stat.value}
                 </div>
                 <div className="text-body-md text-neutral-gray-700">

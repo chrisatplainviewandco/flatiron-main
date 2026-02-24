@@ -12,7 +12,7 @@ interface HeroFooterSectionProps {
 
 export default function HeroFooterSection({
   title = "We are the fastest lender in real estate.",
-  subtitle = "With 25 years in the industry, we will grow your real estate business. Get an immediate response today.",
+  subtitle = "With 20+ years in the industry, we will grow your real estate business. Speak with an expert today.",
   ctaText,
   ctaHref = "/contact",
 }: HeroFooterSectionProps) {
