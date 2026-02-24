@@ -99,13 +99,23 @@ export async function POST(req: NextRequest) {
 </html>`;
 
   try {
-    await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: FROM_EMAIL,
       to: TO_EMAIL,
       replyTo: email,
       subject: `New Inquiry from ${safeName}`,
       html,
     });
+
+    if (error) {
+      console.error("Resend error:", error);
+      return NextResponse.json(
+        { error: "Failed to send message. Please try again.", details: error },
+        { status: 500 },
+      );
+    }
+
+    console.log("Email sent successfully:", { data });
 
     return NextResponse.json({ success: true });
   } catch {
