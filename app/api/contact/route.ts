@@ -3,7 +3,7 @@ import { Resend } from "resend";
 
 // Set RESEND_API_KEY in .env.local (get a key at resend.com).
 // Optional: CONTACT_FROM_EMAIL for a custom "from" address (e.g. noreply@yourdomain.com).
-const TO_EMAIL = "contact@flatironrealtycapital.com";
+const TO_EMAIL = "st@flatironrealtycapital.com";
 const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL ?? "Flatiron Website <onboarding@resend.dev>";
 
 export async function POST(request: Request) {
@@ -33,9 +33,9 @@ export async function POST(request: Request) {
     }
 
     const resend = new Resend(process.env.RESEND_API_KEY);
-    const { error } = await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: FROM_EMAIL,
-      to: TO_EMAIL,
+      to: [TO_EMAIL],
       subject: `Contact form: ${name.trim()}`,
       replyTo: email.trim(),
       text: [
@@ -50,8 +50,12 @@ export async function POST(request: Request) {
 
     if (error) {
       console.error("Resend error:", error);
+      const message =
+        typeof error === "object" && error !== null && "message" in error
+          ? String((error as { message?: string }).message)
+          : "Failed to send email";
       return NextResponse.json(
-        { error: "Failed to send email" },
+        { error: process.env.NODE_ENV === "development" ? message : "Failed to send email" },
         { status: 500 }
       );
     }
