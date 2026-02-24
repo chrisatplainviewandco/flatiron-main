@@ -1,10 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
-import { Resend } from "resend";
+import { SESClient, SendEmailCommand } from "@aws-sdk/client-ses";
 
 const TO_EMAIL = "st@flatironrealtycapital.com";
-const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL ?? "onboarding@resend.dev";
+const FROM_EMAIL = '"Flatiron Realty Capital" <no-reply@mango.nyc>';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const client = new SESClient({
+  region: process.env.AWS_SES_REGION!,
+  credentials: {
+    accessKeyId: process.env.AWS_ACCESS_KEY_ID!,
+    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
+  },
+});
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
@@ -99,26 +105,33 @@ export async function POST(req: NextRequest) {
 </html>`;
 
   try {
-    const { data, error } = await resend.emails.send({
-      from: FROM_EMAIL,
-      to: TO_EMAIL,
-      replyTo: email,
-      subject: `New Inquiry from ${safeName}`,
-      html,
+    const command = new SendEmailCommand({
+      Destination: {
+        ToAddresses: [TO_EMAIL],
+      },
+      Message: {
+        Body: {
+          Html: {
+            Charset: "UTF-8",
+            Data: html,
+          },
+        },
+        Subject: {
+          Charset: "UTF-8",
+          Data: `New Inquiry from ${safeName}`,
+        },
+      },
+      Source: FROM_EMAIL,
+      ReplyToAddresses: [email],
     });
 
-    if (error) {
-      console.error("Resend error:", error);
-      return NextResponse.json(
-        { error: "Failed to send message. Please try again.", details: error },
-        { status: 500 },
-      );
-    }
+    const data = await client.send(command);
 
-    console.log("Email sent successfully:", { data });
+    console.log("Email sent successfully:", { messageId: data.MessageId });
 
     return NextResponse.json({ success: true });
-  } catch {
+  } catch (err) {
+    console.error("SES error:", err);
     return NextResponse.json(
       { error: "Failed to send message. Please try again." },
       { status: 500 },
