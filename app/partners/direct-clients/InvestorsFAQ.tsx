@@ -26,7 +26,7 @@ const faqItems = [
   {
     question: "How soon will I be able to close?",
     answer:
-      "Once all of the specific requirements are met, we can close within *seven business days of appraisal and clear title.",
+      "Once all of the specific requirements are met, we can close within seven business days of appraisal and clear title.",
   },
 ];
 

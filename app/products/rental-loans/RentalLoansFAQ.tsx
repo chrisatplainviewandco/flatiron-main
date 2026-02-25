@@ -26,7 +26,7 @@ const faqItems = [
   {
     question: "How soon can you fund the project?",
     answer:
-      "With a clear title and appraisal, we can schedule closing as soon as 5 business days*.",
+      "With a clear title and appraisal, we can schedule closing as soon as 7 business days.",
   },
 ];
 
