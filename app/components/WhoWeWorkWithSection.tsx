@@ -74,10 +74,10 @@ export default function WhoWeWorkWithSection() {
                 heading={
                   <>
                     Capital for{" "}
-                    <span className="text-primary-blue">every role</span>.
+                    <span className="text-primary-blue">every role.</span>
                     <br />
                     Success for{" "}
-                    <span className="text-primary-blue">every client</span>.
+                    <span className="text-primary-blue">every client.</span>
                   </>
                 }
               />
