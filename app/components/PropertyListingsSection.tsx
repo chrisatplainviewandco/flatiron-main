@@ -11,6 +11,7 @@ interface Property {
   tags: string[];
   location: string;
   price: string;
+  arv: string;
   address: string;
   cityState: string;
   details: string;
@@ -22,7 +23,8 @@ const properties: Property[] = [
     image: "/images/property-1.png",
     tags: ["GROUND-UP"],
     location: "HAMPTONS",
-    price: "$24,000,000",
+    price: "$12,500,000",
+    arv: "$24,000,000",
     address: "2 West Water Street, Residence B",
     cityState: "Water Mill, NY",
     details: "",
@@ -32,7 +34,8 @@ const properties: Property[] = [
     image: "/images/property-2.png",
     tags: ["LOAN"],
     location: "HAMPTONS",
-    price: "$16,000,000",
+    price: "$4,000,000",
+    arv: "$16,000,000",
     address: "2 West Water Street, Residence B",
     cityState: "East Hampton, NY",
     details: "",
@@ -42,7 +45,8 @@ const properties: Property[] = [
     image: "/images/property-3.png",
     tags: ["LOAN"],
     location: "MIAMI",
-    price: "$21,000,000",
+    price: "$12,000,000",
+    arv: "$21,000,000",
     address: "2 West Water Street, Residence B",
     cityState: "Miami Beach, FL",
     details: "",
@@ -52,7 +56,8 @@ const properties: Property[] = [
     image: "/images/property-4.png",
     tags: ["LOAN"],
     location: "MIAMI",
-    price: "$28,000,000",
+    price: "$10,000,000",
+    arv: "$28,000,000",
     address: "2 West Water Street, Residence B",
     cityState: "Miami, FL",
     details: "",
@@ -62,7 +67,8 @@ const properties: Property[] = [
     image: "/images/property-5.png",
     tags: ["LOAN"],
     location: "MIAMI",
-    price: "$13,400,000",
+    price: "$5,000,000",
+    arv: "$13,400,000",
     address: "3536 Douglas Rd",
     cityState: "Miami, FL",
     details: "",
@@ -72,7 +78,8 @@ const properties: Property[] = [
     image: "/images/property-6.png",
     tags: ["LOAN"],
     location: "GREENWICH",
-    price: "$9,475,000",
+    price: "$9,400,000",
+    arv: "$9,475,862",
     address: "6 Mohawk Ln",
     cityState: "Greenwich, CT",
     details: "",
@@ -82,7 +89,8 @@ const properties: Property[] = [
     image: "/images/property-7.png",
     tags: ["GROUND-UP"],
     location: "ENGLEWOOD",
-    price: "$9,400,000",
+    price: "$4,800,000",
+    arv: "$9,400,000",
     address: "388 Morrow Rd",
     cityState: "Englewood, NJ",
     details: "",
@@ -116,10 +124,12 @@ function PropertyCard({ property }: { property: Property }) {
           ))}
         </div>
         <p className="text-body-sm font-medium text-neutral-gray-900 mb-2">
-          {property.location}
+          {property.cityState}
         </p>
         <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
-        <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
+        <p className="text-body-sm text-neutral-gray-600 mb-2">
+          ARV: {property.arv}
+        </p>
         {property.details ? (
           <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
         ) : null}
