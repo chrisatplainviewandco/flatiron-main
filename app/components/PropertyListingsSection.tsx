@@ -19,43 +19,73 @@ interface Property {
 const properties: Property[] = [
   {
     id: "1",
-    image: "/images/property-1.jpg",
-    tags: ["FIX & FLIP", "5-DAY CLOSE", "$10M"],
-    location: "LAGUNA BEACH",
-    price: "$12,900,000",
+    image: "/images/property-1.png",
+    tags: ["GROUND-UP"],
+    location: "HAMPTONS",
+    price: "$24,000,000",
     address: "2 West Water Street, Residence B",
-    cityState: "Sag Harbor, NY 11101",
-    details: "4 Levels | 11,723 SF | 250 Frontage | 8 beds | 9F/1H baths",
+    cityState: "Water Mill, NY",
+    details: "",
   },
   {
     id: "2",
     image: "/images/property-2.png",
-    tags: ["GROUND-UP", "$5M", "7-DAY CLOSE"],
-    location: "TURKS & CAICOS",
-    price: "$18,900,000",
+    tags: ["LOAN"],
+    location: "HAMPTONS",
+    price: "$16,000,000",
     address: "2 West Water Street, Residence B",
-    cityState: "Sag Harbor, NY 11101",
-    details: "4 Levels | 11,723 SF | 250 Frontage | 8 beds | 9F/1H baths",
+    cityState: "East Hampton, NY",
+    details: "",
   },
   {
     id: "3",
-    image: "/images/property-3.jpg",
-    tags: ["RENNOVATION", "$20M", "5-DAY CLOSE"],
-    location: "UPPER WEST SIDE",
-    price: "$2,750,000",
+    image: "/images/property-3.png",
+    tags: ["LOAN"],
+    location: "MIAMI",
+    price: "$21,000,000",
     address: "2 West Water Street, Residence B",
-    cityState: "Sag Harbor, NY 11101",
-    details: "4 Levels | 11,723 SF | 250 Frontage | 8 beds | 9F/1H baths",
+    cityState: "Miami Beach, FL",
+    details: "",
   },
   {
     id: "4",
-    image: "/images/property-4.jpg",
-    tags: ["FIX & FLIP", "$2M"],
-    location: "LONG ISLAND SOUND",
-    price: "$1,900,000",
+    image: "/images/property-4.png",
+    tags: ["LOAN"],
+    location: "MIAMI",
+    price: "$28,000,000",
     address: "2 West Water Street, Residence B",
-    cityState: "Sag Harbor, NY 11101",
-    details: "4 Levels | 11,723 SF | 250 Frontage | 8 beds | 9F/1H baths",
+    cityState: "Miami, FL",
+    details: "",
+  },
+  {
+    id: "5",
+    image: "/images/property-5.png",
+    tags: ["LOAN"],
+    location: "MIAMI",
+    price: "$13,400,000",
+    address: "3536 Douglas Rd",
+    cityState: "Miami, FL",
+    details: "",
+  },
+  {
+    id: "6",
+    image: "/images/property-6.png",
+    tags: ["LOAN"],
+    location: "GREENWICH",
+    price: "$9,475,000",
+    address: "6 Mohawk Ln",
+    cityState: "Greenwich, CT",
+    details: "",
+  },
+  {
+    id: "7",
+    image: "/images/property-7.png",
+    tags: ["FIX & FLIP"],
+    location: "ENGLEWOOD",
+    price: "$9,400,000",
+    address: "388 Morrow Rd",
+    cityState: "Englewood, NJ",
+    details: "",
   },
 ];
 
@@ -63,7 +93,7 @@ function PropertyCard({ property }: { property: Property }) {
   return (
     <div className="shrink-0 w-80 md:w-92.5 overflow-hidden">
       {/* Image with Tags */}
-      <div className="relative h-52.5 rounded-lg overflow-hidden">
+      <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
         <Image
           src={property.image}
           alt={property.location}
@@ -90,7 +120,9 @@ function PropertyCard({ property }: { property: Property }) {
         </p>
         <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
         <p className="text-body-md text-neutral-black mb-2">{property.cityState}</p>
-        <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
+        {property.details ? (
+          <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>
+        ) : null}
       </div>
     </div>
   );
