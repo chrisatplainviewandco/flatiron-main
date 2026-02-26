@@ -150,10 +150,10 @@ export default function Footer() {
             <ul className="space-y-2 lg:space-y-4">
               <li>
                 <a
-                  href="tel:+15164126774"
+                  href="tel:+15167762520"
                   className="text-white text-body-xs hover:opacity-80 py-1 inline-block"
                 >
-                  1 (516) 412-6774
+                  (516) 776-2520
                 </a>
               </li>
               <li>

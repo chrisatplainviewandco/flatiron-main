@@ -13,7 +13,7 @@ export default function PrivacyPolicyContent() {
           <ul className="text-body-md text-neutral-gray-700 mb-6 list-disc pl-5 space-y-1">
             <li>150 Great Neck Rd, Great Neck, New York</li>
             <li>60 Madison Avenue, New York, New York</li>
-            <li>(516) 412-6774</li>
+            <li>(516) 776-2520</li>
           </ul>
 
           <p className="text-body-md text-neutral-gray-700 mb-6">
@@ -310,7 +310,7 @@ export default function PrivacyPolicyContent() {
           <p className="text-body-md text-neutral-gray-700">
             If you have any questions about this Privacy Policy, please contact
             us via email at contact@flatironrealtycapital.com or phone at (516)
-            412-6774.
+            776-2520.
           </p>
         </div>
       </Container>
