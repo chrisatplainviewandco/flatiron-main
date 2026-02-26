@@ -22,12 +22,9 @@ export default function BigTextSection() {
 
           {/* Right Column - Body Copy: Supporting narrative and context */}
           <p className="text-body-xl text-neutral-gray-900">
-            Traditional lenders and banks are slow and inefficient. Flatiron was
-            built for serious operators and investors who need access to capital
-            fast. With billions deployed at light speed, we deliver when timing
-            matters the most by removing the red tape from securing funding with
-            over 1,800 mortgage bankers and mortgage brokers actively transacting
-            with us.
+            Our borrowers and clients choose Flatiron over traditional banks and
+            other lenders who have historically been slow to close loans and
+            disburse draw funds. Flatiron and its clients thrive on efficiency.
           </p>
         </div>
       </Container>

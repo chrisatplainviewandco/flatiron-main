@@ -80,7 +80,7 @@ const properties: Property[] = [
   {
     id: "7",
     image: "/images/property-7.png",
-    tags: ["FIX & FLIP"],
+    tags: ["GROUND-UP"],
     location: "ENGLEWOOD",
     price: "$9,400,000",
     address: "388 Morrow Rd",
