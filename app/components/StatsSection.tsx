@@ -8,9 +8,9 @@ import { useCountUp } from "../hooks/useCountUp";
 const easeOutQuart = (t: number) => 1 - Math.pow(1 - t, 4);
 
 const statConfigs = [
-  { end: 1000, prefix: "", suffix: "+", decimals: 0, label: "Transactions" },
+  { end: 1900, prefix: "", suffix: "+", decimals: 0, label: "Transactions" },
   { end: 1.5, prefix: "$", suffix: "B+", decimals: 1, label: "Capital Deployed" },
-  { end: 96, prefix: "", suffix: "%", decimals: 0, label: "Satisfaction Rating" },
+  { end: 100, prefix: "", suffix: "%", decimals: 0, label: "Satisfaction Rating" },
   { end: 1000, prefix: "", suffix: "+", decimals: 0, label: "Investors Supported" },
 ];
 
@@ -21,9 +21,9 @@ export default function StatsSection() {
   const [start, setStart] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
-  const value1 = useCountUp({ end: 1000, duration: 2000, decimals: 0, start, easing: easeOutQuart });
+  const value1 = useCountUp({ end: 1900, duration: 2000, decimals: 0, start, easing: easeOutQuart });
   const value2 = useCountUp({ end: 1.5, duration: 2000, decimals: 1, start, easing: easeOutQuart });
-  const value3 = useCountUp({ end: 96, duration: 2000, decimals: 0, start, easing: easeOutQuart });
+  const value3 = useCountUp({ end: 100, duration: 2000, decimals: 0, start, easing: easeOutQuart });
   const value4 = useCountUp({ end: 1000, duration: 2000, decimals: 0, start, easing: easeOutQuart });
 
   const values = [value1, value2, value3, value4];
