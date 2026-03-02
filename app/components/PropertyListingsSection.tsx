@@ -128,7 +128,7 @@ function PropertyCard({ property }: { property: Property }) {
         </p>
         <p className="text-display-sm text-neutral-black mb-2">{property.price}</p>
         <p className="text-body-sm text-neutral-gray-600 mb-2">
-          ARV: {property.arv}
+          After Completion Value: {property.arv}
         </p>
         {property.details ? (
           <p className="text-body-sm text-neutral-gray-700 mb-4">{property.details}</p>

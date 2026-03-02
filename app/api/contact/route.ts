@@ -1,16 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
-import { SESClient, SendEmailCommand } from "@aws-sdk/client-ses";
 
 const TO_EMAIL = "bb@flatironrealtycapital.com";
 const FROM_EMAIL = '"Flatiron Realty Capital" <no-reply@mango.nyc>';
-
-const client = new SESClient({
-  region: process.env.AWS_SES_REGION!,
-  credentials: {
-    accessKeyId: process.env.AWS_ACCESS_KEY_ID!,
-    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
-  },
-});
 
 export async function POST(req: NextRequest) {
   const body = await req.json();
@@ -105,6 +96,15 @@ export async function POST(req: NextRequest) {
 </html>`;
 
   try {
+    const { SESClient, SendEmailCommand } = await import("@aws-sdk/client-ses");
+    const client = new SESClient({
+      region: process.env.AWS_SES_REGION!,
+      credentials: {
+        accessKeyId: process.env.AWS_ACCESS_KEY_ID!,
+        secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
+      },
+    });
+
     const command = new SendEmailCommand({
       Destination: {
         ToAddresses: [TO_EMAIL],
