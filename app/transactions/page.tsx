@@ -9,7 +9,7 @@ import TransactionsListingsSection from "./TransactionsListingsSection";
 export default function TransactionsPage() {
   return (
     <>
-      <Nav variant="light" />
+      <Nav />
       <TransactionsHero />
 
       <GradientSection>
