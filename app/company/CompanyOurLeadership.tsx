@@ -62,9 +62,18 @@ export default function CompanyOurLeadership() {
               <p className="text-body-sm text-neutral-gray-700 mb-4">
                 {member.position}
               </p>
-              {/* Bio intentionally omitted per updated design */}
             </div>
           ))}
+        </div>
+
+        {/* Bios layout under leadership photos */}
+        <div className="mt-8 lg:mt-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+          <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+            {teamMembers[0].bio}
+          </p>
+          <p className="text-body-md text-neutral-gray-700 leading-relaxed">
+            {teamMembers[2].bio}
+          </p>
         </div>
       </Container>
     </Section>
