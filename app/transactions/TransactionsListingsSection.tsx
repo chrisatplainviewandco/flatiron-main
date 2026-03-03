@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
+import AccentPill from "@/app/components/AccentPill";
 
 const LOAN_TYPES = [
   "all recent",
@@ -226,7 +227,8 @@ export default function TransactionsListingsSection() {
     <section className="w-full py-12 lg:py-20 bg-neutral-gray-50">
       <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
         <div className="mb-8">
-          <h2 className="text-display-md mb-3">Transactions</h2>
+          <AccentPill eyebrow="TRANSACTIONS" />
+          <h2 className="text-display-md mb-3 mt-4">Transactions</h2>
           <p className="text-body-md text-neutral-gray-700 max-w-2xl">
             A snapshot of our most recent loan originations across markets, strategies, and structures.
           </p>

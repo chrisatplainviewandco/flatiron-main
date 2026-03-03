@@ -16,7 +16,7 @@ export default function TransactionsHero() {
         playsInline
         className="absolute top-0 left-0 w-full h-full object-cover"
       >
-        <source src="/videos/company-hero.mp4" type="video/mp4" />
+        <source src="/videos/transactions-hero.mp4" type="video/mp4" />
       </video>
 
       {/* Gradient Overlay */}
