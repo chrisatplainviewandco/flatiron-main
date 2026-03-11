@@ -112,7 +112,7 @@ function parseCsv(text: string): TransactionListing[] {
   return listings.sort((a, b) => b.numericBaseLoan - a.numericBaseLoan);
 }
 
-function TransactionsTabs({
+function RecentDealsTabs({
   activeTab,
   onChange,
 }: {
@@ -174,7 +174,7 @@ function TransactionCard({ listing }: { listing: TransactionListing }) {
   );
 }
 
-export default function TransactionsListingsSection() {
+export default function RecentDealsListingsSection() {
   const [activeTab, setActiveTab] = useState<LoanType>("all recent");
   const [listings, setListings] = useState<TransactionListing[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -228,13 +228,13 @@ export default function TransactionsListingsSection() {
       <div className="max-w-container-max mx-auto px-4 md:px-8 lg:px-20">
         <div className="mb-8">
           <AccentPill />
-          <h2 className="text-display-md mb-3 mt-4">Transactions</h2>
+          <h2 className="text-display-md mb-3 mt-4">Recent Deals</h2>
           <p className="text-body-md text-neutral-gray-700 max-w-2xl">
             A snapshot of our most recent loan originations across markets, strategies, and structures.
           </p>
         </div>
 
-        <TransactionsTabs activeTab={activeTab} onChange={setActiveTab} />
+        <RecentDealsTabs activeTab={activeTab} onChange={setActiveTab} />
 
         {isLoading ? (
           <p className="mt-10 text-body-sm text-neutral-gray-500">Loading transactions…</p>

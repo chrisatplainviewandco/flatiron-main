@@ -3,7 +3,7 @@
 import { useVideoAutoplay } from "@/app/hooks/useVideoAutoplay";
 import GradientOverlay from "@/app/components/shared/GradientOverlay";
 
-export default function TransactionsHero() {
+export default function RecentDealsHero() {
   const videoRef = useVideoAutoplay();
 
   return (

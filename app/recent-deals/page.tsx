@@ -3,17 +3,17 @@ import GradientSection from "@/app/components/GradientSection";
 import EmailSubmissionSection from "@/app/components/EmailSubmissionSection";
 import HeroFooterSection from "@/app/components/HeroFooterSection";
 import Footer from "@/app/components/Footer";
-import TransactionsHero from "./TransactionsHero";
-import TransactionsListingsSection from "./TransactionsListingsSection";
+import RecentDealsHero from "./RecentDealsHero";
+import RecentDealsListingsSection from "./RecentDealsListingsSection";
 
-export default function TransactionsPage() {
+export default function RecentDealsPage() {
   return (
     <>
       <Nav />
-      <TransactionsHero />
+      <RecentDealsHero />
 
       <GradientSection>
-        <TransactionsListingsSection />
+        <RecentDealsListingsSection />
       </GradientSection>
 
       <GradientSection>

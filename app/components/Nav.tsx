@@ -35,7 +35,7 @@ const menuItems: MenuItem[] = [
       { label: "For Agents", href: "/partners/real-estate-agents" },
     ],
   },
-  { label: "Transactions", href: "/transactions" },
+  { label: "Recent Deals", href: "/recent-deals" },
   { label: "Company", href: "/company" },
 ];
 
